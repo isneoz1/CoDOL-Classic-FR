@@ -1,0 +1,40 @@
+name: Signaler un problème
+description: La traduction ne s'installe pas, ou quelque chose ne fonctionne plus
+title: "[Problème] "
+labels: ["problème"]
+body:
+  - type: markdown
+    attributes:
+      value: "Avez-vous lu le [guide de dépannage](https://github.com/isneoz1/CoDOL-Classic-FR/blob/main/docs/DEPANNAGE.md) ? Il règle la plupart des cas."
+  - type: textarea
+    id: quoi
+    attributes:
+      label: Que se passe-t-il ?
+      description: Ce que vous avez fait, ce que vous attendiez, ce qui est arrivé.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version de la traduction
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: jeu
+    attributes:
+      label: Version du jeu
+      description: Elle est affichée en haut du lanceur.
+      placeholder: "1.1.1.13-r49"
+  - type: dropdown
+    id: sans
+    attributes:
+      label: Le problème disparaît-il quand vous retirez la traduction ?
+      options: ["Oui", "Non", "Je n'ai pas essayé"]
+    validations:
+      required: true
+  - type: textarea
+    id: capture
+    attributes:
+      label: Capture d'écran
+      description: Facultatif. Masquez d'abord votre nom de compte et celui des autres joueurs.

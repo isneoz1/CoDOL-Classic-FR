@@ -1,0 +1,1088 @@
+cle,francais
+PERKS_3X_WEAPON_EMP_GRENADE,IEM x 3
+PERKS_3X_WEAPON_FLASH_GRENADE,Flash x 3
+PERKS_3X_WEAPON_SMOKE_GRENADE,Fumigène x 3
+PERKS_3X_WEAPON_STUN_GRENADE,Paralysante x 3
+PERKS_3_FRAG_GRENADES,3 grenades à fragmentation.
+PERKS_3_SPECIAL_GRENADES_NO,3 grenades spéciales. Pas de fumigène.
+PERKS_AA12,Un fusil à pompe de combat automatique à faible recul. Efficace de près.
+PERKS_ABILITY_TO_SEEK_OUT_ENEMY,Détecte les explosifs et les insertions tactiques des ennemis.
+PERKS_AC130,AC130
+PERKS_AKIMBO,Akimbo
+PERKS_ALL_PLAY_AND_NO_WORK,Que des loisirs et pas de travail font de Jack un garçon ennuyeux...
+PERKS_AMPLIFY,Amplification
+PERKS_ANTIPERSONNEL_DEVICE,Engin antipersonnel qui détruit la cible par une gerbe d'éclats.
+PERKS_ARCTIC,Finition camouflage arctique.
+PERKS_AR_FULLAUTO,Arme automatique polyvalente.
+PERKS_AR_SEMIAUTO,Semi-automatique (coup par coup)
+PERKS_AR_THREEROUND,Rafale de 3 balles.
+PERKS_ATTACHMENT,Accessoire
+PERKS_AUTOMANTLE,Escalade auto
+PERKS_BANDOLIER,Bandoulière
+PERKS_BLACKBOX,Boîte noire
+PERKS_BLACK_AND_WHITE_MARPAT,Finition camouflage marpat noir et blanc.
+PERKS_BLASTSHIELD,Bouclier anti-souffle
+PERKS_BLING,Bling-bling
+PERKS_BLING_PRO,Bling-bling Pro
+PERKS_BLUE_TIGER_STRIPE_CAMOUFLAGE,Finition camouflage rayé tigre bleu.
+PERKS_BOLTACTION_SNIPER_RIFLE,Fusil de précision à verrou. Efficace à longue distance.
+PERKS_BOLTACTION_SNIPER_RIFLE1,Fusil de précision à verrou. Efficace à longue distance.
+PERKS_BOMB_SQUAD,Rapport de situation
+PERKS_BOMB_SQUAD_PRO,Rapport de situation Pro
+PERKS_BURSTFIRE,Mozambique
+PERKS_C4,C4
+PERKS_C4DEATH,Main du mort
+PERKS_C4_X_2,C4 x 2
+PERKS_CALLFORSUPPORT,Appel de soutien
+PERKS_CAREPACKAGE,Colis stratégique
+PERKS_CARRY_TWO_PRIMARY_WEAPONS,"Portez deux armes principales, sans pistolet."
+PERKS_CHALLENGER,Challenger
+PERKS_CHALLENGES,Défis
+PERKS_CHARGE_OF_PLASTIC_EXPLOSIVES,Charge de plastic déclenchée à la main avec un détonateur.
+PERKS_CLAN_TAG,Sigles de clan
+PERKS_CLAYMORE,Claymore
+PERKS_CLAYMORE_X_2,Claymore x 2
+PERKS_COLDBLOODED,Sang-froid
+PERKS_COLDBLOODED_PRO,Sang-froid Pro
+PERKS_COMBATHIGH,Analgésique
+PERKS_COMMANDO,Commando
+PERKS_COMPLETE_THE_EXPERT_CHALLENGE,Terminez le défi Expert de cette arme.
+PERKS_COMPLETE_THE_MARKSMAN,Terminez le défi Tireur de précision de cette arme.
+PERKS_CONCUSSIONGRENADE,Grenade paralysante x 3
+PERKS_COPYCAT,Imitateur
+PERKS_CRAWLER_ZM,Rampant
+PERKS_CREATE_A_CLASS,Créer une classe
+PERKS_CROWD_CONTROL,Anti-émeute
+PERKS_DANGERCLOSE,Danger imminent
+PERKS_DANGERCLOSE_PRO,Danger imminent Pro
+PERKS_DEAD_SILENCE,Ninja
+PERKS_DEAD_SILENCE_PRO,Ninja Pro
+PERKS_DEATHS_WITHOUT_KILL, (&&1 morts sans élimination)
+PERKS_DEDICATED_GRENADE_LAUNCHER,Lance-grenades dédié.
+PERKS_DEEPER_BULLET_PENETRATION,Meilleure pénétration des balles.
+PERKS_DEEP_IMPACT,Impact profond
+PERKS_DESC_AC130,Série de 7 pour un AC130.
+PERKS_DESC_AKIMBO,Tirez au jugé avec deux armes.
+PERKS_DESC_AMPLIFY,Entendez mieux les pas des ennemis.
+PERKS_DESC_ARMOR_DAMAGE,+Dégâts accrus contre les véhicules ennemis.
+PERKS_DESC_AUTOMANTLE,Escalade automatique.
+PERKS_DESC_BANDOLIER,Arme principale supplémentaire
+PERKS_DESC_BLACKBOX,Séries d'éliminations plus longues.
+PERKS_DESC_BLASTSHIELD,Meilleure résistance aux explosions.
+PERKS_DESC_BLING,2 accessoires sur l'arme principale.
+PERKS_DESC_BOOM,Rayon d'explosion accru
+PERKS_DESC_BURSTFIRE,Mode rafale de 3 balles.
+PERKS_DESC_C4DEATH,Sortez du C4 avant de mourir.
+PERKS_DESC_CALL_FOR_SUPPORT,Appel de soutien
+PERKS_DESC_CAREPACKAGE,Série de 2 pour un largage de matériel.
+PERKS_DESC_CHALLENGER,Mort facile mais expérience en plus.
+PERKS_DESC_CHALLENGES,Terminez des défis pour gagner de l'expérience et débloquer divers objets.
+PERKS_DESC_CLAN_TAGS,Les sigles de clan sont maintenant disponibles.
+PERKS_DESC_COLDBLOODED,Indétectable par les drones ennemis.
+PERKS_DESC_COMBATHIGH,Gros bonus de santé à l'apparition.  
+PERKS_DESC_COMMANDO,Portée de corps à corps accrue.
+PERKS_DESC_CONCUSSIONGRENADE,Désoriente et ralentit les cibles.\n
+PERKS_DESC_COPYCAT,Volez la classe de votre tueur pendant la caméra de mort.
+PERKS_DESC_CREATE_A_CLASS,Créez et personnalisez vos propres classes.
+PERKS_DESC_CROWD_CONTROL,Jouez la classe Anti-émeute.
+PERKS_DESC_DANGERCLOSE,+Dégâts accrus du soutien aérien.
+PERKS_DESC_EMPGRENADE,Utilisez les grenades des morts.
+PERKS_DESC_ENDGAME,Gros regain de santé avant de mourir.
+PERKS_DESC_ENGINEER,"Ramassez les grenades et relancez leur minuterie. Prenez l'équipement ennemi, posez et désamorcez les bombes et capturez les points plus vite."
+PERKS_DESC_ENGINEERPRO,"Ramassez les grenades et relancez leur minuterie. Prenez l'équipement ennemi, posez et désamorcez les bombes et capturez les points plus vite.\n+Meilleure protection contre les grenades tactiques."
+PERKS_DESC_EOTECH,Viseur holographique.
+PERKS_DESC_EXPLOSIVEBULLETS,Les balles explosent à l'impact.
+PERKS_DESC_EXTENDEDMAGS,Plus de munitions par chargeur.
+PERKS_DESC_EXTENDEDMELEE,Portée de corps à corps accrue.
+PERKS_DESC_EXTRA_KILLSTREAK,Permet d'avoir 4 séries d'éliminations à la fois
+PERKS_DESC_EXTRA_KILLSTREAK1,Permet 4 séries d'éliminations à la fois
+PERKS_DESC_FASTMANTLE,+Franchissement plus rapide des obstacles.
+PERKS_DESC_FASTMELEERECOVER,Récupération rapide après un coup de couteau.
+PERKS_DESC_FASTSNIPE,Visée vite stabilisée après un tir à la lunette.
+PERKS_DESC_FASTSPRINTRECOVERY,+Visée rapide après un sprint.
+PERKS_DESC_FINALSTAND,Relevez-vous après avoir été blessé.
+PERKS_DESC_FLAKJACKET,Réduit les dégâts d'explosion subis
+PERKS_DESC_FLAKJACKET_PRO,Réduit les dégâts d'explosion subis + protection accrue contre les grenades à gaz.
+PERKS_DESC_FLASHGRENADE,Aveugle et assourdit les cibles.
+PERKS_DESC_FMJ,Pénétration des balles accrue.
+PERKS_DESC_FRAG_X1,Grenades à fragmentation à retenir en main.
+PERKS_DESC_FREEFALL,+Aucun dégât de chute.
+PERKS_DESC_FREERUNNER,Escalade automatique rapide.
+PERKS_DESC_GHILLIE_ARCTIC,Vous serez désormais camouflé pour tirer à la lunette dans la neige.
+PERKS_DESC_GHILLIE_DESERT,Vous serez désormais camouflé pour tirer à la lunette dans le désert.
+PERKS_DESC_GHILLIE_URBAN,Vous serez désormais camouflé pour tirer à la lunette en ville.
+PERKS_DESC_HACKER,"Sabotez l'équipement et les tourelles ennemis, posez et désamorcez les bombes plus vite"
+PERKS_DESC_HACKER_PRO,Volez plus vite les colis stratégiques ennemis
+PERKS_DESC_HARDLINE,Les séries demandent 1 élimination de moins.
+PERKS_DESC_HARDLINE_PRO,Les séries demandent 1 élimination de moins\n+Deux aides comptent pour une élimination ; les séries de morts demandent 1 mort de moins
+PERKS_DESC_HEALTHY,Le joueur a plus de santé
+PERKS_DESC_HEARTBEAT,Suivez la position des ennemis.
+PERKS_DESC_HEARTBREAKER,Invisible aux détecteurs cardiaques.
+PERKS_DESC_HELICOPTER_MINIGUN,Série de 5 pour le minigun d'hélico.
+PERKS_DESC_IMPROVEDEXTRABREATH,Souffle encore plus long pour des tirs de précision plus stables.
+PERKS_DESC_JAVELIN,Lance-roquettes à verrouillage.
+PERKS_DESC_JUMPDIVE,Sautez pour esquiver les balles.
+PERKS_DESC_KILLSTREAK_REWARDS,Créez et personnalisez vos récompenses de série.
+PERKS_DESC_KNIFETHROW,Lancez-le et ramassez-le.
+PERKS_DESC_LAST_STAND_OFFHAND,+Équipement utilisable en Baroud d'honneur.
+PERKS_DESC_LAST_STAND_PRIMARY,Toutes les armes en Baroud d'honneur.
+PERKS_DESC_LIGHTWEIGHT,Déplacement plus rapide.
+PERKS_DESC_LIGHTWEIGHT_PRO,"Marche et course plus rapides + escalade plus rapide, aucun dégât de chute"
+PERKS_DESC_LITTLEBIRD_SUPPORT,Série de 2 pour le soutien d'un Little Bird.
+PERKS_DESC_LOCALJAMMER,Brouille le radar ennemi près de vous.
+PERKS_DESC_LOCKAIR,Verrouille les véhicules ennemis
+PERKS_DESC_M79,Un lance-grenades d'épaule de 40mm à un coup
+PERKS_DESC_MARATHON,Sprint plus long.
+PERKS_DESC_MARATHON_PRO,Sprint plus long + récupération plus courte.
+PERKS_DESC_MARKSMAN,Identifiez les ennemis de plus loin.
+PERKS_DESC_MARKSMANPRO,Identifiez les ennemis de plus loin + retenez votre souffle plus longtemps.
+PERKS_DESC_MARTYRDOM,Lâche une grenade active à votre mort. Accordé automatiquement après 4 morts.
+PERKS_DESC_MODEL1887,Fusil à pompe à répétition à levier.
+PERKS_DESC_NINJA,"Indétectable par les détecteurs cardiaques, hélicoptères d'attaque, frappes de Harrier et mitrailleuses automatiques."
+PERKS_DESC_NINJA_PRO,"Indétectable par les détecteurs cardiaques, hélicoptères d'attaque, frappes de Harrier et mitrailleuses automatiques.\n+Pas plus discrets en mouvement.\nMarquage plus court par l'atout ennemi Reconnaissance."
+PERKS_DESC_ONEMANARMY,Changez de classe à tout moment.
+PERKS_DESC_PAINT,Les ennemis touchés par une explosion apparaissent sur la mini-carte
+PERKS_DESC_PAINT_PRO,Les ennemis touchés par une explosion ou une balle apparaissent sur la mini-carte
+PERKS_DESC_PRECISION_AIRSTRIKE,Série de 6 pour une frappe appuyée par un Harrier.
+PERKS_DESC_PREDATOR_MISSILE,Série de 4 pour un missile guidé.
+PERKS_DESC_QUICKCHANGE,+Changement de classe plus rapide.
+PERKS_DESC_QUICKDRAW,Visez plus vite.
+PERKS_DESC_QUICKDRAW_PRO,Visez plus vite + utilisez plus vite l'équipement tactique et les grenades.\nRetour plus rapide en position après un sprint.
+PERKS_DESC_QUICKREVIVE,Réanimez plus vite vos coéquipiers
+PERKS_DESC_QUICKREVIVE_PRO,Réanimez vos coéquipiers à toute vitesse
+PERKS_DESC_RATE_OF_FIRE,Cadence de tir accrue.
+PERKS_DESC_REARVIEW,La mini-carte est remplacée par une vue arrière.
+PERKS_DESC_ROF,Cadence de tir accrue.
+PERKS_DESC_ROLLOVER,+Les séries de morts demandent 1 mort de moins.
+PERKS_DESC_SABOTEUR,Accomplissez vite les objectifs.
+PERKS_DESC_SCAVENGER,Réapprovisionnez-vous sur les ennemis morts.
+PERKS_DESC_SCAVENGER_PRO,Réapprovisionnez-vous sur les ennemis morts + plus de grenades à fragmentation et de Semtex au départ (non réapprovisionnables)
+PERKS_DESC_SCRAMBLER,Brouille le radar ennemi près de vous.
+PERKS_DESC_SCRAMBLER_ITEM,Un appareil déployable qui brouille le radar ennemi à sa portée. Les alliés à sa portée sont indétectables par les drones ennemis.
+PERKS_DESC_SCRAMBLER_PRO,Retarde l'explosion des mines ennemies
+PERKS_DESC_SECONDARY_BLING,+2 accessoires sur l'arme secondaire.
+PERKS_DESC_SELECTIVEHEARING,+Pas ennemis plus audibles.
+PERKS_DESC_SEMTEX,Explosifs collants à retardement.
+PERKS_DESC_SENTRY_MINIGUN,Série de 2 pour appeler une mitrailleuse automatique portable.
+PERKS_DESC_SHARPSHOOTER,Jouez la classe Tireur éclaireur.
+PERKS_DESC_SHELLSHOCK,Un bouclier anti-émeute dans votre dos.
+PERKS_DESC_SHIELD,Un bouclier protecteur.
+PERKS_DESC_SHOTGUN,Accessoire fusil à pompe sous le canon
+PERKS_DESC_SIEGE,Immobile mais plus précis.
+PERKS_DESC_SITREP,Meilleure vue des engins explosifs.
+PERKS_DESC_SITREP_PRO,"Voyez les explosifs, tourelles et équipements tactiques ennemis.\n+Détectez l'équipement ennemi et partagez l'info avec les coéquipiers proches.\nDétectez et marquez le soutien aérien ennemi."
+PERKS_DESC_SLIGHT_OF_HAND,Rechargement plus rapide
+PERKS_DESC_SLIGHT_OF_HAND_PRO,Rechargement plus rapide + changement d'arme plus rapide
+PERKS_DESC_SMOKEGRENADE,Écran de fumée.
+PERKS_DESC_SPAS12,Un fusil à pompe de combat semi-automatique. Efficace de près.
+PERKS_DESC_SPYGAME,Indétectable par les drones ennemis.\n+Indétectable par la vision thermique ennemie.\nNi réticule rouge ni nom quand on vous vise.
+PERKS_DESC_SPYGAME2,Le réticule des ennemis ne devient pas rouge sur vous.
+PERKS_DESC_STALKER,Déplacement plus rapide en visée
+PERKS_DESC_STALKER_PRO,Déplacement plus rapide en visée.\n+Pas ennemis amplifiés. \nImmunité aux drones de brouillage ennemis.
+PERKS_DESC_STEADY_AIM,Meilleure précision au jugé
+PERKS_DESC_STEADY_AIM2,précision au jugé encore améliorée.
+PERKS_DESC_STEADY_AIM_PRO,Meilleure précision au jugé + moins de recul quand vous êtes touché.
+PERKS_DESC_STEELNERVES,Améliore le tir de précision.
+PERKS_DESC_STINGER,Un missile sol-air portable à tête chercheuse.
+PERKS_DESC_TACTICAL,Attaque au corps à corps plus rapide
+PERKS_DESC_TACTICALINSERTION,Choisissez où réapparaître.
+PERKS_DESC_THERMAL,Les ennemis brillent en blanc.
+PERKS_DESC_XMAGS,Chargeurs grande capacité.
+PERKS_DEVICE_THAT_BLINDS_AND,Aveugle et assourdit la cible.
+PERKS_DEVICE_THAT_CREATES_A,Écran de fumée.
+PERKS_DEVICE_THAT_DISABLES,Appareil qui neutralise un moment l'électronique ennemie.
+PERKS_DEVICE_THAT_DISORIENTS,Désoriente et ralentit les cibles.
+PERKS_DIGITAL,Finition camouflage numérique.
+PERKS_DIRECTIONAL_ANTIPERSONNEL,"Mine antipersonnel directionnelle, déclenchée quand un ennemi s'approche."
+PERKS_DOUBLEBARREL_DESC,Fusil à deux canons sciés. Chaque canon tire séparément. Très efficace de près.
+PERKS_DROP_A_LIVE_GRENADE_WHEN,Lâche une grenade active juste après votre mort.
+PERKS_EAVESDROP,Espionnage
+PERKS_EMPGRENADE,Grenade IEM
+PERKS_EMPGRENADE_DESC,Une IEM miniature qui neutralise l'électronique ennemie dans son rayon et brouille le radar ennemi aux alentours.
+PERKS_ENDGAME,Analgésique
+PERKS_ENGINEER,Ingénieur
+PERKS_ENGINEERPRO,Ingénieur Pro
+PERKS_ENHANCED_ZOOM_ACOG_SCOPE,Lunette ACOG à zoom amélioré.
+PERKS_EXPLOSIVEBULLETS,Balles explosives
+PERKS_EXTENDEDMAGS,Chargeurs grande capacité
+PERKS_EXTENDEDMELEE,Commando
+PERKS_EXTENDEDMELEE_PRO,Commando Pro
+PERKS_EXTRA_AMMUNITION_MAGAZINES,+Chargeurs supplémentaires.
+PERKS_EXTRA_KILLSTREAK,Série supplémentaire
+PERKS_EXTREME_CONDITIONING,Conditionnement extrême
+PERKS_FASTER_RELOADING,Rechargement plus rapide.
+PERKS_FASTMANTLE,Traceur
+PERKS_FASTSNIPE,Récupération de tir rapide
+PERKS_FASTSPRINTRECOVERY,Récupération de sprint rapide
+PERKS_FEIGNDEATH,Fausse mort
+PERKS_FINALSTAND,Dernier combat
+PERKS_FLAKJACKET,Veste pare-éclats
+PERKS_FLAKJACKET_PRO,Veste pare-éclats Pro
+PERKS_FLASHGRENADE,Grenade flash x 3
+PERKS_FMJ,Balles explosives
+PERKS_FRAG_1,Fragmentation / &&1 x 1
+PERKS_FRAG_1_WEAPON_EMP_GRENADE,Fragmentation / IEM x 1
+PERKS_FRAG_X_1,Fragmentation
+PERKS_FRAG_X_2,Fragmentation x 2
+PERKS_FRAG_X_3,Fragmentation x 3
+PERKS_FREEFALL,Chute libre
+PERKS_FREERUNNER,Traceur
+PERKS_FULLY_AUTOMATIC_WITH,Automatique et précise. Efficace à courte et moyenne distance.
+PERKS_FULLY_AUTOMATIC_WITH1,Automatique à haute cadence. Efficace de près.
+PERKS_FULLY_AUTOMATIC_WITH10,Automatique à haute cadence. Efficace à moyenne et longue distance.
+PERKS_FULLY_AUTOMATIC_WITH11,Automatique et puissante. Efficace à moyenne et longue distance.
+PERKS_FULLY_AUTOMATIC_WITH2,Automatique à haute cadence. Efficace à courte et moyenne distance.
+PERKS_FULLY_AUTOMATIC_WITH3,Automatique et puissante. Efficace à courte et moyenne distance.
+PERKS_FULLY_AUTOMATIC_WITH4,Automatique à grande capacité. Efficace à courte et moyenne distance.
+PERKS_FULLY_AUTOMATIC_WITH5,Automatique et puissante. Efficace à moyenne distance.
+PERKS_FULLY_AUTOMATIC_WITH6,Automatique et précise. Efficace à moyenne distance.
+PERKS_FULLY_AUTOMATIC_WITH7,Automatique à haute cadence. Efficace à moyenne distance.
+PERKS_FULLY_AUTOMATIC_WITH8,Automatique à faible recul. Efficace à moyenne distance.
+PERKS_FULLY_AUTOMATIC_WITH9,"Automatique, puissante et à cadence rapide. Efficace à moyenne et longue distance."
+PERKS_GHILLIE_ARCTIC,Ghillie arctique
+PERKS_GHILLIE_DESERT,Ghillie désert
+PERKS_GHILLIE_URBAN,Ghillie urbain
+PERKS_GHORMAN_ZM,Ghorman
+PERKS_GLOCK,Automatique à cadence rapide. Efficace de près.
+PERKS_GOLDEN,Finition plaquée or.
+PERKS_GOLD_PLATED_SEMIAUTOMATIC,"Semi-automatique plaquée or, puissante. Efficace de près."
+PERKS_GO_GET_SOME_SUN,Allez prendre un peu le soleil.
+PERKS_GREEN_WOODLAND_CAMOUFLAGE,Finition camouflage forêt verte.
+PERKS_GRENADES_COMBO1,Fragmentation / &&1 x 1
+PERKS_GRENADE_LAUNCHER,Lance-grenades
+PERKS_GRENADE_LAUNCHER_ATTACHMENT,Lance-grenades sous le canon.
+PERKS_GRENADE_LAUNCHER_ATTACHMENT1,Accessoire lance-grenades.
+PERKS_GRENADE_LAUNCHER_ATTACHMENT2,Lance-grenades sous le canon.
+PERKS_GRIP,Poignée
+PERKS_GRIP_ATTACHMENT_,Accessoire poignée.\n
+PERKS_HACKER,Pirate
+PERKS_HACKER_PRO,Pirate Pro
+PERKS_HARDCORE_GAMETYPES,Modes Hardcore
+PERKS_HARDLINE,Intransigeant
+PERKS_HARDLINE_PRO,Intransigeant Pro
+PERKS_HEALTHY,Santé supplémentaire
+PERKS_HEARTBREAKER,Briseur de coeur
+PERKS_HEAR_VOICE_CHAT_OF_NEARBY,Entendez la discussion vocale des ennemis proches.
+PERKS_HELICOPTER_MINIGUN,Minigun d'hélicoptère
+PERKS_HIGHER_EXPLOSIVE_WEAPON,Dégâts accrus des armes explosives.
+PERKS_HIGHLY_ACCURATE_ROCKET_LAUNCHER,Lance-roquettes rapide et précis.
+PERKS_IMPROVEDEXTRABREATH,Poumons d'acier améliorés
+PERKS_INCREASED_BULLET_DAMAGE,Dégâts des balles accrus.
+PERKS_INCREASED_HEALTH,Santé accrue.
+PERKS_INCREASED_HIPFIRE_ACCURACY,Meilleure précision au jugé.
+PERKS_INCREASED_RATE_OF_FIRE,Cadence de tir accrue.
+PERKS_INVISIBLE_ON_GPS_WHEN,Invisible sur le radar en tirant.
+PERKS_IRON_LUNGS,Poumons d'acier
+PERKS_JAVELIN,Javelin x 1
+PERKS_JUGGERNAUT,Juggernaut
+PERKS_JUMPDIVE,Plongeon
+PERKS_KILLSTREAK_REWARDS,Récompenses de série
+PERKS_KNIFETHROW,Couteau de lancer
+PERKS_LAST_STAND,Baroud d'honneur
+PERKS_LAST_STAND_PRIMARY,Baroud armé
+PERKS_LAST_STAND_PRO,Baroud d'honneur Pro
+PERKS_LAUNCHER_AT4,Tir libre ou verrouillage de véhicule.
+PERKS_LAUNCHER_GL,Lance-grenades.
+PERKS_LAUNCHER_JAVELIN,Verrouillage de zone et de véhicule.
+PERKS_LAUNCHER_ROCKET,Tire des roquettes non guidées.
+PERKS_LAUNCHER_STINGER,Verrouillage de véhicule uniquement.
+PERKS_LIGHTWEIGHT,Poids plume
+PERKS_LIGHTWEIGHT_PRO,Poids plume Pro
+PERKS_LITTLEBIRD_SUPPORT,Soutien de combat OH-6
+PERKS_LMG,"Automatique, grands chargeurs."
+PERKS_LMG_AUG,"Automatique, grande précision et gros dégâts."
+PERKS_LMG_RAPID,"Automatique, haute cadence."
+PERKS_LOCALJAMMER,Brouilleur
+PERKS_LOCALJAMMER_PRO,Brouilleur Pro
+PERKS_LOCKAIR,Verrouillage aérien
+PERKS_LONGER_BREATH_FOR_STEADIER,+Souffle retenu plus longtemps.
+PERKS_LONGSPECIALGRENADES,Choc
+PERKS_M2FRAGGRENADE_DESC,"Contient du phosphore blanc incendiaire. En explosant, elle libère des étincelles jaunes et un grand nuage de gaz blanc brûlant qui perturbe les lunettes thermiques."
+PERKS_M79,M79 x 2
+PERKS_MAGNUM_REVOLVER,Revolver .44 Magnum à barillet de six coups.
+PERKS_MAKE_LESS_SOUND_WHEN,+Vos pas sont silencieux.
+PERKS_MARATHON,Marathon
+PERKS_MARATHON_PRO,Marathon Pro
+PERKS_MARKSMAN,Tireur émérite
+PERKS_MARKSMANPRO,Tireur de précision Pro
+PERKS_MARTYRDOM,Martyr
+PERKS_MODEL1887,Modèle 1887
+PERKS_MPISTOL_BURST,"Rafale de 3 balles, courte portée."
+PERKS_MPISTOL_FULLAUTO,"Automatique, courte portée."
+PERKS_NINJA,Ninja
+PERKS_NINJA_PRO,Ninja Pro
+PERKS_NONE,Aucun
+PERKS_NO_ATTACHMENT,Aucun accessoire
+PERKS_OLDSCHOOL_GAMETYPES,Modes À l'ancienne
+PERKS_ONEMANARMY,Homme-orchestre
+PERKS_ONEMANARMY_PRO,Homme-orchestre Pro
+PERKS_OPTION_NOT_AVAILABLE,Option indisponible quand une grenade fumigène est équipée en grenade spéciale.
+PERKS_ORANGE_FALL,Finition camouflage automne orange.
+PERKS_OVERKILL,Surarmement
+PERKS_PAINKILLER,Analgésique
+PERKS_PAINKILLER_ZM,Analgésique\n
+PERKS_PAINT,Éclaireur
+PERKS_PAINT_PRO,Reconnaissance Pro
+PERKS_PERKPOP_ZM,Bonus de série de survie
+PERKS_PISTOL_REVOLVER,Revolver.
+PERKS_PISTOL_SEMIAUTO,Semi-automatique (coup par coup)
+PERKS_PLAYER_CALLED_FOR_SUPPORT,&&1 a appelé du soutien !
+PERKS_PORTABLE_SHOULDERLAUNCHED,Lance-roquettes portable d'épaule. Provoque une grosse explosion à l'impact.
+PERKS_PRECISION_AIRSTRIKE,Frappe aérienne de précision
+PERKS_PREDATOR_MISSILE,Missile Predator
+PERKS_PULL_OUT_YOUR_PISTOL,Sortez votre pistolet avant de mourir.
+PERKS_PUMP_ACTION_SHOTGUN_EFFECTIVE,Fusil à pompe. Efficace de près.
+PERKS_QUICKDRAW,Dégaine rapide
+PERKS_QUICKDRAW_PRO,Dégaine rapide Pro
+PERKS_QUICKREVIVE,Réanimation rapide
+PERKS_QUICKREVIVE_PRO,Réanimation rapide Pro
+PERKS_RAPID_FIRE,Tir rapide
+PERKS_RATE_OF_FIRE,Détente sensible
+PERKS_REARVIEW,Rétroviseur
+PERKS_RED_TIGER_STRIPE_CAMOUFLAGE,Finition camouflage rayé tigre rouge.
+PERKS_RED_URBAN,Finition camouflage urbain rouge.
+PERKS_REMOTE_DETONATION_EXPLOSIVE,Explosif à déclenchement à distance.
+PERKS_REPLACE_THE_IRON_SIGHTS,Viseur de précision.
+PERKS_RIOT_SHIELD,Pare-balles.
+PERKS_ROCKET_LAUNCHER_WITH,Lance-roquettes avec 2 roquettes.
+PERKS_SABOTEUR,Saboteur
+PERKS_SCAVENGER,Pillard
+PERKS_SCAVENGER_PRO,Pillard Pro
+PERKS_SCRAMBLER,Brouilleur
+PERKS_SCRAMBLER_ITEM,Brouilleur
+PERKS_SCRAMBLER_PRO,Brouilleur Pro
+PERKS_SECONDARY_BLING,Bling-bling secondaire
+PERKS_SELECTIVEHEARING,Ouïe sélective
+PERKS_SEMIAUTOMATIC_COMBAT,Fusil à pompe de combat semi-automatique. Efficace de près.
+PERKS_SEMIAUTOMATIC_SNIPER,Fusil de précision semi-automatique. Efficace à longue distance.
+PERKS_SEMIAUTOMATIC_SNIPER1,Fusil de précision semi-automatique. Efficace à longue distance.
+PERKS_SEMIAUTOMATIC_SNIPER2,Fusil de précision semi-automatique. Efficace à longue distance.
+PERKS_SEMIAUTOMATIC_WITH_A,Semi-automatique à grande capacité. Efficace de près.
+PERKS_SEMIAUTOMATIC_WITH_HIGH,Semi-automatique et puissante. Efficace de près.
+PERKS_SEMIAUTOMATIC_WITH_MEDIUM,Semi-automatique de capacité et de puissance moyennes. Efficace de près.
+PERKS_SEMIAUTOMATIC_WITH_MEDIUM1,Semi-automatique de capacité et de puissance moyennes. Efficace de près.
+PERKS_SEMIAUTOMATIC_WITH_THREE,Semi-automatique à rafales de trois balles. Efficace à moyenne et longue distance.
+PERKS_SEMTEX,Semtex
+PERKS_SENTRY_MINIGUN,Minigun automatique
+PERKS_SHARPSHOOTER,Tireur éclaireur
+PERKS_SHELLSHOCK,Choc
+PERKS_SHIELD,Bouclier anti-émeute
+PERKS_SHIELD_NO_PRONE,Bouclier anti-émeute indisponible à plat ventre.
+PERKS_SHOTGUN,Fusil à pompe
+PERKS_SHOTGUN_DOUBLE,Double canon.
+PERKS_SHOTGUN_FULLAUTO,"Automatique, peu de munitions."
+PERKS_SHOTGUN_LEVER,Levier de sous-garde.
+PERKS_SHOTGUN_PUMP,À pompe.
+PERKS_SHOTGUN_SEMIAUTO,Semi-automatique (coup par coup)
+PERKS_SIEGE,Siège
+PERKS_SINGLEFIRE_WITH_A_HIGH,Coup par coup à grande capacité. Efficace à moyenne et longue distance.
+PERKS_SINGLEFIRE_WITH_HIGH,"Coup par coup, puissante. Efficace à moyenne et longue distance."
+PERKS_SITREP,Rapport de situation
+PERKS_SITREP_PRO,Rapport de situation Pro
+PERKS_SLEIGHT_OF_HAND,Passe-passe
+PERKS_SLEIGHT_OF_HAND_PRO,Passe-passe Pro
+PERKS_SMARTARROW,Flèche intelligente
+PERKS_SMARTARROW_DESC,Comme du C4 avec une caméra.
+PERKS_SMG,"Automatique, courte portée."
+PERKS_SMG_AMMO,"Automatique, grands chargeurs."
+PERKS_SMG_DAMAGE,"Automatique, puissante."
+PERKS_SMG_RAPID,"Automatique, haute cadence."
+PERKS_SMOKEGRENADE,Grenade fumigène x 2
+PERKS_SMOKE_SELECTION_WARNING,Option indisponible quand Grenades spéciales x3 est choisi en atout 1.
+PERKS_SNIPER_BOLT,À verrou.
+PERKS_SNIPER_SEMIAUTO,Semi-automatique (coup par coup)
+PERKS_SONIC_BOOM,Bang sonique
+PERKS_SONIC_BOOM_PRO,Bang sonique Pro
+PERKS_SPECIAL_GRENADES_X_3,Grenades spéciales x 3
+PERKS_SPRINT_FOR_LONGER_DISTANCES,Sprintez sur de plus longues distances.
+PERKS_SPYGAME,Jeu d'espion
+PERKS_SPYGAME2,Jeu d'espion amélioré
+PERKS_STALKER,Traqueur
+PERKS_STALKER_PRO,Traqueur Pro
+PERKS_STANDARD_FINISH,Finition standard.
+PERKS_STEADY_AIM,Visée assurée
+PERKS_STEADY_AIM_PRO,Visée assurée Pro
+PERKS_STEELNERVES,Nerfs d'acier
+PERKS_STINGER,Stinger x 1
+PERKS_STOPPING_POWER,Puissance d'arrêt
+PERKS_STOPPING_POWER_PRO,Puissance d'arrêt Pro
+PERKS_TABUN_GRENADE_DESC,"Libère un gaz neurotoxique qui trouble la vue des ennemis, les ralentit et les blesse peu à peu."
+PERKS_TACTICALINSERTION,Insertion tactique
+PERKS_TANK,Série de 6 pour un soutien blindé.
+PERKS_TAN_DESERT_CAMOUFLAGE,Finition camouflage désert beige.
+PERKS_THERMAL,Vision thermique
+PERKS_TRIP_ACTIVATED_EXPLOSIVE,Mine explosive à capteur de proximité.
+PERKS_UAV_JAMMER,Brouilleur de drone
+PERKS_UNDEAD_PRO_ZM,Baroud d'honneur Pro
+PERKS_UNDEAD_ZM,Baroud d'honneur !
+PERKS_UNDEAD_ZM_DESC,
+PERKS_UNDETECTABLE_ON_ENEMY,Invisible aux drones ennemis.
+PERKS_UNLOCKED_AT_LV1,Débloqué au grade Soldat (Nv1).
+PERKS_UNLOCKED_AT_LV10,Débloqué au grade Caporal (Nv10).
+PERKS_UNLOCKED_AT_LV11,Débloqué au grade Caporal I (Nv11).
+PERKS_UNLOCKED_AT_LV12,Débloqué au grade Caporal II (Nv12).
+PERKS_UNLOCKED_AT_LV13,Débloqué au grade Sergent (Nv13).
+PERKS_UNLOCKED_AT_LV14,Débloqué au grade Sergent I (Nv14).
+PERKS_UNLOCKED_AT_LV15,Débloqué au grade Sergent II (Nv15).
+PERKS_UNLOCKED_AT_LV16,Débloqué au grade Sergent-chef (Nv16).
+PERKS_UNLOCKED_AT_LV17,Débloqué au grade Sergent-chef I (Nv17).
+PERKS_UNLOCKED_AT_LV18,Débloqué au grade Sergent-chef II (Nv18).
+PERKS_UNLOCKED_AT_LV19,Débloqué au grade Sergent de première classe (Nv19).
+PERKS_UNLOCKED_AT_LV2,Débloqué au grade Soldat I (Nv2).
+PERKS_UNLOCKED_AT_LV20,Débloqué au grade Sergent de première classe I (Nv20).
+PERKS_UNLOCKED_AT_LV21,Débloqué au grade Sergent de première classe II (Nv21).
+PERKS_UNLOCKED_AT_LV22,Débloqué au grade Adjudant (Nv22).
+PERKS_UNLOCKED_AT_LV23,Débloqué au grade Adjudant I (Nv23).
+PERKS_UNLOCKED_AT_LV24,Débloqué au grade Adjudant II (Nv24).
+PERKS_UNLOCKED_AT_LV25,Débloqué au grade Adjudant-chef (Nv25).
+PERKS_UNLOCKED_AT_LV26,Débloqué au grade Adjudant-chef I (Nv26).
+PERKS_UNLOCKED_AT_LV27,Débloqué au grade Adjudant-chef II (Nv27).
+PERKS_UNLOCKED_AT_LV28,Débloqué au grade Sergent-major (Nv28).
+PERKS_UNLOCKED_AT_LV29,Débloqué au grade Sergent-major I (Nv29).
+PERKS_UNLOCKED_AT_LV3,Débloqué au grade Soldat II (Nv3).
+PERKS_UNLOCKED_AT_LV30,Débloqué au grade Sergent-major II (Nv30).
+PERKS_UNLOCKED_AT_LV31,Débloqué au grade Major de commandement (Nv31).
+PERKS_UNLOCKED_AT_LV32,Débloqué au grade Major de commandement I (Nv32).
+PERKS_UNLOCKED_AT_LV33,Débloqué au grade Major de commandement II (Nv33).
+PERKS_UNLOCKED_AT_LV34,Débloqué au grade Sous-lieutenant (Nv34).
+PERKS_UNLOCKED_AT_LV35,Débloqué au grade Sous-lieutenant I (Nv35).
+PERKS_UNLOCKED_AT_LV36,Débloqué au grade Sous-lieutenant II (Nv36).
+PERKS_UNLOCKED_AT_LV37,Débloqué au grade Sous-lieutenant III (Nv37).
+PERKS_UNLOCKED_AT_LV38,Débloqué au grade Lieutenant (Nv38).
+PERKS_UNLOCKED_AT_LV39,Débloqué au grade Lieutenant I (Nv39).
+PERKS_UNLOCKED_AT_LV4,Débloqué au grade Soldat de première classe (Nv4).
+PERKS_UNLOCKED_AT_LV40,Débloqué au grade Lieutenant II (Nv40).
+PERKS_UNLOCKED_AT_LV41,Débloqué au grade Capitaine (Nv41).
+PERKS_UNLOCKED_AT_LV42,Débloqué au grade Capitaine I (Nv42).
+PERKS_UNLOCKED_AT_LV43,Débloqué au grade Capitaine II (Nv43).
+PERKS_UNLOCKED_AT_LV44,Débloqué au grade Commandant (Nv44).
+PERKS_UNLOCKED_AT_LV45,Débloqué au grade Commandant I (Nv45).
+PERKS_UNLOCKED_AT_LV46,Débloqué au grade Commandant II (Nv46).
+PERKS_UNLOCKED_AT_LV47,Débloqué au grade Lieutenant-colonel (Nv47).
+PERKS_UNLOCKED_AT_LV48,Débloqué au grade Lieutenant-colonel I (Nv48).
+PERKS_UNLOCKED_AT_LV49,Débloqué au grade Lieutenant-colonel II (Nv49).
+PERKS_UNLOCKED_AT_LV5,Débloqué au grade Soldat de première classe I (Nv5).
+PERKS_UNLOCKED_AT_LV50,Débloqué au grade Colonel (Nv50).
+PERKS_UNLOCKED_AT_LV51,Débloqué au grade Colonel I (Nv51).
+PERKS_UNLOCKED_AT_LV52,Débloqué au grade Colonel II (Nv52).
+PERKS_UNLOCKED_AT_LV53,Débloqué au grade Colonel III (Nv53).
+PERKS_UNLOCKED_AT_LV54,Débloqué au grade Général de brigade (Nv54).
+PERKS_UNLOCKED_AT_LV55,Débloqué au grade Général de brigade I (Nv55).
+PERKS_UNLOCKED_AT_LV56,Débloqué au grade Général de brigade II (Nv56).
+PERKS_UNLOCKED_AT_LV57,Débloqué au grade Général de brigade III (Nv57).
+PERKS_UNLOCKED_AT_LV58,Débloqué au grade Général de division (Nv58).
+PERKS_UNLOCKED_AT_LV59,Débloqué au grade Général de division I (Nv59).
+PERKS_UNLOCKED_AT_LV6,Débloqué au grade Soldat de première classe II (Nv6).
+PERKS_UNLOCKED_AT_LV60,Débloqué au grade Général de division II (Nv60).
+PERKS_UNLOCKED_AT_LV61,Débloqué au grade Général de division III (Nv61).
+PERKS_UNLOCKED_AT_LV62,Débloqué au grade Général de corps d'armée (Nv62).
+PERKS_UNLOCKED_AT_LV63,Débloqué au grade Général de corps d'armée I (Nv63).
+PERKS_UNLOCKED_AT_LV64,Débloqué au grade Général de corps d'armée II (Nv64).
+PERKS_UNLOCKED_AT_LV65,Débloqué au grade Général de corps d'armée III (Nv65).
+PERKS_UNLOCKED_AT_LV66,Débloqué au grade Général (Nv66).
+PERKS_UNLOCKED_AT_LV67,Débloqué au grade Général I (Nv67).
+PERKS_UNLOCKED_AT_LV68,Débloqué au grade Général II (Nv68).
+PERKS_UNLOCKED_AT_LV69,Débloqué au grade Général III (Nv69).
+PERKS_UNLOCKED_AT_LV7,Débloqué au grade Spécialiste (Nv7).
+PERKS_UNLOCKED_AT_LV70,Débloqué au grade Commandeur (Nv70).
+PERKS_UNLOCKED_AT_LV8,Débloqué au grade Spécialiste I (Nv8).
+PERKS_UNLOCKED_AT_LV9,Débloqué au grade Spécialiste II (Nv9).
+PERKS_UNLOCKED_AT_NONE,Débloqué par des moyens inconnus.
+PERKS_UNLOCKED_BY_CHALLENGE,Débloqué par un défi.
+PERKS_UNLOCK_EVERYTHING_IN,Terminez tous les défis de chaque arme de cette catégorie.
+PERKS_UPGRADE,Amélioration &&1
+PERKS_UPGRADE_AMPLIFY,+Pas ennemis plus audibles
+PERKS_UPGRADE_ARMOR_DAMAGE,+Dégâts accrus contre les véhicules
+PERKS_UPGRADE_BANDOLIER,+Chargeurs en plus
+PERKS_UPGRADE_DANGERCLOSE,+Dégâts accrus du soutien aérien
+PERKS_UPGRADE_DEADSILENCE,+Pas silencieux
+PERKS_UPGRADE_FASTMANTLE,+Escalade plus rapide
+PERKS_UPGRADE_FASTMELEERECOVER,+Récupération au couteau plus rapide
+PERKS_UPGRADE_FASTSNIPE,+Récupération plus rapide
+PERKS_UPGRADE_FASTSPRINTRECOVERY,+Visée rapide après un sprint
+PERKS_UPGRADE_FLASHGRENADE,+Grenade flash en plus
+PERKS_UPGRADE_HEARTBREAKER,+Coeur indétectable
+PERKS_UPGRADE_IRONLUNGS,+Souffle retenu plus longtemps
+PERKS_UPGRADE_LAST_STAND_OFFHAND,+Équipement utilisable
+PERKS_UPGRADE_NINJA,+Retard des Claymores
+PERKS_UPGRADE_PAINT,Les ennemis touchés par une explosion ou une balle apparaissent sur la mini-carte
+PERKS_UPGRADE_PRIMARYDEATH,+Arme principale
+PERKS_UPGRADE_QUICKCHANGE,+Changement de classe plus rapide
+PERKS_UPGRADE_QUICKDRAW,+Visée plus rapide
+PERKS_UPGRADE_ROLLOVER,+Séries de morts plus rapides
+PERKS_UPGRADE_SECONDARY_BLING,+2 accessoires secondaires
+PERKS_UPGRADE_SMOKEGRENADE,+Grenade fumigène en plus
+PERKS_UPGRADE_SONICBOOM,+Dégâts accrus des armes explosives
+PERKS_UPGRADE_SPECIALGRENADE,+Grenade spéciale en plus
+PERKS_UPGRADE_SPYGAME2,+Ni nom ni réticule rouge
+PERKS_UPGRADE_STEADY_AIM2,+Visée encore plus stable
+PERKS_UPGRADE_STUNGRENADE,+Grenade paralysante en plus
+PERKS_UPGRADE_UAVJAMMER,+Indétectable au radar
+PERKS_UPRGRADE_MARATHON,+Sprint illimité
+PERKS_VERTICAL_FOREGRIP_FOR,Poignée avant verticale pour réduire le recul.
+PERKS_WEAPON_ATTACHMENT,Accessoire d'arme.
+PERKS_WEAPON_FLASH_GRENADE,Flash x 2
+PERKS_WEAPON_SMOKE_GRENADE,Fumigène x 1
+PERKS_WEAPON_STUN_GRENADE,Paralysante x 2
+WEAPON_AA12SP_EOTECH,Fusil à pompe AA-12 holographique
+WEAPON_AA12SP_HB,Fusil à pompe AA-12 à détecteur cardiaque
+WEAPON_AA12SP_HB_SILENCER,Fusil à pompe AA-12 silencieux à détecteur cardiaque
+WEAPON_AA12SP_REDDOT,Fusil à pompe AA-12 à point rouge
+WEAPON_AA12SP_SILENCER,Fusil à pompe AA-12 silencieux
+WEAPON_AA12_BLING,AA-12 Bling-bling
+WEAPON_AA12_EOTECH,AA-12 holographique
+WEAPON_AA12_FMJ,AA-12 FMJ
+WEAPON_AA12_GRIP,AA-12 à poignée
+WEAPON_AA12_HB,AA-12 à détecteur cardiaque
+WEAPON_AA12_HB_SILENCER,Fusil à pompe AA-12 silencieux à détecteur cardiaque
+WEAPON_AA12_REDDOT,AA-12 à point rouge
+WEAPON_AA12_SILENCER,AA-12 silencieux
+WEAPON_AA12_XMAGS,AA-12 grande capacité
+WEAPON_ACOG,Lunette ACOG
+WEAPON_AG36,AG36
+WEAPON_AIRDROP_MARKER,Balise de colis stratégique
+WEAPON_AIRDROP_MEGA_MARKER,Balise de largage d'urgence
+WEAPON_AIRDROP_SAM_MARKER,Balise de largage de tourelle SAM
+WEAPON_AIRDROP_SENTRY_MARKER,Balise de largage de mitrailleuse
+WEAPON_AK47_ACOG,AK-47 à lunette ACOG
+WEAPON_AK47_BLING,AK-47 Bling-bling
+WEAPON_AK47_EOTECH,AK-47 holographique
+WEAPON_AK47_FMJ,AK-47 FMJ
+WEAPON_AK47_GP25,AK-47 Grenadier
+WEAPON_AK47_HEARTBEAT,AK-47 à détecteur cardiaque
+WEAPON_AK47_REDDOT,AK-47 à point rouge
+WEAPON_AK47_ROF,AK-47 tir rapide
+WEAPON_AK47_SHOTGUN,AK-47 avec fusil à pompe
+WEAPON_AK47_SILENCER,AK-47 silencieux
+WEAPON_AK47_THERMAL,AK-47 à lunette thermique
+WEAPON_AK47_XMAGS,AK-47 grande capacité
+WEAPON_AK74U,AK-74u
+WEAPON_AK74U_ACOG,AK-74u à lunette ACOG
+WEAPON_AK74U_REDDOT,AK-74u à point rouge
+WEAPON_AK74U_SILENCER,AK-74u silencieux
+WEAPON_ANACONDA,.44 Magnum
+WEAPON_ANACONDA_AKIMBO,.44 Magnum Akimbo
+WEAPON_ANACONDA_BLING,.44 Magnum Bling-bling
+WEAPON_ANACONDA_FMJ,.44 Magnum FMJ
+WEAPON_ANACONDA_SILENCER,.44 Magnum silencieux
+WEAPON_ANACONDA_TACTICAL,.44 Magnum à couteau tactique
+WEAPON_ANACONDA_XMAGS,.44 Magnum grande capacité
+WEAPON_ANM8_SMOKE_GRENADE,Grenade fumigène ANM8
+WEAPON_ASSAULTRIFLES,Fusils d'assaut
+WEAPON_AT4_BLING,AT4 Bling-bling
+WEAPON_AT4_BOOM,AT4 Bang sonique
+WEAPON_AUG_ACOG,AUG HBAR à lunette ACOG
+WEAPON_AUG_BLING,AUG HBAR Bling-bling
+WEAPON_AUG_EOTECH,AUG HBAR holographique
+WEAPON_AUG_FMJ,AUG HBAR FMJ
+WEAPON_AUG_GRIP,AUG HBAR à poignée
+WEAPON_AUG_HEARTBEAT,AUG HBAR à détecteur cardiaque
+WEAPON_AUG_REDDOT,AUG HBAR à point rouge
+WEAPON_AUG_SCOPE,AUG HBAR à lunette
+WEAPON_AUG_SILENCER,AUG HBAR silencieux
+WEAPON_AUG_THERMAL,AUG HBAR à lunette thermique
+WEAPON_AUG_XMAGS,AUG HBAR grande capacité
+WEAPON_AW50,AW-50
+WEAPON_AW50_ACOG,AW-50 à lunette ACOG
+WEAPON_BENELLI_BLING,M1014 Bling-bling
+WEAPON_BENELLI_EOTECH,M1014 holographique
+WEAPON_BENELLI_FMJ,M1014 FMJ
+WEAPON_BENELLI_GRIP,M1014 à poignée
+WEAPON_BENELLI_REDDOT,M1014 à point rouge
+WEAPON_BENELLI_SILENCER,M1014 silencieux
+WEAPON_BENELLI_XMAGS,M1014 grande capacité
+WEAPON_BERETTA393_AKIMBO,M93 Raffica Akimbo
+WEAPON_BERETTA393_BLING,M93 Raffica Bling-bling
+WEAPON_BERETTA393_EOTECH,M93 Raffica holographique
+WEAPON_BERETTA393_FMJ,M93 Raffica FMJ
+WEAPON_BERETTA393_REDDOT,M93 Raffica à point rouge
+WEAPON_BERETTA393_SILENCER,M93 Raffica silencieux
+WEAPON_BERETTA393_XMAGS,M93 Raffica grande capacité
+WEAPON_BERETTA_AKIMBO,M9 Akimbo
+WEAPON_BERETTA_BLING,M9 Bling-bling
+WEAPON_BERETTA_FMJ,M9 FMJ
+WEAPON_BERETTA_SILENCER,M9 silencieux
+WEAPON_BERETTA_TACTICAL,M9 à couteau tactique
+WEAPON_BERETTA_XMAGS,M9 grande capacité
+WEAPON_BINOCULARS,Jumelles
+WEAPON_BLUE_TIGER_CAMO,Tigre bleu
+WEAPON_BOUNCING_BETTY,Mine bondissante
+WEAPON_BOUNCING_BETTY_PICKUP,Maintenez ^3 &&1 ^7 pour ramasser la mine bondissante
+WEAPON_C4,C4
+WEAPON_C4_DETONATOR,Détonateur de C4
+WEAPON_C4_PICKUP,Maintenez ^3 &&1 ^7 pour ramasser le C4
+WEAPON_CACHE_USE_HINT,Appuyez sur ^3 &&1 ^7pour refaire le plein de munitions
+WEAPON_CALL_FOR_SUPPORT,Appel de soutien
+WEAPON_CAMO,&&1 - Camouflage
+WEAPON_CART_ACOG,CAR-T ACOG
+WEAPON_CART_EOTECH,CAR-T holographique
+WEAPON_CART_GP25,CAR-T avec lance-grenades
+WEAPON_CART_REDDOT,CAR-T à point rouge
+WEAPON_CHEYTAC_ACOG,Intervention à lunette ACOG
+WEAPON_CHEYTAC_BLING,Intervention Bling-bling
+WEAPON_CHEYTAC_FMJ,Intervention FMJ
+WEAPON_CHEYTAC_HEARTBEAT,Intervention à détecteur cardiaque
+WEAPON_CHEYTAC_SILENCER,Intervention silencieux
+WEAPON_CHEYTAC_THERMAL,Intervention à lunette thermique
+WEAPON_CHEYTAC_XMAGS,Intervention grande capacité
+WEAPON_CHINA_LAKE,China Lake
+WEAPON_CLAYMORE,Claymore
+WEAPON_CLAYMORE_DETONATOR,Détonateur de Claymore
+WEAPON_CLAYMORE_PICKUP,Maintenez^3 &&1 ^7pour ramasser les mines Claymore
+WEAPON_COLT1911,M1911 .45
+WEAPON_COLT1911_SILENCER,M1911 .45 silencieux
+WEAPON_COLT45,M1911 .45
+WEAPON_COMMANDO,Commando
+WEAPON_CONCUSSION_GRENADE,Grenade paralysante
+WEAPON_COOKOFF,Cuisson
+WEAPON_CZ75,CZ75
+WEAPON_CZ75_DW,CZ75 double
+WEAPON_DEFAULTWEAPON,Arme par défaut
+WEAPON_DESC_BOUNCING_BETTY,"Mine antipersonnel à capteur de proximité. Déclenchée par un ennemi, elle bondit en l'air avant d'exploser, d'où son nom de ""mine bondissante"". S'allonger à temps réduit une partie des dégâts."
+WEAPON_DESC_EMP_GRENADE,Neutralise l'équipement et l'électronique des ennemis.
+WEAPON_DESERTEAGLEGOLD,Desert Eagle en or
+WEAPON_DESERTEAGLE_AKIMBO,Desert Eagle Akimbo
+WEAPON_DESERTEAGLE_BLING,Desert Eagle Bling-bling
+WEAPON_DESERTEAGLE_FMJ,Desert Eagle FMJ
+WEAPON_DESERTEAGLE_TACTICAL,Desert Eagle à couteau tactique
+WEAPON_DESERTEAGLE_XMAGS,Desert Eagle grande capacité
+WEAPON_DESERT_CAMO,Désert
+WEAPON_DIGITAL_CAMO,Numérique
+WEAPON_DRAGUNOV,Dragunov
+WEAPON_DRAGUNOV_ACOG,Dragunov à lunette ACOG
+WEAPON_EGLM,FN EGLM
+WEAPON_EMP_GRENADE,Grenade IEM
+WEAPON_FAL_ACOG,FAL à lunette ACOG
+WEAPON_FAL_BLING,FAL Bling-bling
+WEAPON_FAL_EOTECH,FAL holographique
+WEAPON_FAL_FMJ,FAL FMJ
+WEAPON_FAL_GL,FAL avec lance-grenades
+WEAPON_FAL_HEARTBEAT,FAL à détecteur cardiaque
+WEAPON_FAL_REDDOT,FAL à point rouge
+WEAPON_FAL_ROF,FAL tir rapide
+WEAPON_FAL_SHOTGUN,FAL avec fusil à pompe
+WEAPON_FAL_SILENCER,FAL silencieux
+WEAPON_FAL_THERMAL,FAL à lunette thermique
+WEAPON_FAL_XMAGS,FAL grande capacité
+WEAPON_FAMAS_ACOG,FAMAS à lunette ACOG
+WEAPON_FAMAS_BLING,FAMAS Bling-bling
+WEAPON_FAMAS_EOTECH,FAMAS holographique
+WEAPON_FAMAS_FMJ,FAMAS FMJ
+WEAPON_FAMAS_GL,FAMAS avec lance-grenades
+WEAPON_FAMAS_HEARTBEAT,FAMAS à détecteur cardiaque
+WEAPON_FAMAS_REDDOT,FAMAS à point rouge
+WEAPON_FAMAS_ROF,FAMAS tir rapide
+WEAPON_FAMAS_SHOTGUN,FAMAS avec fusil à pompe
+WEAPON_FAMAS_SILENCER,FAMAS silencieux
+WEAPON_FAMAS_THERMAL,FAMAS à lunette thermique
+WEAPON_FAMAS_XMAGS,FAMAS grande capacité
+WEAPON_FLARE,Insertion tactique
+WEAPON_FLASH_GRENADE,Grenade flash
+WEAPON_FN2000_ACOG,F2000 à lunette ACOG
+WEAPON_FN2000_BLING,F2000 Bling-bling
+WEAPON_FN2000_EOTECH,F2000 holographique
+WEAPON_FN2000_FMJ,F2000 FMJ
+WEAPON_FN2000_GL,F2000 avec lance-grenades
+WEAPON_FN2000_HEARTBEAT,F2000 à détecteur cardiaque
+WEAPON_FN2000_REDDOT,F2000 à point rouge
+WEAPON_FN2000_ROF,F2000 tir rapide
+WEAPON_FN2000_SCOPE,F2000 à lunette
+WEAPON_FN2000_SHOTGUN,F2000 avec fusil à pompe
+WEAPON_FN2000_SILENCER,F2000 silencieux
+WEAPON_FN2000_THERMAL,F2000 à lunette thermique
+WEAPON_FN2000_XMAGS,F2000 grande capacité
+WEAPON_FRAGGRENADE,Fragmentation
+WEAPON_FRAG_GRENADE,Grenade à fragmentation
+WEAPON_FREERUNNER,Aucune arme disponible
+WEAPON_G11,G11
+WEAPON_G3,G3
+WEAPON_G36C,G36C
+WEAPON_G36C_ACOG,G36C à lunette ACOG
+WEAPON_G36C_GL,G36C avec lance-grenades
+WEAPON_G36C_REDDOT,G36C à point rouge
+WEAPON_G36C_SILENCER,G36C silencieux
+WEAPON_G36_LMG,G36 mitrailleuse légère
+WEAPON_G3_ACOG,G3 à lunette ACOG
+WEAPON_G3_GL,G3 avec lance-grenades
+WEAPON_G3_REDDOT,G3 à point rouge
+WEAPON_G3_SILENCER,G3 silencieux
+WEAPON_GALIL,Galil
+WEAPON_GASMASK,Masque à gaz
+WEAPON_GLOCK_AKIMBO,G18 Akimbo
+WEAPON_GLOCK_BLING,G18 Bling-bling
+WEAPON_GLOCK_EOTECH,G18 holographique
+WEAPON_GLOCK_FMJ,G18 FMJ
+WEAPON_GLOCK_REDDOT,G18 à point rouge
+WEAPON_GLOCK_SILENCER,G18 silencieux
+WEAPON_GLOCK_XMAGS,G18 grande capacité
+WEAPON_GOLDEN_CAMO,Doré
+WEAPON_GP25,GP-25
+WEAPON_GP30,Lance-grenades GP-30
+WEAPON_GRENADE_LAUNCHER,Lance-grenades
+WEAPON_GRIP,Poignée
+WEAPON_HATCHET,Tomahawk
+WEAPON_HK21,HK21
+WEAPON_HK79,HK79
+WEAPON_HOLDPIN,Goupille
+WEAPON_HS10,HS10
+WEAPON_ICE_AXE,Piolets
+WEAPON_JAVELIN,Javelin
+WEAPON_JAVELIN_BLING,Javelin Bling-bling
+WEAPON_JAVELIN_BOOM,Javelin Bang sonique
+WEAPON_JAVELIN_LOCKAIR,Javelin à verrouillage
+WEAPON_KRISS,Vector
+WEAPON_KRISS_ACOG,Vector à lunette ACOG
+WEAPON_KRISS_ACOG_SILENCER,Vector silencieux à lunette ACOG
+WEAPON_KRISS_AKIMBO,Vector Akimbo
+WEAPON_KRISS_BLING,Vector Bling-bling
+WEAPON_KRISS_EOTECH,Vector holographique
+WEAPON_KRISS_FMJ,Vector FMJ
+WEAPON_KRISS_GRIP,Vector à poignée
+WEAPON_KRISS_REDDOT,Vector à point rouge
+WEAPON_KRISS_ROF,Vector tir rapide
+WEAPON_KRISS_SILENCER,Vector silencieux
+WEAPON_KRISS_THERMAL,Vector à lunette thermique
+WEAPON_KRISS_XMAGS,Vector grande capacité
+WEAPON_L96A1,L96A1
+WEAPON_LOCATION_SELECTOR,Choisissez un emplacement
+WEAPON_LOCKED,Verrouillé par identifiant
+WEAPON_LOCKON_REQUIRED,Verrouillage requis
+WEAPON_M1014_EOTECH,M1014 holographique
+WEAPON_M14,M14
+WEAPON_M14EBR_SCOPED,M14 EBR à lunette
+WEAPON_M14EBR_SCOPED_SILENCED,M14 EBR silencieux à lunette
+WEAPON_M14EBR_THERMAL,M14 EBR thermique
+WEAPON_M14_ACOG,M14 à lunette ACOG
+WEAPON_M14_GL,M14 avec lance-grenades
+WEAPON_M14_REDDOT,M14 à point rouge
+WEAPON_M14_SILENCER,M14 silencieux
+WEAPON_M16A4_GRENADIER,M16A4 Grenadier
+WEAPON_M16_ACOG,M16A4 à lunette ACOG
+WEAPON_M16_BLING,M16A4 Bling-bling
+WEAPON_M16_EOTECH,M16A4 holographique
+WEAPON_M16_FMJ,M16A4 FMJ
+WEAPON_M16_GL,M16A4 avec lance-grenades
+WEAPON_M16_HEARTBEAT,M16A4 à détecteur cardiaque
+WEAPON_M16_REDDOT,M16A4 à point rouge
+WEAPON_M16_ROF,M16A4 tir rapide
+WEAPON_M16_SHOTGUN,M16A4 avec fusil à pompe
+WEAPON_M16_SILENCER,M16A4 silencieux
+WEAPON_M16_THERMAL,M16A4 à lunette thermique
+WEAPON_M16_XMAGS,M16A4 grande capacité
+WEAPON_M203,M203
+WEAPON_M21_ACOG,M21 EBR à lunette ACOG
+WEAPON_M21_BLING,M21 EBR Bling-bling
+WEAPON_M21_FMJ,M21 EBR FMJ
+WEAPON_M21_HEARTBEAT,M21 EBR à détecteur cardiaque
+WEAPON_M21_SILENCER,M21 EBR silencieux
+WEAPON_M21_SOCOM,M21 EBR
+WEAPON_M21_THERMAL,M21 EBR thermique
+WEAPON_M21_XMAGS,M21 EBR grande capacité
+WEAPON_M240_ACOG,M240 à lunette ACOG
+WEAPON_M240_BLING,M240 Bling-bling
+WEAPON_M240_EOTECH,M240 holographique
+WEAPON_M240_FMJ,M240 FMJ
+WEAPON_M240_GRIP,M240 à poignée
+WEAPON_M240_HEARTBEAT,M240 à détecteur cardiaque
+WEAPON_M240_REDDOT,M240 à point rouge
+WEAPON_M240_SILENCER,M240 silencieux
+WEAPON_M240_THERMAL,M240 à lunette thermique
+WEAPON_M240_XMAGS,M240 grande capacité
+WEAPON_M2FRAGGRENADE,Grenade à fragmentation M2
+WEAPON_M40A3,M40A3
+WEAPON_M40A3_ACOG,M40A3 à lunette ACOG
+WEAPON_M4GRIP_EOTECH,M4A1 holographique à poignée
+WEAPON_M4M203,M4A1 Grenadier
+WEAPON_M4M203_ACOG,M4A1 Grenadier à lunette ACOG
+WEAPON_M4M203_EOTECH,M4A1 Grenadier holographique
+WEAPON_M4M203_MOTION_TRACKER,Carabine M4 à détecteur cardiaque
+WEAPON_M4M203_REFLEX,M4A1 Grenadier à point rouge
+WEAPON_M4M203_SILENCER,M4A1 SOPMOD
+WEAPON_M4_CARBINE_ACOG,M4 à lunette ACOG
+WEAPON_M4_CARBINE_BLING,M4A1 Bling-bling
+WEAPON_M4_CARBINE_EOTECH,M4A1 holographique
+WEAPON_M4_CARBINE_FMJ,M4A1 FMJ
+WEAPON_M4_CARBINE_GL,M4A1 avec lance-grenades
+WEAPON_M4_CARBINE_HEARTBEAT,M4A1 à détecteur cardiaque
+WEAPON_M4_CARBINE_REDDOT,M4A1 à point rouge
+WEAPON_M4_CARBINE_ROF,M4A1 tir rapide
+WEAPON_M4_CARBINE_SHOTGUN,M4A1 avec fusil à pompe
+WEAPON_M4_CARBINE_SILENCER,M4A1 silencieux
+WEAPON_M4_CARBINE_THERMAL,M4A1 à lunette thermique
+WEAPON_M4_CARBINE_XMAGS,M4A1 grande capacité
+WEAPON_M4_SILENCER,M4A1 silencieux
+WEAPON_M60E4,M60E4
+WEAPON_M60E4_ACOG,M60E4 à lunette ACOG
+WEAPON_M60E4_GRIP,M60E4 à poignée
+WEAPON_M60E4_REDDOT,M60E4 à point rouge
+WEAPON_M72_LAW,M72 LAW
+WEAPON_M79,Thumper
+WEAPON_M79_BLING,Thumper Bling-bling
+WEAPON_M79_BOOM,Thumper Bang sonique
+WEAPON_M79_X2,Thumper x 2
+WEAPON_MAC10,Mac-10
+WEAPON_MASADA_ACOG,ACR à lunette ACOG
+WEAPON_MASADA_BLING,ACR Bling-bling
+WEAPON_MASADA_EOTECH,ACR holographique
+WEAPON_MASADA_FMJ,ACR FMJ
+WEAPON_MASADA_GL,ACR avec lance-grenades
+WEAPON_MASADA_GL_ACOG,ACR Grenadier à lunette ACOG
+WEAPON_MASADA_GL_EOTECH,ACR Grenadier holographique
+WEAPON_MASADA_HEARTBEAT,ACR à détecteur cardiaque
+WEAPON_MASADA_REDDOT,ACR à point rouge
+WEAPON_MASADA_SHOTGUN,ACR avec fusil à pompe
+WEAPON_MASADA_SILENCER,ACR silencieux
+WEAPON_MASADA_SILENCER_OFF,ACR silencieux à détecteur cardiaque
+WEAPON_MASADA_SILENCER_ON,ACR silencieux à détecteur cardiaque
+WEAPON_MASADA_THERMAL,ACR à lunette thermique
+WEAPON_MASADA_XMAGS,ACR grande capacité
+WEAPON_MASTERKEY,Masterkey
+WEAPON_MELEE_AXE,Hache à double tranchant
+WEAPON_MELEE_BONESAW,Scie à os
+WEAPON_MELEE_BOWIE,Couteau Bowie
+WEAPON_MELEE_CLEAVER,Hachoir
+WEAPON_MELEE_HAMMER,Maillet de chirurgien
+WEAPON_MELEE_HATCHET,Hachette
+WEAPON_MELEE_HOOK,Crochet de boucher
+WEAPON_MELEE_KARAMBIT,Karambit
+WEAPON_MELEE_KNIFE,Couteau
+WEAPON_MELEE_PRISON_KNIFE,Surin de prison
+WEAPON_MELEE_SHOVEL,Pelle de tranchée
+WEAPON_MELEE_SICKLE,Faucille
+WEAPON_MELEE_SOG_KNIFE,Couteau SOG
+WEAPON_MG4_ACOG,MG4 à lunette ACOG
+WEAPON_MG4_BLING,MG4 Bling-bling
+WEAPON_MG4_EOTECH,MG4 holographique
+WEAPON_MG4_FMJ,MG4 à balles explosives
+WEAPON_MG4_GRIP,MG4 à poignée
+WEAPON_MG4_HEARTBEAT,MG4 à détecteur cardiaque
+WEAPON_MG4_REDDOT,MG4 à point rouge
+WEAPON_MG4_REFLEX,MG4 à point rouge
+WEAPON_MG4_ROF,MG4 tir rapide
+WEAPON_MG4_SILENCER,MG4 silencieux
+WEAPON_MG4_THERMAL,MG4 à lunette thermique
+WEAPON_MG4_XMAGS,MG4 grande capacité
+WEAPON_MINI_UZI,Mini-Uzi
+WEAPON_MK1_FRAG_GRENADE,Grenade à fragmentation MK1
+WEAPON_MODEL1887,Modèle 1887
+WEAPON_MODEL1887_AKIMBO,Modèle 1887 Akimbo
+WEAPON_MODEL1887_BLING,Modèle 1887 Bling-bling
+WEAPON_MODEL1887_FMJ,Modèle 1887 FMJ
+WEAPON_MODEL1887_XMAGS,Modèle 1887 grande capacité
+WEAPON_MP40,MP40
+WEAPON_MP44,MP44
+WEAPON_MP5K_ACOG,MP5K à lunette ACOG
+WEAPON_MP5K_AKIMBO,MP5K Akimbo
+WEAPON_MP5K_BLING,MP5K Bling-bling
+WEAPON_MP5K_EOTECH,MP5K holographique
+WEAPON_MP5K_FMJ,MP5K FMJ
+WEAPON_MP5K_GRIP,MP5K à poignée
+WEAPON_MP5K_REDDOT,MP5K à point rouge
+WEAPON_MP5K_ROF,MP5K tir rapide
+WEAPON_MP5K_SILENCER,MP5K silencieux
+WEAPON_MP5K_THERMAL,MP5K à lunette thermique
+WEAPON_MP5K_XMAGS,MP5K grande capacité
+WEAPON_MP5_ACOG,MP5K à lunette ACOG
+WEAPON_MP5_EOTECH,MP5K holographique
+WEAPON_MP5_GRIP,MP5K à poignée
+WEAPON_MP5_REDDOT,MP5K à point rouge
+WEAPON_MP5_SILENCED,MP5K silencieux
+WEAPON_MP5_SILENCED_REDDOT,MP5K silencieux à point rouge
+WEAPON_MP5_SILENCER,MP5KSD
+WEAPON_NO_AMMO,Plus de munitions
+WEAPON_NO_ATTACHMENT,Aucun accessoire
+WEAPON_NO_CAMO,Aucun camouflage
+WEAPON_NO_FRAG_GRENADE,Plus de grenades à fragmentation
+WEAPON_NO_SPECIAL_GRENADE,Plus de grenades spéciales
+WEAPON_NO_WEAPON_AMMO,Plus de munitions : &&1
+WEAPON_NO_WEAPON_AMMO_MP,Aucun équipement disponible
+WEAPON_ONE_MAN_ARMY,Homme-orchestre
+WEAPON_P90_ACOG,P90 à lunette ACOG
+WEAPON_P90_AKIMBO,P90 Akimbo
+WEAPON_P90_BLING,P90 Bling-bling
+WEAPON_P90_EOTECH,P90 holographique
+WEAPON_P90_FMJ,P90 FMJ
+WEAPON_P90_HEARTBEAT,P90 à détecteur cardiaque
+WEAPON_P90_REDDOT,P90 à point rouge
+WEAPON_P90_ROF,P90 tir rapide
+WEAPON_P90_SILENCER,P90 silencieux
+WEAPON_P90_THERMAL,P90 à lunette thermique
+WEAPON_P90_XMAGS,P90 grande capacité
+WEAPON_PICKUP_GENERIC,Maintenez ^3[{+activate}]^7 pour ramasser &&1
+WEAPON_PICKUP_SCRAMBLER,Maintenez ^3&&1^7 pour ramasser le brouilleur
+WEAPON_PP2000_AKIMBO,PP-2000 Akimbo
+WEAPON_PP2000_BLING,PP2000 Bling-bling
+WEAPON_PP2000_EOTECH,PP2000 holographique
+WEAPON_PP2000_FMJ,PP2000 FMJ
+WEAPON_PP2000_REDDOT,PP2000 à point rouge
+WEAPON_PP2000_ROF,PP2000 tir rapide
+WEAPON_PP2000_SILENCER,PP2000 silencieux
+WEAPON_PP2000_THERMAL,PP2000 à lunette thermique
+WEAPON_PP2000_XMAGS,PP2000 grande capacité
+WEAPON_PRESS_FORWARDS_OR_BACKWARDS,Avancez pour zoomer
+WEAPON_PRESTIGE_CAMO,Prestige
+WEAPON_PYTHON,Python
+WEAPON_RANGER,Ranger
+WEAPON_RANGER_AKIMBO,Ranger Akimbo
+WEAPON_RANGER_BLING,Ranger Bling-bling
+WEAPON_RANGER_FMJ,Ranger FMJ
+WEAPON_RAPPEL_KNIFE,Couteau
+WEAPON_REDDOT,Viseur point rouge
+WEAPON_RED_TIGER_CAMO,Tigre rouge
+WEAPON_REMINGTON700,R700
+WEAPON_REMINGTON700_ACOG,R700 à lunette ACOG
+WEAPON_RIOTSHIELD,Bouclier anti-émeute
+WEAPON_RPD_ACOG,RPD à lunette ACOG
+WEAPON_RPD_BLING,RPD Bling-bling
+WEAPON_RPD_EOTECH,RPD holographique
+WEAPON_RPD_FMJ,RPD FMJ
+WEAPON_RPD_GRIP,RPD à poignée
+WEAPON_RPD_HEARTBEAT,RPD à détecteur cardiaque
+WEAPON_RPD_REDDOT,RPD à point rouge
+WEAPON_RPD_ROF,RPD tir rapide
+WEAPON_RPD_SILENCER,RPD silencieux
+WEAPON_RPD_THERMAL,RPD à lunette thermique
+WEAPON_RPD_XMAGS,RPD grande capacité
+WEAPON_RPG_BLING,RPG-7 Bling-bling
+WEAPON_RPG_BOOM,RPG-7 Bang sonique
+WEAPON_RPG_LAUNCHER,Lance-roquettes RPG
+WEAPON_RPG_LOCKAIR,RPG-7 à verrouillage
+WEAPON_RPK,RPK
+WEAPON_SA80_ACOG,L86 LSW à lunette ACOG
+WEAPON_SA80_BLING,L86 LSW Bling-bling
+WEAPON_SA80_EOTECH,L86 LSW holographique
+WEAPON_SA80_FMJ,L86 LSW FMJ
+WEAPON_SA80_GRIP,L86 LSW à poignée
+WEAPON_SA80_HEARTBEAT,L86 LSW à détecteur cardiaque
+WEAPON_SA80_REDDOT,L86 LSW à point rouge
+WEAPON_SA80_ROF,L86 LSW tir rapide
+WEAPON_SA80_SCOPE,L86 LSW à lunette
+WEAPON_SA80_SILENCER,L86 LSW silencieux
+WEAPON_SA80_THERMAL,L86 LSW à lunette thermique
+WEAPON_SA80_XMAGS,L86 LSW grande capacité
+WEAPON_SAW,M249 SAW
+WEAPON_SAW_ACOG,M249 SAW ACOG
+WEAPON_SAW_GRIP,M249 SAW à poignée
+WEAPON_SAW_REDDOT,M249 SAW à point rouge
+WEAPON_SCARSAPR,SCAR de précision
+WEAPON_SCAR_ACOG,SCAR-H à lunette ACOG
+WEAPON_SCAR_BLING,SCAR-H Bling-bling
+WEAPON_SCAR_EOTECH,SCAR-H holographique
+WEAPON_SCAR_FMJ,SCAR-H FMJ
+WEAPON_SCAR_GL,SCAR-H avec lance-grenades
+WEAPON_SCAR_GRIP,SCAR-H à poignée
+WEAPON_SCAR_HEARTBEAT,SCAR-H à détecteur cardiaque
+WEAPON_SCAR_REDDOT,SCAR-H à point rouge
+WEAPON_SCAR_REFLEX,SCAR-H à point rouge
+WEAPON_SCAR_REFLEX_SHOTGUN,SCAR-H à point rouge avec fusil à pompe
+WEAPON_SCAR_ROF,SCAR-H tir rapide
+WEAPON_SCAR_SHOTGUN,SCAR-H avec fusil à pompe
+WEAPON_SCAR_SILENCER,SCAR-H silencieux
+WEAPON_SCAR_THERMAL,SCAR-H à lunette thermique
+WEAPON_SCAR_THERMAL_SILENCER,SCAR-H silencieux à lunette thermique
+WEAPON_SCAR_XMAGS,SCAR-H grande capacité
+WEAPON_SCAVENGER_BAG,Pillard
+WEAPON_SCRAMBLER_ITEM,Brouilleur
+WEAPON_SEMTEX,SEMTEX
+WEAPON_SENTRY_GUN,Mitrailleuse automatique
+WEAPON_SENTRY_MINIGUN,MiniGun automatique
+WEAPON_SHOTGUNS,Fusils à pompe
+WEAPON_SILENCER,Silencieux
+WEAPON_SKORPION,Skorpion
+WEAPON_SKORPION_ACOG,Skorpion à lunette ACOG
+WEAPON_SKORPION_REDDOT,Skorpion à point rouge
+WEAPON_SKORPION_SILENCER,Skorpion silencieux
+WEAPON_SMGS,Pistolets-mitrailleurs
+WEAPON_SMOKEGRENADE,Fumigène
+WEAPON_SMOKE_GRENADE,Grenade fumigène
+WEAPON_SNIPERRIFLES,Fusils de précision
+WEAPON_SPAS12_BLING,SPAS-12 Bling-bling
+WEAPON_SPAS12_EOTECH,SPAS-12 holographique
+WEAPON_SPAS12_FMJ,SPAS-12 FMJ
+WEAPON_SPAS12_GRIP,SPAS-12 à poignée
+WEAPON_SPAS12_HEARTBEAT_SENSOR,SPAS-12 à détecteur cardiaque
+WEAPON_SPAS12_REDDOT,SPAS-12 à point rouge
+WEAPON_SPAS12_SILENCER,SPAS-12 silencieux
+WEAPON_SPAS12_XMAGS,SPAS-12 grande capacité
+WEAPON_SPECTRE,Spectre
+WEAPON_STINGER,Stinger
+WEAPON_STINGER_BLING,Stinger Bling-bling
+WEAPON_STINGER_BOOM,Stinger Bang sonique
+WEAPON_STINGER_LOCKAIR,Stinger à verrouillage
+WEAPON_STRIKER,Striker
+WEAPON_STRIKER_BLING,Striker Bling-bling
+WEAPON_STRIKER_EOTECH,Striker holographique
+WEAPON_STRIKER_FMJ,Striker FMJ
+WEAPON_STRIKER_GRIP,Striker à poignée
+WEAPON_STRIKER_REDDOT,Striker à point rouge
+WEAPON_STRIKER_REFLEX,Striker à point rouge
+WEAPON_STRIKER_SILENCER,Striker silencieux
+WEAPON_STRIKER_XMAGS,Striker grande capacité
+WEAPON_STUN_GRENADE,Grenade paralysante
+WEAPON_TABUN_GRENADE,Gaz Nova
+WEAPON_TARGET_NOT_ENOUGH_CLEARANCE,Pas assez de place pour tirer
+WEAPON_TARGET_TOO_CLOSE,Trop près de la cible
+WEAPON_TAVOR_ACOG,TAR-21 à lunette ACOG
+WEAPON_TAVOR_BLING,TAR-21 Bling-bling
+WEAPON_TAVOR_EOTECH,TAR-21 holographique
+WEAPON_TAVOR_FMJ,TAR-21 FMJ
+WEAPON_TAVOR_GL,TAR-21 avec lance-grenades
+WEAPON_TAVOR_HEARTBEAT,TAR-21 à détecteur cardiaque
+WEAPON_TAVOR_MARS,TAR-21 à viseur Mars
+WEAPON_TAVOR_REDDOT,TAR-21 à point rouge
+WEAPON_TAVOR_ROF,TAR-21 tir rapide
+WEAPON_TAVOR_SHOTGUN,TAR-21 avec fusil à pompe
+WEAPON_TAVOR_SILENCER,TAR-21 silencieux
+WEAPON_TAVOR_THERMAL,TAR-21 à lunette thermique
+WEAPON_TAVOR_XMAGS,TAR-21 grande capacité
+WEAPON_THROWING_KNIFE,Couteau de lancer
+WEAPON_THUNDERGUN,Fusil tonnerre
+WEAPON_TMP_AKIMBO,TMP Akimbo
+WEAPON_TMP_BLING,TMP Bling-bling
+WEAPON_TMP_EOTECH,TMP holographique
+WEAPON_TMP_FMJ,TMP FMJ
+WEAPON_TMP_REDDOT,TMP à point rouge
+WEAPON_TMP_ROF,TMP tir rapide
+WEAPON_TMP_SILENCER,TMP silencieux
+WEAPON_TMP_XMAGS,TMP grande capacité
+WEAPON_TOW_TURRET_DROP,Balise de largage SAM
+WEAPON_UMP45_ACOG,UMP45 à lunette ACOG
+WEAPON_UMP45_AKIMBO,UMP45 Akimbo
+WEAPON_UMP45_BLING,UMP45 Bling-bling
+WEAPON_UMP45_BURST,UMP45 (rafale)
+WEAPON_UMP45_EOTECH,UMP45 holographique
+WEAPON_UMP45_FMJ,UMP45 FMJ
+WEAPON_UMP45_HEARTBEAT,UMP45 à détecteur cardiaque
+WEAPON_UMP45_REDDOT,UMP45 à point rouge
+WEAPON_UMP45_ROF,UMP45 tir rapide
+WEAPON_UMP45_SILENCER,UMP45 silencieux
+WEAPON_UMP45_THERMAL,UMP45 à lunette thermique
+WEAPON_UMP45_XMAGS,UMP45 grande capacité
+WEAPON_USP_AKIMBO,USP .45 Akimbo
+WEAPON_USP_BLING,USP .45 Bling-bling
+WEAPON_USP_FMJ,USP .45 FMJ
+WEAPON_USP_SILENCER,USP .45 silencieux
+WEAPON_USP_TACTICAL,USP .45 à couteau tactique
+WEAPON_USP_XMAGS,USP .45 grande capacité
+WEAPON_UZI,Mini-Uzi
+WEAPON_UZI_ACOG,Mini-Uzi à lunette ACOG
+WEAPON_UZI_AKIMBO,Mini-Uzi Akimbo
+WEAPON_UZI_BLING,Mini-Uzi Bling-bling
+WEAPON_UZI_EOTECH,Mini-Uzi holographique
+WEAPON_UZI_FMJ,Mini-Uzi FMJ
+WEAPON_UZI_REDDOT,Mini-Uzi à point rouge
+WEAPON_UZI_ROF,Mini-Uzi tir rapide
+WEAPON_UZI_SILENCER,Mini-Uzi silencieux
+WEAPON_UZI_THERMAL,Mini-Uzi à lunette thermique
+WEAPON_UZI_XMAGS,Mini-Uzi grande capacité
+WEAPON_WA2000_ACOG,WA2000 à lunette ACOG
+WEAPON_WA2000_BLING,WA2000 Bling-bling
+WEAPON_WA2000_FMJ,WA2000 FMJ
+WEAPON_WA2000_HEARTBEAT,WA2000 à détecteur cardiaque
+WEAPON_WA2000_SILENCER,WA2000 silencieux
+WEAPON_WA2000_THERMAL,WA2000 à lunette thermique
+WEAPON_WA2000_XMAGS,WA2000 grande capacité
+WEAPON_WINCHESTER1200,W1200
+WEAPON_WINCHESTER1200_GRIP,W1200 à poignée
+WEAPON_WINCHESTER1200_REDDOT,W1200 à point rouge
+WEAPON_WOODLAND_CAMO,Forêt

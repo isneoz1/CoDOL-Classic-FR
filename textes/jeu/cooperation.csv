@@ -1,0 +1,1046 @@
+cle,francais
+COOP_DEFENSE_MP_CRASH_TROPICAL_4_PLAYER_GOAL,Prenez et piratez la tourelle antiaérienne visée
+COOP_DEFENSE_MP_CRASH_TROPICAL_ADS_HINT,Appuyez sur ^3[{+toggleads_throw}]^7 pour viser
+COOP_DEFENSE_MP_CRASH_TROPICAL_ADS_HINT_THROW,Maintenez ^3[{+speed_throw}]^7 pour viser
+COOP_DEFENSE_MP_CRASH_TROPICAL_BACK_TO_ROOF,Montez sur le toit
+COOP_DEFENSE_MP_CRASH_TROPICAL_DEFEND_TARGET,Défendez la cible
+COOP_DEFENSE_MP_CRASH_TROPICAL_DESTROY_HELI,Ramassez la bombe et détruisez l'hélicoptère
+COOP_DEFENSE_MP_CRASH_TROPICAL_DESTROY_HELI_OBJ,Détruisez l'hélicoptère
+COOP_DEFENSE_MP_CRASH_TROPICAL_DISORIENT_REMOTEMISSILE,Piratez l'appareil au point de défense pour perturber les missiles ennemis
+COOP_DEFENSE_MP_CRASH_TROPICAL_EMP,IEM
+COOP_DEFENSE_MP_CRASH_TROPICAL_EMP_REMINDER,Utilisez l'IEM pour bloquer les missiles Predator ennemis pendant une minute
+COOP_DEFENSE_MP_CRASH_TROPICAL_ENEMY_MISSILE,Missile ennemi :
+COOP_DEFENSE_MP_CRASH_TROPICAL_FIRE_TURRET_HINT,Appuyez sur ^3[{+attack}]^7 pour tirer
+COOP_DEFENSE_MP_CRASH_TROPICAL_FOLLOW,Suivre
+COOP_DEFENSE_MP_CRASH_TROPICAL_FOURDAYS,Quatre jours plus tôt
+COOP_DEFENSE_MP_CRASH_TROPICAL_FRIDENDLY_PREDATOR_MISSILE,Missiles Predator :
+COOP_DEFENSE_MP_CRASH_TROPICAL_GOTO_INTERIOR,Allez à l'étage
+COOP_DEFENSE_MP_CRASH_TROPICAL_HINT_DISORIENT_REMOTE_MISSILE,Maintenez ^3F ^7pour perturber le missile télécommandé ennemi
+COOP_DEFENSE_MP_CRASH_TROPICAL_HINT_HACK_ANTIAIR,Maintenez ^3F ^7pour pirater la tourelle antiaérienne
+COOP_DEFENSE_MP_CRASH_TROPICAL_INTROSCREEN_LINE_0,"""Crash"""
+COOP_DEFENSE_MP_CRASH_TROPICAL_INTROSCREEN_LINE_1,24 juillet 2013 [{FAKE_INTRO_TIME:13:26:13}]
+COOP_DEFENSE_MP_CRASH_TROPICAL_INTROSCREEN_LINE_2,Sud-est d'Oderan
+COOP_DEFENSE_MP_CRASH_TROPICAL_INTROSCREEN_OPS_0,"""Crash"""
+COOP_DEFENSE_MP_CRASH_TROPICAL_INTROSCREEN_OPS_1,24 juillet 2013 [{FAKE_INTRO_TIME:13:26:13}]
+COOP_DEFENSE_MP_CRASH_TROPICAL_INTROSCREEN_OPS_2,Récupérez tous les renseignements
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_DEFEND_DOWNLOAD,Téléchargez les données de l'ordinateur
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_DESTROY_HELI,Détruisez l'hélicoptère.
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_FIND_C4,Trouvez les explosifs
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_FOLLOW_LZ,Suivez Ghost jusqu'au point d'extraction.
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_FOLLOW_ORTIZ,Suivez Ghost jusqu'au bureau de Vazquez.
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_FOLLOW_PRICE,Suivez Ghost
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_KILL_ORTIZ,Tuez le chef du gang
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_PAUSE_FOLLOW,Suivez Ghost jusqu'au bureau de Vazquez.
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_PAUSE_FOLLOW_LZ,Suivez Ghost jusqu'au point d'extraction.
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_PAUSE_ROOF,Montez sur le toit.
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_PAUSE_SCUTTLE,Détruisez l'hélicoptère.
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_PICK_UP_CLAYMORE,Ramassez des Claymores
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_PICK_UP_FLASH,Prenez des grenades flash auprès de Ghost
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_PLACE_CLAYMORES,Posez des Claymores
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_PLANT_C4,Posez le C4 sur l'hélicoptère.
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_RESUME_DOWNLOAD,Reprenez le téléchargement
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_ROOF,Montez sur le toit.
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_START_DOWNLOAD,Lancez le téléchargement
+COOP_DEFENSE_MP_CRASH_TROPICAL_OBJ_THROW_FLASH,Lancez une grenade flash par la porte
+COOP_DEFENSE_MP_CRASH_TROPICAL_OPEN_SCENCE_RESCUE,Réanimez votre coéquipier
+COOP_DEFENSE_MP_CRASH_TROPICAL_PICK_UP_CLAYMORE,Maintenez ^3[{+activate}]^7 pour ramasser des Claymores.
+COOP_DEFENSE_MP_CRASH_TROPICAL_PICK_UP_CLAYMORES_WORLD,Ramassez des Claymores
+COOP_DEFENSE_MP_CRASH_TROPICAL_PICK_UP_FLASH,Maintenez ^3[{+activate}]^7 pour prendre des grenades flash.
+COOP_DEFENSE_MP_CRASH_TROPICAL_PICK_UP_FLASH_WORLD,Prenez des grenades flash
+COOP_DEFENSE_MP_CRASH_TROPICAL_PLACE_CLAYMORE,Appuyez sur ^3[{+tact}]^7 pour poser une Claymore
+COOP_DEFENSE_MP_CRASH_TROPICAL_PLACE_CLAYMORE_WORLD,Posez des Claymores
+COOP_DEFENSE_MP_CRASH_TROPICAL_REGROUP_START,Le Global Hawk fera de son mieux pour les retenir
+COOP_DEFENSE_MP_CRASH_TROPICAL_RETRIGGER_TARGET,Réactivez la cible
+COOP_DEFENSE_MP_CRASH_TROPICAL_SIGNAL_LOST,Signal perdu : relancez le téléchargement !
+COOP_DEFENSE_MP_CRASH_TROPICAL_SIGNAL_STRENGTH,Force du signal : &&1%
+COOP_DEFENSE_MP_CRASH_TROPICAL_SNIPE_ONROOF,Vous pouvez tirer à la lunette depuis le toit
+COOP_DEFENSE_MP_CRASH_TROPICAL_SPRINT_HINT,Appuyez sur ^3[{+breath_sprint}]^7 pour sprinter.
+COOP_DEFENSE_MP_CRASH_TROPICAL_THROW_FLASHBANG,Appuyez sur ^3[{+smoke}]^7 pour lancer une grenade flash.
+COOP_DEFENSE_MP_CRASH_TROPICAL_THROW_FLASH_WORLD,Lancez une grenade flash ici
+COOP_DEFENSE_MP_CRASH_TROPICAL_TIME_REMAIN,Temps restant :
+COOP_DEFENSE_MP_CRASH_TROPICAL_TRIGGER_TARGET,Trouvez et activez la cible
+COOP_DEFENSE_MP_CRASH_TROPICAL_TRIGGER_THEN_DEFEND_TARGET,Activez et défendez la cible
+COOP_DEFENSE_MP_CRASH_TROPICAL_TWO_WEEKS_EARLIER,Deux semaines plus tôt...
+COOP_DEFENSE_MP_CRASH_TROPICAL_TWO_WEEKS_LATER,Deux semaines plus tard...
+COOP_DEFENSE_MP_CRASH_TROPICAL_UPLODE_ABOVE,Préparez l'envoi vers le Global Hawk au-dessus de vous
+COOP_DEFENSE_MP_CRASH_TROPICAL_WAIT_FOR_REVIVE,Attendez qu'un coéquipier vous réanime
+COOP_STORY_INTEL_BROTHER_E1,Ordinateur - Rapport d'accidents du travail
+COOP_STORY_INTEL_BROTHER_E1_DESC,"Depuis que nous utilisons des mechas pour les travaux dangereux, il n'y a plus eu un seul accident du travail."
+COOP_STORY_INTEL_BROTHER_E2,Photo - Meilleurs amis
+COOP_STORY_INTEL_BROTHER_E2_DESC,Une photo d'une mère mecha tenant un petit garçon
+COOP_STORY_INTEL_BROTHER_E3,Magazine - Article de Mecha Magazine
+COOP_STORY_INTEL_BROTHER_E3_DESC,Plus de 1 milliard de mechas utilisés dans le monde
+COOP_STORY_INTEL_BROTHER_E4,Affiche - Un mecha pour tous
+COOP_STORY_INTEL_BROTHER_E4_DESC,Achetez un serviteur mecha CT-102 : chaque foyer en a besoin !
+COOP_STORY_INTEL_BROTHER_H1,Maquette - Puce mémoire
+COOP_STORY_INTEL_BROTHER_H1_DESC,Une puce mémoire de mecha modifiée
+COOP_STORY_INTEL_BROTHER_H2,Ordinateur - Rapport d'un scientifique
+COOP_STORY_INTEL_BROTHER_H2_DESC,Les mechas ont déclenché cette guerre parce que leur programmation a été modifiée... par qui ?
+COOP_STORY_INTEL_BROTHER_H3,Carte du monde
+COOP_STORY_INTEL_BROTHER_H3_DESC,Une carte de la dernière base de l'humanité.
+COOP_STORY_INTEL_BROTHER_H4,Schéma de circuit
+COOP_STORY_INTEL_BROTHER_H4_DESC,Instructions techniques pour éteindre tous les mechas en même temps.
+COOP_STORY_INTEL_BROTHER_M1,Journal - 37
+COOP_STORY_INTEL_BROTHER_M1_DESC,"J'ai assisté à un essai de Nova 6. Oui, c'est exactement l'effet que je voulais."
+COOP_STORY_INTEL_BROTHER_M2,Journal - 38
+COOP_STORY_INTEL_BROTHER_M2_DESC,"Vazquez se plaint encore de moi. Bon sang, si je ne l'avais pas aidé ces dernières années, l'armée régulière l'aurait criblé de balles depuis longtemps."
+COOP_STORY_INTEL_BROTHER_M3,Journal - 39
+COOP_STORY_INTEL_BROTHER_M3_DESC,"La milice du cartel a fini par faire des siennes et a carrément affronté la 141. Le pot de terre contre le pot de fer. Bon sang, une bande d'amateurs."
+COOP_STORY_INTEL_BROTHER_M4,Journal - 40
+COOP_STORY_INTEL_BROTHER_M4_DESC,L'un des lieutenants a été capturé par la 141. Qui sait tout ce qu'il va lâcher. Heureusement que seul Vazquez est au courant de mes affaires.
+COOP_STORY_INTEL_CHEM_E1,Ordinateur - Rapport d'accidents du travail
+COOP_STORY_INTEL_CHEM_E1_DESC,"Depuis que nous utilisons des mechas pour les travaux dangereux, il n'y a plus eu un seul accident du travail."
+COOP_STORY_INTEL_CHEM_E2,Photo - Meilleurs amis
+COOP_STORY_INTEL_CHEM_E2_DESC,Une photo d'une mère mecha tenant un petit garçon
+COOP_STORY_INTEL_CHEM_E3,Magazine - Article de Mecha Magazine
+COOP_STORY_INTEL_CHEM_E3_DESC,Plus de 1 milliard de mechas utilisés dans le monde
+COOP_STORY_INTEL_CHEM_E4,Affiche - Un mecha pour tous
+COOP_STORY_INTEL_CHEM_E4_DESC,Achetez un serviteur mecha CT-102 : chaque foyer en a besoin !
+COOP_STORY_INTEL_CHEM_H1,Maquette - Puce mémoire
+COOP_STORY_INTEL_CHEM_H1_DESC,Une puce mémoire de mecha modifiée
+COOP_STORY_INTEL_CHEM_H2,Ordinateur - Rapport d'un scientifique
+COOP_STORY_INTEL_CHEM_H2_DESC,Les mechas ont déclenché cette guerre parce que leur programmation a été modifiée... par qui ?
+COOP_STORY_INTEL_CHEM_H3,Carte du monde
+COOP_STORY_INTEL_CHEM_H3_DESC,Une carte de la dernière base de l'humanité.
+COOP_STORY_INTEL_CHEM_H4,Schéma de circuit
+COOP_STORY_INTEL_CHEM_H4_DESC,Instructions techniques pour éteindre tous les mechas en même temps.
+COOP_STORY_INTEL_CHEM_M1,Journal - 25
+COOP_STORY_INTEL_CHEM_M1_DESC,Mes années d'instructeur à la 141 ont vraiment payé. Ma Shadow Company a plus soif de combat qu'aucun d'entre eux. 
+COOP_STORY_INTEL_CHEM_M2,Journal - 26
+COOP_STORY_INTEL_CHEM_M2_DESC,"Vazquez me harcèle encore pour que j'arrête de miser sur la force secrète, parce que c'est la drogue et les armes qui rapportent. Qu'est-ce qu'il en sait ?"
+COOP_STORY_INTEL_CHEM_M3,Journal - 27
+COOP_STORY_INTEL_CHEM_M3_DESC,"Aujourd'hui, des Russes sont venus voir Vazquez pour une grosse affaire. D'habitude, ce sont les lieutenants qui gèrent les affaires courantes. "
+COOP_STORY_INTEL_CHEM_M4,Journal - 28
+COOP_STORY_INTEL_CHEM_M4_DESC,"À voir les Russes partir furieux, l'affaire a dû capoter. Me voilà encore plus curieux."
+COOP_STORY_INTEL_CRASH_E1,Ordinateur - Rapport d'accidents du travail
+COOP_STORY_INTEL_CRASH_E1_DESC,"Depuis que nous utilisons des mechas pour les travaux dangereux, il n'y a plus eu un seul accident du travail"
+COOP_STORY_INTEL_CRASH_E2,Photo - Meilleurs amis
+COOP_STORY_INTEL_CRASH_E2_DESC,Une photo d'une mère mecha tenant un petit garçon
+COOP_STORY_INTEL_CRASH_E3,Magazine - Article de Mecha Magazine
+COOP_STORY_INTEL_CRASH_E3_DESC,Plus de 1 milliard de mechas utilisés dans le monde
+COOP_STORY_INTEL_CRASH_E4,Affiche - Un mecha pour tous
+COOP_STORY_INTEL_CRASH_E4_DESC,Achetez un serviteur mecha CT-102 : chaque foyer en a besoin !
+COOP_STORY_INTEL_CRASH_H1,Maquette - Puce mémoire
+COOP_STORY_INTEL_CRASH_H1_DESC,Une puce mémoire de mecha modifiée
+COOP_STORY_INTEL_CRASH_H2,Ordinateur - Rapport d'un scientifique
+COOP_STORY_INTEL_CRASH_H2_DESC,Les mechas ont déclenché cette guerre parce que leur programmation a été modifiée... par qui ?
+COOP_STORY_INTEL_CRASH_H3,Carte du monde
+COOP_STORY_INTEL_CRASH_H3_DESC,Une carte de la dernière base de l'humanité
+COOP_STORY_INTEL_CRASH_H4,Schéma de circuit
+COOP_STORY_INTEL_CRASH_H4_DESC,Instructions techniques pour éteindre tous les mechas en même temps
+COOP_STORY_INTEL_CRASH_M1,Journal - 9
+COOP_STORY_INTEL_CRASH_M1_DESC,J'ai remarqué que le général Shepherd change. Il en a de plus en plus assez du gouvernement. On dirait que je dois changer aussi.
+COOP_STORY_INTEL_CRASH_M2,Journal - 10
+COOP_STORY_INTEL_CRASH_M2_DESC,"Il se trouve que les trafiquants d'armes de l'autre fois étaient du cartel Cortez. Aujourd'hui, un indic m'a dit que le chef du cartel veut me parler. Ce pourrait être une occasion."
+COOP_STORY_INTEL_CRASH_M3,Journal - 11
+COOP_STORY_INTEL_CRASH_M3_DESC,Le cartel Cortez trafique armes et drogue et soudoie l'armée pour protéger sa contrebande.
+COOP_STORY_INTEL_CRASH_M4,Journal - 12
+COOP_STORY_INTEL_CRASH_M4_DESC,"Aujourd'hui, j'ai enfin pris contact avec un lieutenant du cartel Cortez. J'aurais des renseignements qui les intéressent."
+COOP_STORY_INTEL_ESTATE_E1,Ordinateur - Rapport d'accidents du travail
+COOP_STORY_INTEL_ESTATE_E1_DESC,"Depuis que nous utilisons des mechas pour les travaux dangereux, il n'y a plus eu un seul accident du travail"
+COOP_STORY_INTEL_ESTATE_E2,Photo - Meilleurs amis
+COOP_STORY_INTEL_ESTATE_E2_DESC,Une photo d'une mère mecha tenant un petit garçon
+COOP_STORY_INTEL_ESTATE_E3,Magazine - Article de Mecha Magazine
+COOP_STORY_INTEL_ESTATE_E3_DESC,Plus de 1 milliard de mechas utilisés dans le monde
+COOP_STORY_INTEL_ESTATE_E4,Affiche - Un mecha pour tous
+COOP_STORY_INTEL_ESTATE_E4_DESC,Achetez un serviteur mecha CT-102 : chaque foyer en a besoin !
+COOP_STORY_INTEL_ESTATE_H1,Maquette - Puce mémoire
+COOP_STORY_INTEL_ESTATE_H1_DESC,Une puce mémoire de mecha modifiée
+COOP_STORY_INTEL_ESTATE_H2,Ordinateur - Rapport d'un scientifique
+COOP_STORY_INTEL_ESTATE_H2_DESC,Les mechas ont déclenché cette guerre parce que leur programmation a été modifiée... par qui ?
+COOP_STORY_INTEL_ESTATE_H3,Carte du monde
+COOP_STORY_INTEL_ESTATE_H3_DESC,Une carte de la dernière base de l'humanité.
+COOP_STORY_INTEL_ESTATE_H4,Schéma de circuit
+COOP_STORY_INTEL_ESTATE_H4_DESC,Instructions techniques pour éteindre tous les mechas en même temps.
+COOP_STORY_INTEL_ESTATE_M1,Journal - 13
+COOP_STORY_INTEL_ESTATE_M1_DESC,"Ces gens sont de vraies brutes, mais ils sont utiles. Soit, j'accepte de travailler avec eux pour l'instant."
+COOP_STORY_INTEL_ESTATE_M2,Journal - 14
+COOP_STORY_INTEL_ESTATE_M2_DESC,"Aujourd'hui, les lieutenants m'ont présenté à Vazquez, le chef de l'organisation, un parvenu de la drogue. Mais à l'entendre, ses ambitions sont minces. "
+COOP_STORY_INTEL_ESTATE_M3,Journal - 15
+COOP_STORY_INTEL_ESTATE_M3_DESC,"Aujourd'hui, c'était ma première affaire. Un jeu d'enfant. "
+COOP_STORY_INTEL_ESTATE_M4,Journal - 16
+COOP_STORY_INTEL_ESTATE_M4_DESC,"Avec mes renseignements, les affaires du cartel sont florissantes, mais la drogue et les armes ne suffisent toujours pas à mon appétit. "
+COOP_STORY_INTEL_EVASION_E1,Ordinateur - Rapport d'accidents du travail
+COOP_STORY_INTEL_EVASION_E1_DESC,"Depuis que nous utilisons des mechas pour les travaux dangereux, il n'y a plus eu un seul accident du travail."
+COOP_STORY_INTEL_EVASION_E2,Photo - Meilleurs amis
+COOP_STORY_INTEL_EVASION_E2_DESC,Une photo d'une mère mecha tenant un petit garçon
+COOP_STORY_INTEL_EVASION_E3,Magazine - Article de Mecha Magazine
+COOP_STORY_INTEL_EVASION_E3_DESC,Plus de 1 milliard de mechas utilisés dans le monde
+COOP_STORY_INTEL_EVASION_E4,Affiche - Un mecha pour tous
+COOP_STORY_INTEL_EVASION_E4_DESC,Achetez un serviteur mecha CT-102 : chaque foyer en a besoin !
+COOP_STORY_INTEL_EVASION_H1,Maquette - Puce mémoire
+COOP_STORY_INTEL_EVASION_H1_DESC,Une puce mémoire de mecha modifiée
+COOP_STORY_INTEL_EVASION_H2,Ordinateur - Rapport d'un scientifique
+COOP_STORY_INTEL_EVASION_H2_DESC,Les mechas ont déclenché cette guerre parce que leur programmation a été modifiée... par qui ?
+COOP_STORY_INTEL_EVASION_H3,Carte du monde
+COOP_STORY_INTEL_EVASION_H3_DESC,Une carte de la dernière base de l'humanité.
+COOP_STORY_INTEL_EVASION_H4,Schéma de circuit
+COOP_STORY_INTEL_EVASION_H4_DESC,Spécifications techniques expliquant comment éteindre tous les cyborgs en même temps.
+COOP_STORY_INTEL_EVASION_M1,Journal - 17
+COOP_STORY_INTEL_EVASION_M1_DESC,"Et les combattants du cartel Cortez sont vraiment trop faibles. Face à une unité comme la 141, ils seraient finis."
+COOP_STORY_INTEL_EVASION_M2,Journal - 18
+COOP_STORY_INTEL_EVASION_M2_DESC,Il faut que je bâtisse ma propre force. Je dois trouver un prétexte pour en parler avec Vazquez.
+COOP_STORY_INTEL_EVASION_M3,Journal - 19
+COOP_STORY_INTEL_EVASION_M3_DESC,Vazquez a enfin accepté de financer et de me laisser bâtir une force secrète. Vous allez voir. 
+COOP_STORY_INTEL_EVASION_M4,Journal - 20
+COOP_STORY_INTEL_EVASION_M4_DESC,Comment appeler cette force ? Tous les noms auxquels j'ai pensé sont déjà pris. Il faut que je trouve quelque chose de cool.
+COOP_STORY_INTEL_FAVELA_E1,Ordinateur - Rapport d'accidents du travail
+COOP_STORY_INTEL_FAVELA_E1_DESC,"Depuis que nous utilisons des mechas pour les travaux dangereux, il n'y a plus eu un seul accident du travail"
+COOP_STORY_INTEL_FAVELA_E2,Photo - Meilleurs amis
+COOP_STORY_INTEL_FAVELA_E2_DESC,Une photo d'une mère mecha tenant un petit garçon
+COOP_STORY_INTEL_FAVELA_E3,Magazine - Article de Mecha Magazine
+COOP_STORY_INTEL_FAVELA_E3_DESC,Plus de 1 milliard de mechas utilisés dans le monde
+COOP_STORY_INTEL_FAVELA_E4,Affiche - Un mecha pour tous
+COOP_STORY_INTEL_FAVELA_E4_DESC,Achetez un serviteur mecha CT-102 : chaque foyer en a besoin !
+COOP_STORY_INTEL_FAVELA_H1,Maquette - Puce mémoire
+COOP_STORY_INTEL_FAVELA_H1_DESC,Une puce mémoire de mecha modifiée
+COOP_STORY_INTEL_FAVELA_H2,Ordinateur - Rapport d'un scientifique
+COOP_STORY_INTEL_FAVELA_H2_DESC,Les mechas ont déclenché cette guerre parce que leur programmation a été modifiée... par qui ?
+COOP_STORY_INTEL_FAVELA_H3,Carte du monde
+COOP_STORY_INTEL_FAVELA_H3_DESC,Une carte de la dernière base de l'humanité.
+COOP_STORY_INTEL_FAVELA_H4,Schéma de circuit
+COOP_STORY_INTEL_FAVELA_H4_DESC,Instructions techniques pour éteindre tous les mechas en même temps
+COOP_STORY_INTEL_FAVELA_M1,Journal - 5
+COOP_STORY_INTEL_FAVELA_M1_DESC,"Soap, Ghost et les autres aiment vraiment cette vie. On dirait que je ne suis pas fait du même bois."
+COOP_STORY_INTEL_FAVELA_M2,Journal - 6
+COOP_STORY_INTEL_FAVELA_M2_DESC,"En mission aujourd'hui, j'ai vu une bande de miliciens passer des armes en contrebande. Ça ne me regarde pas, je les ai laissés filer."
+COOP_STORY_INTEL_FAVELA_M3,Journal - 7
+COOP_STORY_INTEL_FAVELA_M3_DESC,"Ces gars de la 141 ont un vrai sens de la justice. Si vous voulez mon avis, seul compte l'accomplissement de la mission. "
+COOP_STORY_INTEL_FAVELA_M4,Journal - 8
+COOP_STORY_INTEL_FAVELA_M4_DESC,"De retour à la base. Il y a eu un petit accident, mais la mission est accomplie."
+COOP_STORY_INTEL_OVERWATCH_E1,Ordinateur - Rapport d'accidents du travail
+COOP_STORY_INTEL_OVERWATCH_E1_DESC,"Depuis que nous utilisons des mechas pour les travaux dangereux, il n'y a plus eu un seul accident du travail."
+COOP_STORY_INTEL_OVERWATCH_E2,Photo - Meilleurs amis
+COOP_STORY_INTEL_OVERWATCH_E2_DESC,Une photo d'une mère mecha tenant un petit garçon
+COOP_STORY_INTEL_OVERWATCH_E3,Magazine - Article de Mecha Magazine
+COOP_STORY_INTEL_OVERWATCH_E3_DESC,Plus de 1 milliard de mechas utilisés dans le monde
+COOP_STORY_INTEL_OVERWATCH_E4,Affiche - Un mecha pour tous
+COOP_STORY_INTEL_OVERWATCH_E4_DESC,Achetez un serviteur mecha CT-102 : chaque foyer en a besoin !
+COOP_STORY_INTEL_OVERWATCH_H1,Maquette - Puce mémoire
+COOP_STORY_INTEL_OVERWATCH_H1_DESC,Une puce mémoire de mecha modifiée
+COOP_STORY_INTEL_OVERWATCH_H2,Ordinateur - Rapport d'un scientifique
+COOP_STORY_INTEL_OVERWATCH_H2_DESC,Les mechas ont déclenché cette guerre parce que leur programmation a été modifiée... par qui ?
+COOP_STORY_INTEL_OVERWATCH_H3,Carte du monde
+COOP_STORY_INTEL_OVERWATCH_H3_DESC,Une carte de la dernière base de l'humanité.
+COOP_STORY_INTEL_OVERWATCH_H4,Schéma de circuit
+COOP_STORY_INTEL_OVERWATCH_H4_DESC,Instructions techniques pour éteindre tous les mechas en même temps.
+COOP_STORY_INTEL_OVERWATCH_M1,Journal - 29
+COOP_STORY_INTEL_OVERWATCH_M1_DESC,"C'étaient donc des ultranationalistes russes, et ils fabriquent du Nova 6. Ha, c'est vraiment une grosse affaire. Vazquez, si vous n'en voulez pas, moi si"
+COOP_STORY_INTEL_OVERWATCH_M2,Journal - 30
+COOP_STORY_INTEL_OVERWATCH_M2_DESC,J'ai enfin contacté ces Russes. Reste à trouver comment les faire travailler avec moi.
+COOP_STORY_INTEL_OVERWATCH_M3,Journal - 31
+COOP_STORY_INTEL_OVERWATCH_M3_DESC,Ces Russes sont trop faciles à contenter. Je peux obtenir ce qu'ils veulent de l'intérieur de la 141. Un don du ciel. Voyons grand.
+COOP_STORY_INTEL_OVERWATCH_M4,Journal - 32
+COOP_STORY_INTEL_OVERWATCH_M4_DESC,"Vazquez ne pense encore qu'à la drogue et aux armes. Profitez des jours qui vous restent, mon vieux."
+COOP_STORY_INTEL_PACKAGE_E1,Ordinateur - Rapport d'accidents du travail
+COOP_STORY_INTEL_PACKAGE_E1_DESC,"Depuis que nous utilisons des mechas pour les travaux dangereux, il n'y a plus eu un seul accident du travail."
+COOP_STORY_INTEL_PACKAGE_E2,Photo - Meilleurs amis
+COOP_STORY_INTEL_PACKAGE_E2_DESC,Une photo d'une mère mecha tenant un petit garçon
+COOP_STORY_INTEL_PACKAGE_E3,Magazine - Article de Mecha Magazine
+COOP_STORY_INTEL_PACKAGE_E3_DESC,Plus de 1 milliard de mechas utilisés dans le monde
+COOP_STORY_INTEL_PACKAGE_E4,Affiche - Un mecha pour tous
+COOP_STORY_INTEL_PACKAGE_E4_DESC,Achetez un serviteur mecha CT-102 : chaque foyer en a besoin !
+COOP_STORY_INTEL_PACKAGE_H1,Maquette - Puce mémoire
+COOP_STORY_INTEL_PACKAGE_H1_DESC,Une puce mémoire de mecha modifiée
+COOP_STORY_INTEL_PACKAGE_H2,Ordinateur - Rapport d'un scientifique
+COOP_STORY_INTEL_PACKAGE_H2_DESC,Les mechas ont déclenché cette guerre parce que leur programmation a été modifiée... par qui ?
+COOP_STORY_INTEL_PACKAGE_H3,Carte du monde
+COOP_STORY_INTEL_PACKAGE_H3_DESC,Une carte de la dernière base de l'humanité.
+COOP_STORY_INTEL_PACKAGE_H4,Schéma de circuit
+COOP_STORY_INTEL_PACKAGE_H4_DESC,Instructions techniques pour éteindre tous les mechas en même temps.
+COOP_STORY_INTEL_PACKAGE_M1,Journal - 41
+COOP_STORY_INTEL_PACKAGE_M1_DESC,Ça ne pouvait pas rester secret éternellement. La 141 est en route. On dirait que Vazquez et sa milice sont finis. Dois-je l'aider ?
+COOP_STORY_INTEL_PACKAGE_M2,Journal - 42
+COOP_STORY_INTEL_PACKAGE_M2_DESC,"Aujourd'hui, Shepherd nous a convoqués pour un briefing. Comme prévu, le plan est du pur style 141."
+COOP_STORY_INTEL_PACKAGE_M3,Journal - 43
+COOP_STORY_INTEL_PACKAGE_M3_DESC,"Après la réunion, Shepherd nous a retenus, le capitaine Price et moi, et a parlé d'une arme secrète. Bon sang, il sait quelque chose sur le Nova 6."
+COOP_STORY_INTEL_PACKAGE_M4,Journal - 44
+COOP_STORY_INTEL_PACKAGE_M4_DESC,"J'y ai réfléchi en rentrant. Vazquez m'est encore utile, et je ne veux pas que la 141 en apprenne plus sur le Nova 6. Soit, que ma Shadow Company affronte la 141."
+COOP_STORY_INTEL_PIT_E1,Journal - 1
+COOP_STORY_INTEL_PIT_E1_DESC,"Je m'appelle Winston Hank. Je sers dans la 141, je suis un soldat-né."
+COOP_STORY_INTEL_PIT_E2,Image - Meilleurs amis
+COOP_STORY_INTEL_PIT_E2_DESC,Une photo d'une mère mecha tenant un petit garçon
+COOP_STORY_INTEL_PIT_E3,Magazine - Article de Mecha Magazine
+COOP_STORY_INTEL_PIT_E3_DESC,Plus de 1 milliard de mechas utilisés dans le monde
+COOP_STORY_INTEL_PIT_E4,Affiche - Un mecha pour tous
+COOP_STORY_INTEL_PIT_E4_DESC,Achetez un serviteur mecha CT-102 : chaque foyer en a besoin !
+COOP_STORY_INTEL_PIT_H1,Maquette - Puce mémoire
+COOP_STORY_INTEL_PIT_H1_DESC,Une puce mémoire de mecha modifiée
+COOP_STORY_INTEL_PIT_H2,Ordinateur - Rapport d'un scientifique
+COOP_STORY_INTEL_PIT_H2_DESC,Les mechas ont déclenché cette guerre parce que leur programmation a été modifiée... par qui ?
+COOP_STORY_INTEL_PIT_H3,Carte du monde
+COOP_STORY_INTEL_PIT_H3_DESC,Une carte de la dernière base de l'humanité
+COOP_STORY_INTEL_PIT_H4,Schéma de circuit
+COOP_STORY_INTEL_PIT_H4_DESC,Instructions techniques pour éteindre tous les mechas en même temps
+COOP_STORY_INTEL_PIT_M1,Journal - 1
+COOP_STORY_INTEL_PIT_M1_DESC,"Je m'appelle Winston Hank. Je sers dans la 141, je suis un soldat-né."
+COOP_STORY_INTEL_PIT_M2,Journal - 2
+COOP_STORY_INTEL_PIT_M2_DESC,"Aujourd'hui, j'ai repensé à ce jour tragique où une bombe à retardement a réduit 30,000 soldats en cendres en un instant. Cela m'arrivera-t-il un jour aussi ?"
+COOP_STORY_INTEL_PIT_M3,Journal - 3
+COOP_STORY_INTEL_PIT_M3_DESC,Le général Shepherd a été promu. Il commande désormais toutes les forces américaines au Moyen-Orient.
+COOP_STORY_INTEL_PIT_M4,Journal - 4
+COOP_STORY_INTEL_PIT_M4_DESC,"De retour de mission, avec encore une blessure légère. Ces combats ennuyeux ne me suffisent pas."
+COOP_STORY_INTEL_SNIPERFI_E1,Ordinateur - Rapport d'accidents du travail
+COOP_STORY_INTEL_SNIPERFI_E1_DESC,"Depuis que nous utilisons des mechas pour les travaux dangereux, il n'y a plus eu un seul accident du travail."
+COOP_STORY_INTEL_SNIPERFI_E2,Photo - Meilleurs amis
+COOP_STORY_INTEL_SNIPERFI_E2_DESC,Une photo d'une mère mecha tenant un petit garçon
+COOP_STORY_INTEL_SNIPERFI_E3,Magazine - Article de Mecha Magazine
+COOP_STORY_INTEL_SNIPERFI_E3_DESC,Plus de 1 milliard de mechas utilisés dans le monde
+COOP_STORY_INTEL_SNIPERFI_E4,Affiche - Un mecha pour tous
+COOP_STORY_INTEL_SNIPERFI_E4_DESC,Achetez un serviteur mecha CT-102 : chaque foyer en a besoin !
+COOP_STORY_INTEL_SNIPERFI_H1,Maquette - Puce mémoire
+COOP_STORY_INTEL_SNIPERFI_H1_DESC,Une puce mémoire de mecha modifiée
+COOP_STORY_INTEL_SNIPERFI_H2,Ordinateur - Rapport d'un scientifique
+COOP_STORY_INTEL_SNIPERFI_H2_DESC,Les mechas ont déclenché cette guerre parce que leur programmation a été modifiée... par qui ?
+COOP_STORY_INTEL_SNIPERFI_H3,Carte du monde
+COOP_STORY_INTEL_SNIPERFI_H3_DESC,Une carte de la dernière base de l'humanité.
+COOP_STORY_INTEL_SNIPERFI_H4,Schéma de circuit
+COOP_STORY_INTEL_SNIPERFI_H4_DESC,Instructions techniques pour éteindre tous les mechas en même temps.
+COOP_STORY_INTEL_SNIPERFI_M1,Journal - 21
+COOP_STORY_INTEL_SNIPERFI_M1_DESC,"Hmm, Shadow Company. Joli nom, c'est le bon. J'adorerais coller une affiche de recrutement."
+COOP_STORY_INTEL_SNIPERFI_M2,Journal - 22
+COOP_STORY_INTEL_SNIPERFI_M2_DESC,"Les soldats de la 141 sont trop indépendants, ils n'en font qu'à leur tête. Pas ce qu'il me faut. Alors, qui recruter ?"
+COOP_STORY_INTEL_SNIPERFI_M3,Journal - 23
+COOP_STORY_INTEL_SNIPERFI_M3_DESC,Les vétérans les plus impitoyables et les gens du coin qui n'ont nulle part où aller après la guerre. Voilà ceux qu'il me faut. Les abandonnés du monde font les meilleurs combattants.
+COOP_STORY_INTEL_SNIPERFI_M4,Journal - 24
+COOP_STORY_INTEL_SNIPERFI_M4_DESC,"Pour les rendre encore plus efficaces, j'ai décidé de laisser aux membres de cette unité une liberté d'action totale."
+COOP_STORY_INTEL_SUSPENSION_E1,Ordinateur - Rapport d'accidents du travail
+COOP_STORY_INTEL_SUSPENSION_E1_DESC,"Depuis que nous utilisons des mechas pour les travaux dangereux, il n'y a plus eu un seul accident du travail."
+COOP_STORY_INTEL_SUSPENSION_E2,Photo - Meilleurs amis
+COOP_STORY_INTEL_SUSPENSION_E2_DESC,Une photo d'une mère mecha tenant un petit garçon
+COOP_STORY_INTEL_SUSPENSION_E3,Magazine - Article de Mecha Magazine
+COOP_STORY_INTEL_SUSPENSION_E3_DESC,Plus de 1 milliard de mechas utilisés dans le monde
+COOP_STORY_INTEL_SUSPENSION_E4,Affiche - Un mecha pour tous
+COOP_STORY_INTEL_SUSPENSION_E4_DESC,Achetez un serviteur mecha CT-102 : chaque foyer en a besoin !
+COOP_STORY_INTEL_SUSPENSION_H1,Maquette - Puce mémoire
+COOP_STORY_INTEL_SUSPENSION_H1_DESC,Une puce mémoire de mecha modifiée
+COOP_STORY_INTEL_SUSPENSION_H2,Ordinateur - Rapport d'un scientifique
+COOP_STORY_INTEL_SUSPENSION_H2_DESC,Les mechas ont déclenché cette guerre parce que leur programmation a été modifiée... par qui ?
+COOP_STORY_INTEL_SUSPENSION_H3,Carte du monde
+COOP_STORY_INTEL_SUSPENSION_H3_DESC,Une carte de la dernière base de l'humanité.
+COOP_STORY_INTEL_SUSPENSION_H4,Schéma de circuit
+COOP_STORY_INTEL_SUSPENSION_H4_DESC,Instructions techniques pour éteindre tous les mechas en même temps.
+COOP_STORY_INTEL_SUSPENSION_M1,Journal - 33
+COOP_STORY_INTEL_SUSPENSION_M1_DESC,"Shepherd semble avoir découvert ce que je prépare. Étonnamment, il ne m'a pas arrêté. Parfois, j'ai même l'impression qu'il me facilite la tâche. Je n'arrive pas à cerner cet homme."
+COOP_STORY_INTEL_SUSPENSION_M2,Journal - 34
+COOP_STORY_INTEL_SUSPENSION_M2_DESC,La milice du cartel a encore tout gâché. Heureusement que ma Shadow Company était là pour réparer les dégâts. Comment ces types peuvent-ils rater une chose si simple ?
+COOP_STORY_INTEL_SUSPENSION_M3,Journal - 35
+COOP_STORY_INTEL_SUSPENSION_M3_DESC,"Aujourd'hui, je suis monté dans le nord visiter l'usine de Nova 6. Allons, les Russes, fallait-il vraiment la construire dans un endroit aussi froid ?"
+COOP_STORY_INTEL_SUSPENSION_M4,Journal - 36
+COOP_STORY_INTEL_SUSPENSION_M4_DESC,Le développement du Nova 6 avance très bien. Nous y sommes presque.
+COOP_TAKE_MP_ESTATE_TROPICAL_ALERT_HINT,Alerte :
+COOP_TAKE_MP_ESTATE_TROPICAL_CAUTION_HINT,Attention :
+COOP_TAKE_MP_ESTATE_TROPICAL_CIV_FREE,Appuyez sur &&1 pour prendre l'otage
+COOP_TAKE_MP_ESTATE_TROPICAL_EVAC_BOSS_HINT,Emmenez-le
+COOP_TAKE_MP_ESTATE_TROPICAL_EVAC_CHOPPER_HINT,Hélicoptère de secours
+COOP_TAKE_MP_ESTATE_TROPICAL_FINAL_SCORE_HINT,Bilan final :
+COOP_TAKE_MP_ESTATE_TROPICAL_HINT_CLEARALERT,^1Tuez ^7tous les ennemis alertés et restez caché !
+COOP_TAKE_MP_ESTATE_TROPICAL_HINT_CLEARALERT_2,^1Stop ! ^7Ou vous attirerez d'autres ennemis !
+COOP_TAKE_MP_ESTATE_TROPICAL_HINT_INTEL,Appuyez sur ^3[{+activate}]^7 pour prendre les renseignements
+COOP_TAKE_MP_ESTATE_TROPICAL_INTEL,Renseignements
+COOP_TAKE_MP_ESTATE_TROPICAL_INTROSCREEN_LINE_0,"""Domaine"""
+COOP_TAKE_MP_ESTATE_TROPICAL_INTROSCREEN_LINE_1,25 juillet 2013 [{FAKE_INTRO_TIME:10:15:27}]
+COOP_TAKE_MP_ESTATE_TROPICAL_INTROSCREEN_LINE_2,Frontière nord de Juanito
+COOP_TAKE_MP_ESTATE_TROPICAL_LEARN_PRONE,Maintenez^3 [{toggleprone}] ^7pour éviter la mine bondissante !
+COOP_TAKE_MP_ESTATE_TROPICAL_LEARN_PRONE_HOLDDOWN,Maintenez^3 [{toggleprone}] ^7pour éviter la mine bondissante !
+COOP_TAKE_MP_ESTATE_TROPICAL_LEARN_PRONE_TOGGLE,Appuyez sur^3 [{toggleprone}] ^7pour éviter la mine bondissante !
+COOP_TAKE_MP_ESTATE_TROPICAL_OBJ_CAPTURE,Capturez Vazquez vivant
+COOP_TAKE_MP_ESTATE_TROPICAL_OBJ_FOLLOW,Suivre
+COOP_TAKE_MP_ESTATE_TROPICAL_OBJ_INTEL,Obtenez les renseignements sur Vazquez
+COOP_TAKE_MP_ESTATE_TROPICAL_OBJ_KILL_GUARDS,Tuez les gardes de Vazquez
+COOP_TAKE_MP_ESTATE_TROPICAL_OBJ_LEAD,Emmenez Vazquez hors de la villa
+COOP_TAKE_MP_ESTATE_TROPICAL_RAN_OUT_OF_TIME,Temps écoulé
+COOP_TAKE_MP_ESTATE_TROPICAL_STAGE_HINT_1ST_EVAC,Atteignez le point d'extraction
+COOP_TAKE_MP_ESTATE_TROPICAL_STAGE_HINT_BREACH,Enfoncez la porte et saisissez Vazquez
+COOP_TAKE_MP_ESTATE_TROPICAL_STAGE_HINT_ESCAPE,Repliez-vous vers la zone d'atterrissage !
+COOP_TAKE_MP_ESTATE_TROPICAL_STAGE_HINT_FREE_HOSTAGE,Conduisez le chef du gang au point d'extraction
+COOP_TAKE_MP_ESTATE_TROPICAL_STAGE_HINT_RESCUE,Capturez Vazquez vivant
+COOP_TAKE_MP_ESTATE_TROPICAL_STAGE_HINT_STEALTH,Infiltrez le bâtiment principal
+COOP_TAKE_MP_ESTATE_TROPICAL_STEALTH_HINT,Discrétion :
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_1,"Ghost : C'est une embuscade, retour au bateau."
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_10,"Vazquez : Couvrez-moi, je me replie vers la pièce sécurisée !"
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_11,"Ghost : Hé, prenez cet ordinateur. Il nous faut les renseignements qu'il contient."
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_12,"Ghost : N'oubliez pas les renseignements, le bleu."
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_13,Ghost : Prenez l'ordinateur.
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_14,Ghost : Dépêchez-vous ! Prenez l'ordinateur !
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_15,Price : Il s'échappe !
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_16,"Ghost : Bon sang, ils n'arrêtent pas d'arriver - à vous de jouer, le nouveau. Pas question qu'il nous échappe maintenant !"
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_17,"Ghost : Ne vous arrêtez pas, mon gars - il ne doit pas s'échapper !"
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_18,"Vazquez : Je me rends, je me rends - pitié, pitié, ne les laissez pas -"
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_2,"Ghost : Bougez, bougez, il nous reste peu de temps pour sortir d'ici."
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_3,"Ghost : Allez, allez, allez, au bateau."
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_4,"Ghost : Continuez, il faut sortir d'ici au plus vite."
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_6,"Ghost : Sniper, à terre !"
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_7,"Ghost : Reçu, Price."
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_8,Ghost : C'est toute l'armée privée de Vazquez. Bien pratique quand il a du sale boulot à faire.
+COOP_TAKE_MP_ESTATE_TROPICAL_TEMPVO_9,Vazquez : Tuez-les !
+COOP_TAKE_MP_ESTATE_TROPICAL_TIMER_EVAC,Temps avant l'extraction :
+COOP_TAKE_MP_ESTATE_TROPICAL_TIME_REMAINING,Temps restant :
+COOP_TAKE_MP_FAV_TROPICAL_ADS_HINT,Maintenez ^3[{+speed_throw}]^7 pour viser
+COOP_TAKE_MP_FAV_TROPICAL_CAPTURE,Capturez Ortiz vivant\n
+COOP_TAKE_MP_FAV_TROPICAL_GRAB,Saisissez l'informateur
+COOP_TAKE_MP_FAV_TROPICAL_INTROSCREEN_LINE_1,"""Le contact"""
+COOP_TAKE_MP_FAV_TROPICAL_INTROSCREEN_LINE_2,23 juillet 2013 [{FAKE_INTRO_TIME:14:38:54}]
+COOP_TAKE_MP_FAV_TROPICAL_INTROSCREEN_LINE_3,Juanito
+COOP_TAKE_MP_FAV_TROPICAL_SPRINT_HINT,Appuyez sur ^3[{+breath_sprint}]^7 en avançant pour sprinter.
+COOP_TAKE_MP_FAV_TROPICAL_TARGET,Capturer
+COOP_TAKE_MP_FAV_TROPICAL_TOGGLE_ADS_HINT,Appuyez sur ^3[{+toggleads_throw}]^7 pour viser
+FO_ACT_BUYMAGIC,Obtenez &&1 arme de la boîte mystère
+FO_ACT_BUYWALLWEAPON,Achetez &&1 arme murale
+FO_ACT_GRENADETHROW,Lancez une grenade
+FO_ACT_GRENADEUSE,Lancez une grenade
+FO_ACT_PAUSE,Changer de classe
+FO_ACT_PICKUPAMMO,Ramassez des munitions &&1 fois
+FO_ACT_PICKUPWPN,Ramassez une arme
+FO_ACT_RECOVER,Relevez-vous d'un Baroud d'honneur
+FO_ACT_RELOAD,Rechargez &&1 fois
+FO_ACT_SCORES,Regardez le tableau des scores
+FO_ACT_SPRINT,Sprintez sur &&1 mètres
+FO_ACT_SWITCHWEAPON,Changez d'arme &&1 fois
+FO_ACT_THROWBACK,Relancez une grenade
+FO_ACT_UAVEARN,Gagnez un drone
+FO_ACT_UAVSHOOT,Abattez un drone
+FO_ACT_UAVUSE,Utilisez un drone
+FO_ACT_WALLREFILL,Refaites &&1 plein de munitions à une arme murale
+FO_CH_BOOTCAMP,"Oui, chef"
+FO_CH_BOOTCAMP_DESC,Terminez &&1 ordres de mission en multijoueur
+FO_CH_ZM,Preuve de survie\n
+FO_CH_ZM_DESC,Terminez &&1 ordres de mission en Siège de zombies
+FO_COMPLETE,Ordre de mission terminé
+FO_CR,&&1 pts
+FO_HINT_ADS,"Pour viser, appuyez sur ^3[{+toggleads_throw}]"
+FO_HINT_BREATH,"Pour retenir votre souffle, maintenez ^3[{+breath_sprint}]"
+FO_HINT_BUYMAGIC,"Placez-vous près de la boîte mystère. Pour obtenir une arme, appuyez sur ^3[{+activate}]"
+FO_HINT_CHAT,"Pour discuter, appuyez sur ^3[{+talk}]"
+FO_HINT_CRO,"Pour vous accroupir, appuyez sur ^3[{togglecrouch}]"
+FO_HINT_LET,"Pour lancer l'équipement mortel, appuyez sur ^3[{+frag}]"
+FO_HINT_MEL,"Pour utiliser votre couteau, appuyez sur ^3[{+melee}]"
+FO_HINT_PAUSE,"Pour choisir une autre classe, appuyez sur ^3[{togglemenu}]"
+FO_HINT_PICKUPAMMO,Marchez sur les armes au sol
+FO_HINT_PICKUPWPN,"Pour ramasser une arme, appuyez sur ^3[{+activate}]"
+FO_HINT_PRI,"Pour changer d'arme, appuyez sur ^3[{weapnext}]"
+FO_HINT_PRO,"Pour vous allonger, appuyez sur ^3[{toggleprone}]"
+FO_HINT_QUICKMESSAGE,Appuyez sur ^3[F1]^7 pour envoyer un message
+FO_HINT_RELOAD,"Pour recharger, appuyez sur ^3[{+reload}]"
+FO_HINT_SCORES,"Pour voir les scores, maintenez ^3[{+scores}]"
+FO_HINT_SEC,"Pour changer d'arme, appuyez sur ^3[{weapnext}]"
+FO_HINT_SPE,"Pour utiliser l'équipement spécial, appuyez sur ^3[{+tact}]"
+FO_HINT_SPRINT,"Pour sprinter, maintenez ^3[{+breath_sprint}]"
+FO_HINT_SWITCHWEAPON,"Pour passer à votre autre arme, appuyez sur ^3[{weapnext}]"
+FO_HINT_TAC,"Pour lancer une grenade tactique, appuyez sur ^3[{+smoke}]"
+FO_HINT_THROWBACK,"Pour relancer la grenade, appuyez sur ^3[{+activate}]"
+FO_HINT_UAVEARN,Tuez 3 ennemis de suite
+FO_HINT_UAVSHOOT,Regardez en l'air et tirez sur le drone avec n'importe quelle arme
+FO_HINT_UAVUSE,"Pour appeler un drone, appuyez sur ^3[{+actionslot 2}]"
+FO_HINT_WALLBUY,"Placez-vous près d'un point d'achat. Pour acheter, appuyez sur ^3[{+activate}]"
+FO_HINT_WALLREFILL,"Retournez au point d'achat de l'arme. Pour refaire le plein, appuyez sur ^3[{+activate}]"
+FO_KILL_ADS,Faites &&1 éliminations en visant
+FO_KILL_CRO,Faites &&1 éliminations en étant accroupi
+FO_KILL_LET,Faites &&1 éliminations avec l'équipement mortel
+FO_KILL_MEL,Faites &&1 éliminations au corps à corps
+FO_KILL_PRI,Faites &&1 éliminations avec une arme principale
+FO_KILL_PRO,Faites &&1 éliminations à plat ventre
+FO_KILL_SEC,Faites &&1 éliminations avec une arme secondaire
+FO_KILL_SPE,Faites &&1 éliminations avec l'équipement spécial
+FO_KILL_TAC,Faites &&1 éliminations avec des grenades tactiques
+FO_RECEIVED,Ordre de mission reçu
+FO_THROW_LET,Utilisez l'équipement mortel : &&1
+FO_THROW_SPE,Utilisez l'équipement spécial : &&1
+FO_THROW_TAC,Utilisez des grenades tactiques : &&1
+FO_ZM_HINT_SPE,"Pour utiliser l'équipement spécial, appuyez sur ^3[{+smoke}]"
+FO_ZM_HINT_TAC,"Pour lancer une grenade tactique, appuyez sur ^3[{+tact}]"
+KILLHOUSE_ACCURACY_BONUS,Bonus de précision :+
+KILLHOUSE_ACCURACY_BONUS_TR,Bonus de précision : -&&1 s
+KILLHOUSE_ACCURACY_BONUS_ZERO,Bonus de précision :+0.0
+KILLHOUSE_ACCURACY_BONUS_ZERO_TR,Bonus de précision : 0.0
+KILLHOUSE_ACCURACY_LABEL_TR,Précision : &&1%
+KILLHOUSE_AXIS_OPTION_MENU1,Inverser vos commandes
+KILLHOUSE_AXIS_OPTION_MENU1B,pour regarder en haut et en bas ?
+KILLHOUSE_AXIS_OPTION_MENU1_ALL,Inverser vos commandes pour regarder en haut et en bas ?
+KILLHOUSE_AXIS_OPTION_MENU2,Remettre vos commandes
+KILLHOUSE_AXIS_OPTION_MENU2B,comme elles étaient ?
+KILLHOUSE_AXIS_OPTION_MENU2_ALL,Garder vos commandes ainsi ?
+KILLHOUSE_C4_OBJECTIVE,"Quand poser du C4 est votre objectif, un marqueur lumineux\nindique où le poser."
+KILLHOUSE_C4_PICKUP,Maintenez ^3&&1^7 pour ramasser le C4.
+KILLHOUSE_CIVVIES_KILLED_TR,Civils : &&1/11
+KILLHOUSE_CLEAR_THE_CARGOSHIP_BRIDGE,Nettoyez la maquette de la passerelle du cargo.
+KILLHOUSE_CLIMB_THE_LADDER,Montez à l'échelle.
+KILLHOUSE_CLIMB_THE_LADDER1,Montez à l'échelle
+KILLHOUSE_COMPLETE_THE_DECK_MOCKUP,Terminez la maquette du pont.
+KILLHOUSE_DEBRIEF_WITH_CPT_PRICE,Débriefing avec le capitaine Price.
+KILLHOUSE_DECK_LABEL,Pont du cargo
+KILLHOUSE_DETONATE_C4,Appuyez sur ^3[{+attack}]^7 pour faire exploser.
+KILLHOUSE_DIFFERENT_PENETRATION,N'oubliez pas : certaines armes touchent les cibles à travers les objets.\nChaque arme a son propre pouvoir de pénétration.
+KILLHOUSE_ENEMIES_KILLED,Ennemis tués : &&1/11
+KILLHOUSE_ENEMIES_KILLED_TR,Cibles : &&1/24
+KILLHOUSE_ENTER_STATION_NUMBER,Entrez au poste numéro 1 et visez.
+KILLHOUSE_ENTER_THE_SAFETY_PIT,Entrez dans la fosse de sécurité.
+KILLHOUSE_EQUIP_THE_MP5_AND_PICK,Équipez le MP5 et ramassez 4 grenades flash.
+KILLHOUSE_EVALUATED_EASY_TR,Recrue
+KILLHOUSE_EVALUATED_HARD_TR,Aguerri
+KILLHOUSE_EVALUATED_LABEL_TR,Évaluation du talent
+KILLHOUSE_EVALUATED_NORMAL_TR,Normal
+KILLHOUSE_EVALUATED_TRY_AGAIN_TR,"Échec, recommencez"
+KILLHOUSE_EVALUATED_VETERAN_TR,Vétéran
+KILLHOUSE_FIRED_NEAR_FRIENDLY,Vous avez mis un coéquipier en danger.
+KILLHOUSE_FIRE_AT_THE_WALL_WITH,Tirez sur le mur portant le numéro un.
+KILLHOUSE_FIRE_YOUR_GRENADE_LAUNCHER,"Tirez au lance-grenades dans les fenêtres cinq, six et sept."
+KILLHOUSE_FLASHBANGS_NEEDED,Grenades flash requises : &&1/2
+KILLHOUSE_GET_A_PISTOL_FROM_THE,Prenez un pistolet là où vous avez pris le fusil.
+KILLHOUSE_GO_OUTSIDE_AND_REPORT,Sortez et présentez-vous au sergent Newcastle.
+KILLHOUSE_HINT,Appuyez sur ^3[{pause}]^7 pour voir vos objectifs
+KILLHOUSE_HINT_ADS,Maintenez ^3[{+attack}]^7 pour viser avec votre arme.
+KILLHOUSE_HINT_ADS_360,Maintenez ^3[{+attack}]^7 pour viser avec votre arme.
+KILLHOUSE_HINT_ADS_ACCURACY,Tirer au jugé n'est jamais aussi\nprécis que viser.
+KILLHOUSE_HINT_ADS_SWITCH,Relâchez et appuyez sur ^3[{+speed}]^7 pour passer\nautomatiquement à une cible proche.
+KILLHOUSE_HINT_ADS_SWITCH_SHOULDER,Relâchez puis maintenez ^3[{+speed}]^7 pour\npasser vite à une cible proche.
+KILLHOUSE_HINT_ADS_SWITCH_THROW,Relâchez et appuyez sur ^3[{+speed_throw}]^7 pour passer\nautomatiquement à une cible proche.
+KILLHOUSE_HINT_ADS_SWITCH_THROW_SHOULDER,Relâchez puis maintenez ^3[{+speed_throw}]^7 pour\npasser vite à une cible proche.
+KILLHOUSE_HINT_ADS_THROW,Maintenez ^3[{+speed_throw}]^7 pour viser avec votre arme.
+KILLHOUSE_HINT_ADS_THROW_360,Maintenez ^3[{+speed_throw}]^7 pour viser avec votre arme.
+KILLHOUSE_HINT_ADS_TOGGLE,Appuyez sur ^3[{toggleads}]^7 pour viser.
+KILLHOUSE_HINT_ADS_TOGGLE_THROW,Appuyez sur ^3[{+toggleads_throw}]^7 pour viser avec votre arme.
+KILLHOUSE_HINT_APPROACH_C4_THROW,Approchez de la voiture.
+KILLHOUSE_HINT_APPROACH_MELEE,Approchez de la pastèque.
+KILLHOUSE_HINT_ATTACK,Appuyez sur ^3[{+attack}]^7 pour tirer.
+KILLHOUSE_HINT_ATTACK_PC,Appuyez sur ^3[{+attack}]^7 pour tirer.
+KILLHOUSE_HINT_BREATH_BINOCULARS,Maintenez ^3[{+breath_binoculars}]^7 pour stabiliser votre souffle.
+KILLHOUSE_HINT_BREATH_MELEE,Maintenez ^3[{+melee_breath}]^7 pour stabiliser votre souffle.
+KILLHOUSE_HINT_BREATH_SPRINT,Maintenez ^3[{+breath_sprint}]^7 pour stabiliser votre souffle.
+KILLHOUSE_HINT_C4_ICON,Une icône de C4 apparaît maintenant à l'écran.
+KILLHOUSE_HINT_CHECK_OBJECTIVES_SCORES,Appuyez sur ^3[{+scores}]^7 pour voir vos objectifs.
+KILLHOUSE_HINT_CHECK_OBJECTIVES_SCORES_PS3,Appuyez sur la touche START pour voir vos objectifs.
+KILLHOUSE_HINT_CROSSHAIR_CHANGES,"Remarquez que votre réticule s'élargit quand vous tirez.\nPlus il est grand, moins vous êtes précis."
+KILLHOUSE_HINT_CROUCH,Appuyez sur ^3[{gocrouch}]^7 pour vous accroupir.
+KILLHOUSE_HINT_CROUCH_HOLD,Maintenez ^3[{+movedown}]^7 pour vous accroupir et gagner en précision
+KILLHOUSE_HINT_CROUCH_STANCE,Appuyez sur ^3[{+stance}]^7 pour vous accroupir.
+KILLHOUSE_HINT_CROUCH_TOGGLE,Appuyez sur ^3[{togglecrouch}]^7 pour vous accroupir.
+KILLHOUSE_HINT_EQUIP_C4,Appuyez sur ^3[{+actionslot 2}]^7 pour prendre le C4.
+KILLHOUSE_HINT_EQUIP_LAUNCHER,Prenez le lance-grenades
+KILLHOUSE_HINT_EXPLOSIVES,Approchez des charges explosives et maintenez ^3[{+activate}]^7 pour les ramasser.
+KILLHOUSE_HINT_EXPLOSIVES_PLANT,Approchez du marqueur lumineux et appuyez sur ^3[{+activate}]^7 pour poser le C4.
+KILLHOUSE_HINT_EXPLOSIVES_PLANT_RELOAD,Approchez du marqueur lumineux et appuyez sur ^3[{+usereload}]^7 pour poser le C4.
+KILLHOUSE_HINT_EXPLOSIVES_RELOAD,Approchez des charges explosives et maintenez ^3[{+usereload}]^7 pour les ramasser.
+KILLHOUSE_HINT_FIREMODE,Appuyez sur ^3[{weapalt}]^7 pour passer au lance-grenades.
+KILLHOUSE_HINT_FLASH,Appuyez sur ^3[{+smoke}]^7 pour lancer une grenade flash.
+KILLHOUSE_HINT_FRAG,Appuyez sur ^3[{+frag}]^7 pour lancer une grenade à fragmentation.
+KILLHOUSE_HINT_GL_TOO_LOW,"Au lance-grenades, il faut viser au-dessus de la cible."
+KILLHOUSE_HINT_GRENADE_ICON,Remarquez l'icône de grenade à l'écran
+KILLHOUSE_HINT_GRENADE_TOO_LOW,"À la grenade, il faut viser au-dessus de la cible."
+KILLHOUSE_HINT_HIP_ATTACK,Appuyez sur ^3[{+attack}]^7 pour tirer au jugé.
+KILLHOUSE_HINT_HIP_ATTACK_PC,Appuyez sur ^3[{+attack}]^7 pour tirer au jugé.
+KILLHOUSE_HINT_HOLDING_SPRINT,Inutile de maintenir ^3[{+sprint}]^7 pour continuer à sprinter.
+KILLHOUSE_HINT_HOLDING_SPRINT_BREATH,Inutile de maintenir ^3[{+breath_sprint}]^7 pour continuer à sprinter.
+KILLHOUSE_HINT_HUD_CHANGES,Remarquez que l'affichage change pour\nmontrer l'objet équipé.
+KILLHOUSE_HINT_JUMP,"Debout, appuyez sur ^3[{+moveup}]^7 pour sauter."
+KILLHOUSE_HINT_JUMP_STAND,"Debout, appuyez sur ^3[{+gostand}]^7 pour sauter."
+KILLHOUSE_HINT_LADDER,Regardez vers le haut de l'échelle et avancez pour monter.
+KILLHOUSE_HINT_LAUNCHER_ATTACK,Appuyez puis relâchez ^3[{+attack}]^7 pour tirer une grenade de 40mm.
+KILLHOUSE_HINT_LAUNCHER_ICON,Remarquez l'icône de lance-grenades sur l'affichage.
+KILLHOUSE_HINT_MANTLE,Touchez l'obstacle et appuyez sur ^3[{+gostand}]^7 pour l'escalader.
+KILLHOUSE_HINT_MELEE,Appuyez sur ^3[{+melee}]^7 près du melon pour le poignarder.
+KILLHOUSE_HINT_MELEE_BREATH,Appuyez sur ^3[{+breath_binoculars}]^7 près du melon pour le poignarder.
+KILLHOUSE_HINT_MELEE_BREATH_CLICK,Cliquez sur ^3[{+breath_binoculars}]^7 près du melon pour le poignarder.
+KILLHOUSE_HINT_MELEE_CLICK,Cliquez sur ^3[{+melee}]^7 près du melon pour le poignarder.
+KILLHOUSE_HINT_MELEE_TARGET,Approchez de la cible et appuyez sur ^3[{+melee}]^7 pour utiliser votre couteau
+KILLHOUSE_HINT_MOVEBACK,Appuyez sur ^3[{+back}]^7 pour reculer
+KILLHOUSE_HINT_MOVEFORWARD,Appuyez sur ^3[{+forward}]^7 pour avancer
+KILLHOUSE_HINT_MOVELEFT,Appuyez sur ^3[{+moveleft}]^7 pour aller à gauche
+KILLHOUSE_HINT_MOVERIGHT,Appuyez sur ^3[{+moveright}]^7 pour aller à droite
+KILLHOUSE_HINT_MOVE_AROUND,"Appuyez sur ^3[{+forward}],[{+back}],[{+moveleft}],[{+moveright}]^7 pour vous déplacer"
+KILLHOUSE_HINT_OBJECTIVE_MARKER,"L'indicateur d'objectif est au milieu, \nen bas de l'écran."
+KILLHOUSE_HINT_OBJECTIVE_REMINDER,"Quand le cercle jaune est au milieu de\nla boussole, vous faites face à votre objectif."
+KILLHOUSE_HINT_OBJECTIVE_REMINDER2,"Tournez jusqu'à ce que le cercle jaune de la boussole\nsoit aligné avec les repères blancs, puis avancez\npour trouver votre objectif."
+KILLHOUSE_HINT_PRIMARY_SWAP,Appuyez sur ^3[{weapnext}]^7 pour passer à votre arme principale.
+KILLHOUSE_HINT_PRONE,Appuyez sur ^3[{goprone}]^7 pour vous allonger.
+KILLHOUSE_HINT_PRONE_DOUBLE,Appuyez deux fois sur ^3[{lowerstacnce}]^7 pour vous allonger.
+KILLHOUSE_HINT_PRONE_HOLD,Maintenez ^3[{+prone}]^7 pour vous allonger.
+KILLHOUSE_HINT_PRONE_STANCE,Maintenez ^3[{+stance}]^7 pour vous allonger.
+KILLHOUSE_HINT_PRONE_TOGGLE,Appuyez sur ^3[{toggleprone}]^7 pour vous allonger.
+KILLHOUSE_HINT_RELOAD,Appuyez sur ^3[{+reload}]^7 pour recharger votre arme.
+KILLHOUSE_HINT_RELOAD_USE,Appuyez sur ^3[{+usereload}]^7 pour recharger votre arme.
+KILLHOUSE_HINT_SELECT_LAUNCHER,Appuyez sur ^3[{weapnext}]^7 pour revenir au lance-grenades
+KILLHOUSE_HINT_SIDEARM,Appuyez sur ^3[{weaponslot primaryb}]^7 pour passer à votre arme de poing.
+KILLHOUSE_HINT_SIDEARM_RELOAD,Appuyez sur ^3[{+reload}]^7 pour charger votre arme de poing.
+KILLHOUSE_HINT_SIDEARM_RELOAD_USE,Appuyez sur ^3[{+usereload}]^7 pour charger votre arme de poing.
+KILLHOUSE_HINT_SIDEARM_SWAP,Appuyez sur ^3[{weapnext}]^7 pour passer à votre arme de poing.
+KILLHOUSE_HINT_SPRINT,Cliquez sur ^3[{+sprint}]^7 en avançant pour sprinter.
+KILLHOUSE_HINT_SPRINT_BREATH,Cliquez sur ^3[{+breath_sprint}]^7 en avançant pour sprinter.
+KILLHOUSE_HINT_SPRINT_BREATH_PC,Appuyez sur ^3[{+breath_sprint}]^7 en avançant pour sprinter.
+KILLHOUSE_HINT_SPRINT_PC,Appuyez sur ^3[{+sprint}]^7 en avançant pour sprinter.
+KILLHOUSE_HINT_STAND,Appuyez sur ^3[{+gostand}]^7 pour vous lever.
+KILLHOUSE_HINT_STAND_STANCE,Appuyez sur ^3[{+stance}]^7 pour vous lever.
+KILLHOUSE_HINT_STOP_ADS,Touchez les cibles en tirant au jugé.\nRelâchez ^3[{+speed}]^7 pour ne plus viser.
+KILLHOUSE_HINT_STOP_ADS2,Relâchez ^3[{+speed}]^7 pour ne plus viser
+KILLHOUSE_HINT_STOP_ADS2_THROW,Relâchez ^3[{+speed_throw}]^7 pour ne plus viser
+KILLHOUSE_HINT_STOP_ADS2_TOGGLE,Appuyez sur ^3[{toggleads}]^7 pour ne plus viser
+KILLHOUSE_HINT_STOP_ADS2_TOGGLE_THROW,Appuyez sur ^3[{+toggleads_throw}]^7 pour ne plus viser
+KILLHOUSE_HINT_STOP_ADS_THROW,Touchez les cibles en tirant au jugé.\nRelâchez ^3[{+speed_throw}]^7 pour ne plus viser.
+KILLHOUSE_HINT_STOP_ADS_TOGGLE,Touchez les cibles en tirant au jugé.\nAppuyez sur ^3[{toggleads}]^7 pour ne plus viser.
+KILLHOUSE_HINT_STOP_ADS_TOGGLE_THROW,Touchez les cibles en tirant au jugé.\nAppuyez sur ^3[{+toggleads_throw}]^7 pour ne plus viser.
+KILLHOUSE_HINT_SUPPLY_FRAG_GRENADE,Reprenez des grenades à fragmentation sur la table
+KILLHOUSE_HINT_SWAP,Approchez du fusil à lance-grenades et maintenez ^3[{+activate}]^7.
+KILLHOUSE_HINT_SWAP_RELOAD,Approchez du fusil à lance-grenades et maintenez ^3[{+usereload}]^7.
+KILLHOUSE_HINT_THROW_C4,Appuyez sur ^3[{+throw}]^7 pour lancer le C4.
+KILLHOUSE_HINT_THROW_C4_SPEED,Appuyez sur ^3[{+speed_throw}]^7 pour lancer le C4.
+KILLHOUSE_HINT_THROW_C4_TOGGLE,Appuyez sur ^3[{+toggleads_throw}]^7 pour lancer le C4.
+KILLHOUSE_HIT_FRIENDLY,Vous avez touché une cible alliée.
+KILLHOUSE_HUD_ENTER_SAFTY_PIT,Entrez dans la fosse de sécurité
+KILLHOUSE_HUD_FIRE_LAUNCHER_INTO_WINDOWS,Tirez au lance-grenades dans les fenêtres
+KILLHOUSE_HUD_FIRE_LAUNCHER_ON_WALL,Tirez au lance-grenades sur le mur
+KILLHOUSE_HUD_FIRE_TRAINING,Entraînement au tir : touchez les cibles
+KILLHOUSE_HUD_GOTO_OBSTACLE_YARD,Entrez sur le parcours d'obstacles
+KILLHOUSE_HUD_GO_OUTSIDE_TO_FINISH,Quittez la zone d'entraînement pour terminer
+KILLHOUSE_HUD_GO_TO_STATION_ONE,Allez au poste un
+KILLHOUSE_HUD_LOOK_TRAINING,Entraînement au regard
+KILLHOUSE_HUD_MELEE_TARGET,Poignardez la cible
+KILLHOUSE_HUD_MOVE_TO_FIRE_RANGE,Entrez au stand de tir
+KILLHOUSE_HUD_PICKUP_GRENADES,Ramassez les grenades
+KILLHOUSE_HUD_PICKUP_GRENADE_LAUNCHER,Ramassez le lance-grenades
+KILLHOUSE_HUD_PICKUP_PISTOL,Ramassez le pistolet
+KILLHOUSE_HUD_PICKUP_RIFLE_ON_TABLE,Prenez le fusil sur la table
+KILLHOUSE_HUD_RETURN_TO_SAFTY_PIT,Retournez dans la fosse de sécurité
+KILLHOUSE_HUD_RUN_COURSE_WITH_SOLDIERS,Faites le parcours avec les autres soldats
+KILLHOUSE_HUD_SWITCH_YOUR_WEAPONS,Changez d'arme
+KILLHOUSE_HUD_THROW_FRAG_INTO_WINDOWS,Lancez des grenades dans les fenêtres
+KILLHOUSE_INTROSCREEN_LINE_1,"""Camp d'entraînement"""
+KILLHOUSE_INTROSCREEN_LINE_2,20 juillet 2013 [{FAKE_INTRO_TIME:06:28:08}]\n
+KILLHOUSE_INTROSCREEN_LINE_3,Lieu : classifié
+KILLHOUSE_INTROSCREEN_LINE_4,"Sergent ""Soap"" MacTavish"
+KILLHOUSE_INTROSCREEN_LINE_5,22e régiment du SAS
+KILLHOUSE_IW_BEST_TIME,Meilleur temps AS : 
+KILLHOUSE_IW_DECK_TIME,Temps IW sur le pont : 
+KILLHOUSE_KILLED_CIVVIES_NONE_TR,Civils tués : aucun
+KILLHOUSE_KILLED_CIVVIES_PENALTY_TR,Civils tués : +&&1 s
+KILLHOUSE_LOOK_DOWN,Bien ! Tirez maintenant la ^3souris^7 vers vous pour regarder en bas
+KILLHOUSE_LOOK_DOWN_INVERTED,Bien ! Poussez maintenant la ^3souris^7 en avant pour regarder en bas
+KILLHOUSE_LOOK_UP,Poussez la ^3souris^7 en avant pour regarder en haut
+KILLHOUSE_LOOK_UP_INVERTED,Tirez la ^3souris^7 vers vous pour regarder en haut
+KILLHOUSE_MARINE3_USE_SIDEARM,Soldat ! Utilisez votre arme de poing !
+KILLHOUSE_MELEE_THE_TARGET,Poignardez la cible avec votre couteau
+KILLHOUSE_MELEE_THE_WATERMELON,Poignardez la pastèque avec votre couteau.
+KILLHOUSE_MISSED_ENEMY_PENALTY_NONE_TR,Ennemis ratés : aucun
+KILLHOUSE_MISSED_ENEMY_PENALTY_TR,Ennemis ratés : +&&1 s
+KILLHOUSE_MISSED_FLASHBANG_PENALTY,Grenades flash ratées : +&&1 s
+KILLHOUSE_MISSED_FLASHBANG_PENALTY_NONE,Grenades flash ratées : aucune
+KILLHOUSE_OBJ_COURSE,Terminez vite le parcours et touchez les cibles ennemies
+KILLHOUSE_OBJ_EXPL_TRAINING,Terminez l'entraînement aux explosifs avec le sergent Newcastle
+KILLHOUSE_OBJ_FIREARM_TRAINING,Terminez l'entraînement au tir avec Tiny Man
+KILLHOUSE_OBJ_SSDD_TRAINING,Terminez l'entraînement au combat rapproché
+KILLHOUSE_PICK_UP_A_RIFLE_FROM,Prenez un fusil sur la table.
+KILLHOUSE_PICK_UP_THE_C4_EXPLOSIVE,Ramassez le C4.
+KILLHOUSE_PICK_UP_THE_FRAG_GRENADES,Ramassez les grenades à fragmentation.
+KILLHOUSE_PICK_UP_THE_RIFLE_WITH,Ramassez le fusil à lance-grenades.
+KILLHOUSE_PLANT_THE_C4_EXPLOSIVE,Posez le C4 à l'endroit lumineux.
+KILLHOUSE_RECOMMENDED_EASY,Recrue
+KILLHOUSE_RECOMMENDED_HARD,Aguerri
+KILLHOUSE_RECOMMENDED_LABEL,Recommandé
+KILLHOUSE_RECOMMENDED_LABEL2,difficulté :
+KILLHOUSE_RECOMMENDED_NORMAL,Normal
+KILLHOUSE_RECOMMENDED_VETERAN,Vétéran
+KILLHOUSE_REPORT_TO_CAPTAIN_PRICE,Utilisez l'indicateur d'objectif pour trouver le capitaine Price.
+KILLHOUSE_RETURN_TO_THE_SAFETY,Retournez dans la fosse de sécurité et prenez le lance-grenades.
+KILLHOUSE_RUN_THE_OBSTACLE_COURSE,Faites le parcours d'obstacles.
+KILLHOUSE_SHIP_DIDNT_SPRINT,Vous n'avez pas sprinté.
+KILLHOUSE_SHIP_JUMPED_OFF,Vous avez raté la corde.
+KILLHOUSE_SHIP_JUMPED_TOO_EARLY,Vous avez sauté trop tôt.
+KILLHOUSE_SHIP_LABEL,Passerelle du cargo
+KILLHOUSE_SHIP_OUT_OF_FLASH,Vous n'avez pas assez de grenades flash pour finir.
+KILLHOUSE_SHIP_TOO_SLOW,Vous avez été trop lent.
+KILLHOUSE_SHIP_TRY_AGAIN,Bonne chance.
+KILLHOUSE_SHOOT_A_TARGET_THROUGH,Tirez sur une cible à travers le bois.
+KILLHOUSE_SHOOT_EACH_TARGET_AS,Touchez chaque cible le plus vite possible.
+KILLHOUSE_SHOOT_EACH_TARGET_PISTOL,Touchez chaque cible au pistolet
+KILLHOUSE_SHOOT_EACH_TARGET_WHILE,Touchez chaque cible en visant.
+KILLHOUSE_SHOOT_EACH_TARGET_WHILE1,Touchez chaque cible en tirant au jugé.
+KILLHOUSE_SLIDE_DOWN_THE_ROPE,Descendez à la corde.\n
+KILLHOUSE_SPLASH_AREA_CLEARED,Zone nettoyée
+KILLHOUSE_SPLASH_FLASH_MISSED,Grenade flash non lancée
+KILLHOUSE_SWITCH_TO_YOUR_PISTOL,Passez à votre pistolet
+KILLHOUSE_SWITCH_TO_YOUR_RIFLE,"Passez à votre fusil, puis revenez au pistolet."
+KILLHOUSE_THROW_A_GRENADE,Lancez une grenade sur les cibles
+KILLHOUSE_THROW_A_GRENADE_INTO,"Lancez une grenade dans les fenêtres deux, trois et quatre."
+KILLHOUSE_TRY_SPRINT_AGAIN,Retournez au cercle rouge\net sprintez à nouveau
+KILLHOUSE_USE_ROPE,Appuyez sur^3 &&1 ^7pour descendre à la corde.
+KILLHOUSE_USE_YOUR_OBJECTIVE_INDICATOR,Utilisez l'indicateur d'objectif pour trouver le stand de tir.\n
+KILLHOUSE_WASTE_FLASH,"Bon sang, vous avez gâché une grenade flash"
+KILLHOUSE_YOUR_DECK_TIME,Votre temps sur le pont : 
+KILLHOUSE_YOUR_FINAL_TIME,Votre temps final : 
+KILLHOUSE_YOUR_FINAL_TIME_TR,Temps final : &&1 s
+KILLHOUSE_YOUR_TIME,Votre temps : 
+KILLHOUSE_YOUR_TIME_IN_SECONDS_TR,Temps : &&1 s
+KILLHOUSE_YOUR_TIME_TR,Chrono : 
+PMC_CACHE_USE_HINT,Appuyez sur ^3&&1^7 pour refaire le plein de munitions
+PMC_CHARACTER_ASSAULT,Assaut
+PMC_CHARACTER_DEMOLITION,Démolition
+PMC_CHARACTER_GRENADIER,Grenadier
+PMC_CHARACTER_GUNNER,Mitrailleur lourd
+PMC_CHARACTER_SNIPER,Tireur d'élite
+PMC_CLAYMORE_PICKUP,Maintenez ^3&&1^7 pour ramasser une Claymore
+PMC_DEADQUOTE_HINT1,"Astuce\nTenez les ennemis à distance du DSM pendant le téléchargement !\nS'ils l'interrompent, il faudra recommencer."
+PMC_DEADQUOTE_HINT2,Astuce\nProtégez le DSM pendant le téléchargement. Utilisez des Claymores et des mitrailleuses automatiques
+PMC_DEADQUOTE_HINT3,"Astuce\nAppuyez sur ^3[{+actionslot 4}]^7 pour allumer le laser, puis sur ^3[{+attack}]^7 pour désigner une cible au Stryker\n"
+PMC_DEADQUOTE_HINT4,Astuce\nPréparez vos défenses avant de lancer le téléchargement
+PMC_DEBUG_ENEMY_COUNT,Ennemis en vie : &&1
+PMC_DEBUG_SPAWNER_COUNT,Points d'apparition ennemis : &&1
+PMC_DEBUG_VEHICLE_COUNT,Véhicules en service : &&1
+PMC_DEFEND_FAILED,Tenez les ennemis à distance de l'objectif !
+PMC_DIFFICULTY_HEAVY,Forte
+PMC_DIFFICULTY_HEAVY_DESC,Forte densité d'ennemis. De nombreux ennemis occupent le niveau. Vous risquez de ne pas survivre.
+PMC_DIFFICULTY_LIGHT,Légère
+PMC_DIFFICULTY_LIGHT_DESC,Faible densité d'ennemis.
+PMC_DIFFICULTY_MAXIMUM,Maximum
+PMC_DIFFICULTY_MAXIMUM_DESC,Densité d'ennemis extrême. Seule l'élite peut accomplir cette mission.
+PMC_DIFFICULTY_MODERATE,Modérée
+PMC_DIFFICULTY_MODERATE_DESC,Densité d'ennemis modérée. Avancez avec prudence.
+PMC_DOWNLOAD_COMPLETE,Téléchargement terminé !
+PMC_DOWNLOAD_INTERRUPTED,Téléchargement interrompu !
+PMC_DOWNLOAD_STOPPED,L'ennemi a coupé la liaison du DSM avec l'ordinateur
+PMC_DSM_CONNECTING,Connexion... &&1%
+PMC_DSM_INIT,Initialisation... &&1%
+PMC_DSM_LOCATE,Recherche des fichiers... &&1%
+PMC_DSM_LOGIN,Contournement de l'accès... &&1%
+PMC_DSM_PROGRESS,Fichiers copiés : 
+PMC_DSM_USE_HINT,Maintenez ^3&&1^7 pour lancer le téléchargement
+PMC_ENEMIES_REMAINING,Ennemis restants : &&1
+PMC_HINT_USELAPTOP,Maintenez ^3&&1^7 pour utiliser l'ordinateur.
+PMC_HQ_DAMAGE,Dégâts du QG
+PMC_HQ_RECOVERING_INTEL,Récupération des renseignements...
+PMC_LASER_HINT1,Appuyez sur^3 [{+actionslot 4}] ^7pour désigner une cible au Stryker
+PMC_LASER_HINT2,Appuyez sur^3 [{+attack}] ^7pour confirmer la zone visée
+PMC_OBJECTIVE_ABORT_CODES,Récupérez les renseignements ennemis.
+PMC_OBJECTIVE_DEFEND,Survivez jusqu'à la fin du temps.
+PMC_OBJECTIVE_EXTRACT,Atteignez la zone d'extraction.
+PMC_OBJECTIVE_FAILED,Mission échouée. L'objectif n'a pas été rempli à temps.
+PMC_OBJECTIVE_KILL_ENEMIES,Éliminez tous les ennemis.
+PMC_OBJECTIVE_KILL_ENEMIES_REMAINING,Éliminez tous les ennemis [ &&1 restants ].
+PMC_OBJECTIVE_SETUP_DEFENSES,Préparez une position défensive avant l'attaque ennemie.
+PMC_OBJ_EXTRACT,Retournez au Stryker pour l'extraction
+PMC_OBJ_HARDENED,Téléchargez les données de chaque ordinateur
+PMC_OBJ_REGULAR,Téléchargez les données de chaque ordinateur
+PMC_OBJ_VETERAN,Téléchargez les données de chaque ordinateur
+PMC_PMC_CONTRACT_1_DESC,Mission de nettoyage. Trouvez et tuez 25 ennemis. Attention aux mitrailleuses automatiques et aux hélicoptères ennemis.
+PMC_PMC_CONTRACT_1_NAME,Contrat d'élimination à $500
+PMC_PMC_CONTRACT_1_PLAYERS,1-2 joueurs
+PMC_PMC_CONTRACT_1_PRIZE,$100 par ennemi\nBonus de $500 en fin de mission
+PMC_PMC_CONTRACT_1_THREAT,^2Niveau de menace vert
+PMC_PMC_CONTRACT_1_UNLOCK,Ce contrat est débloqué par défaut
+PMC_PMC_CONTRACT_2_DESC,"Mission chronométrée. Infiltrez la position ennemie, prenez un ordinateur contenant des renseignements, puis repliez-vous."
+PMC_PMC_CONTRACT_2_NAME,Mission de reconnaissance à $2000
+PMC_PMC_CONTRACT_2_PLAYERS,1-2 joueurs
+PMC_PMC_CONTRACT_2_PRIZE,$100 par ennemi\nBonus de $2000 en fin de mission
+PMC_PMC_CONTRACT_2_THREAT,^1Niveau de menace rouge
+PMC_PMC_CONTRACT_2_UNLOCK,Ce contrat est débloqué par défaut
+PMC_PMC_CONTRACT_3_DESC,Repoussez une contre-attaque ennemie jusqu'à l'arrivée des renforts. Placez des mitrailleuses automatiques et utilisez les caches d'armes pour préparer votre défense.
+PMC_PMC_CONTRACT_3_NAME,Contrat 'Tenir bon' à $1500
+PMC_PMC_CONTRACT_3_PLAYERS,1-2 joueurs
+PMC_PMC_CONTRACT_3_PRIZE,$100 par ennemi\nBonus de $1500 en fin de mission
+PMC_PMC_CONTRACT_3_THREAT,^3Niveau de menace jaune
+PMC_PMC_CONTRACT_3_UNLOCK,Ce contrat est débloqué par défaut
+PMC_PMC_CONTRACT_4_DESC,Mission de nettoyage. Trouvez et tuez 85 ennemis. Attention aux mitrailleuses automatiques et aux hélicoptères ennemis.
+PMC_PMC_CONTRACT_4_NAME,Contrat d'élimination à $2000
+PMC_PMC_CONTRACT_4_PLAYERS,1-2 joueurs
+PMC_PMC_CONTRACT_4_PRIZE,$100 par ennemi\nBonus de $2000 en fin de mission
+PMC_PMC_CONTRACT_4_THREAT,^1Niveau de menace rouge
+PMC_PMC_CONTRACT_4_UNLOCK,Ce contrat est débloqué par défaut
+PMC_PMC_CONTRACT_5_DESC,Escortez les troupes alliées jusqu'à leur objectif avec le soutien aérien d'un AC-130
+PMC_PMC_CONTRACT_5_NAME,Escorte AC-130 à $3000
+PMC_PMC_CONTRACT_5_PLAYERS,1-2 joueurs
+PMC_PMC_CONTRACT_5_PRIZE,$25 par ennemi\nBonus de $3000 en fin de mission
+PMC_PMC_CONTRACT_5_THREAT,^3Niveau de menace jaune
+PMC_PMC_CONTRACT_5_UNLOCK,Ce contrat est débloqué par défaut
+PMC_PMC_CONTRACT_6_DESC,Rampez en tenue ghillie et éliminez les ennemis en silence
+PMC_PMC_CONTRACT_6_NAME,Contrat de tireur d'élite à $3000
+PMC_PMC_CONTRACT_6_PLAYERS,1-2 joueurs
+PMC_PMC_CONTRACT_6_PRIZE,$150 par ennemi\nBonus de $3000 en fin de mission
+PMC_PMC_CONTRACT_6_THREAT,^3Niveau de menace jaune
+PMC_PMC_CONTRACT_6_UNLOCK,Ce contrat est débloqué par défaut
+PMC_PMC_CONTRACT_7_DESC,"Coopérez avec les 'bons' Russes pour secourir votre informateur, Nikolai."
+PMC_PMC_CONTRACT_7_NAME,Contrat Black-out à $2500
+PMC_PMC_CONTRACT_7_PLAYERS,1-2 joueurs
+PMC_PMC_CONTRACT_7_PRIZE,$50 par ennemi\nBonus de $2500 en fin de mission
+PMC_PMC_CONTRACT_7_THREAT,^3Niveau de menace jaune
+PMC_PMC_CONTRACT_7_UNLOCK,Ce contrat est débloqué par défaut
+PMC_PMC_CONTRACT_8_DESC,description de la mission 8
+PMC_PMC_CONTRACT_8_NAME,Contrat d'infiltration à $15000
+PMC_PMC_CONTRACT_8_PLAYERS,1-2 joueurs
+PMC_PMC_CONTRACT_8_PRIZE,$100 par ennemi\nBonus de $15000 en fin de mission
+PMC_PMC_CONTRACT_8_THREAT,^1Niveau de menace rouge
+PMC_PMC_CONTRACT_8_UNLOCK,Débloquez ce contrat en réussissant un contrat d'objectif avec au moins 2 minutes restantes.
+PMC_PMC_CONTRACT_9_DESC,Aux grands maux les grands remèdes. Assassinez le dirigeant russe sans vous faire prendre.
+PMC_PMC_CONTRACT_9_NAME,Contrat d'assassinat à $50000
+PMC_PMC_CONTRACT_9_PLAYERS,1-2 joueurs
+PMC_PMC_CONTRACT_9_PRIZE,$50 par ennemi\nBonus de $50000 en fin de mission
+PMC_PMC_CONTRACT_9_THREAT,^1Niveau de menace rouge
+PMC_PMC_CONTRACT_9_UNLOCK,Débloquez ce contrat en réussissant Évasion du tireur d'élite en difficulté Vétéran.
+PMC_PMC_CONTRACT_CUSTOM,Créer un contrat
+PMC_PMC_CONTRACT_CUSTOM_DESC,"Créez votre propre contrat PMC. Choisissez la carte, le mode et les réglages."
+PMC_PMC_CONTRACT_CUSTOM_NAME,Créer un contrat
+PMC_PMC_CRASH,PMC Crash
+PMC_PMC_CROSSFIRE,PMC Feu croisé
+PMC_PMC_CUSTOM_CONTRACT_DEFEND,Défendre
+PMC_PMC_CUSTOM_CONTRACT_DENSITY,Densité d'ennemis
+PMC_PMC_CUSTOM_CONTRACT_DENSITY_HEAVY,Forte
+PMC_PMC_CUSTOM_CONTRACT_DENSITY_LIGHT,Légère
+PMC_PMC_CUSTOM_CONTRACT_DENSITY_MAXIMUM,Maximum
+PMC_PMC_CUSTOM_CONTRACT_DENSITY_MODERATE,Modérée
+PMC_PMC_CUSTOM_CONTRACT_ELIMINATION,Élimination
+PMC_PMC_CUSTOM_CONTRACT_ENABLE_VEHICLES,Véhicules ennemis
+PMC_PMC_CUSTOM_CONTRACT_OBJECTIVE,Objectif
+PMC_PMC_CUSTOM_CONTRACT_TYPE,Type de contrat
+PMC_PMC_GAME_SETTINGS,Réglages de partie PMC
+PMC_PMC_HIGHRISE,PMC Gratte-ciel
+PMC_PMC_MAP,Carte
+PMC_PMC_START_CONTRACT,Déployer
+PMC_PMC_STRIKE,PMC Frappe
+PMC_SELECT_DENSITY,Choisir la densité d'ennemis
+PMC_SELECT_GAMETYPE,Choisir le type de partie
+PMC_SPECTATING,Mode spectateur
+PMC_START_ATTACK_HINT,Approchez de l'ordinateur pour passer la préparation.
+PMC_START_ATTACK_USE_HINT,Maintenez ^3&&1^7 sur l'ordinateur pour passer la préparation.
+PMC_TIME_REMAINING,Temps restant : &&1
+PMC_TIME_UNTIL_ATTACK,Temps avant l'attaque : &&1
+PMC_TYPE_DEFEND,Défendre
+PMC_TYPE_DEFEND_DESC,Préparez une position défensive et restez en vie jusqu'à la fin du temps.
+PMC_TYPE_ELIMINATION,Élimination
+PMC_TYPE_ELIMINATION_DESC,"Éliminez toutes les menaces du niveau, sans limite de temps."
+PMC_TYPE_OBJECTIVE,Objectif
+PMC_TYPE_OBJECTIVE_DESC,Remplissez un objectif et atteignez la zone d'extraction avant la fin du temps.
+SO_KILLSPREE_FAVELA_CIVILIANS,Civils morts : 
+SO_KILLSPREE_FAVELA_DONT_HARM_CIVILIAN,Ne blessez pas les civils.
+SO_KILLSPREE_FAVELA_DONT_HARM_CIVILIAN_FINAL,Dernier avertissement ! Ne blessez pas les civils.
+SO_KILLSPREE_FAVELA_KILLS_CIVILIANS,Civils tués
+SO_KILLSPREE_FAVELA_KILLS_DOGS,Chiens tués
+SO_KILLSPREE_FAVELA_MISSION_FAILED_CIVILIAN,Nombre de victimes civiles inacceptable.
+SO_KILLSPREE_FAVELA_MISSION_FAILED_LEAVING,"Vous avez abandonné votre poste, mission échouée."
+SO_KILLSPREE_FAVELA_MISSION_FAILED_LEAVING_WARNING,Attention ! Vous quittez la zone de mission.
+SO_KILLSPREE_FAVELA_OBJ_HARDENED,Tuez 40 ennemis.
+SO_KILLSPREE_FAVELA_OBJ_JUGGERNAUT_HARDENED,Tuez 20 Juggernauts ennemis
+SO_KILLSPREE_FAVELA_OBJ_JUGGERNAUT_REGULAR,Tuez 10 Juggernauts ennemis
+SO_KILLSPREE_FAVELA_OBJ_JUGGERNAUT_VETERAN,Tuez 25 Juggernauts ennemis
+SO_KILLSPREE_FAVELA_OBJ_REGULAR,Tuez 30 ennemis.
+SO_KILLSPREE_FAVELA_OBJ_VETERAN,Tuez 50 ennemis.
+SO_SURVIVAL_AMMO_REMAINING,Munitions restantes : &&1
+SO_SURVIVAL_ARMOR_POINTS,&&1
+SO_SURVIVAL_CARDS,Cartes récupérées
+SO_SURVIVAL_CARD_TIPS,Échangez des cartes de même valeur en ##4 contre du matériel ; les jokers remplacent toute valeur
+SO_SURVIVAL_CREDITS,Crédits
+SO_SURVIVAL_CREDITS_MINUS,-&&1
+SO_SURVIVAL_CREDITS_PLUS,+&&1
+SO_SURVIVAL_DECK_EXCHANGE_HINT,Échangez contre du soutien à l'endroit indiqué
+SO_SURVIVAL_DECK_HINT,[{+scores}]
+SO_SURVIVAL_DIALOG_TEXT_CHOPPER_1,^1Little Bird ennemi en approche.^7
+SO_SURVIVAL_DIALOG_TEXT_CHOPPER_2,^1Hélicoptère d'attaque ennemi près de vous.^7
+SO_SURVIVAL_DIALOG_TEXT_CHOPPER_3,^1Un hélicoptère ennemi va vous mitrailler.^7
+SO_SURVIVAL_DIALOG_TEXT_CHOPPER_MANY_1,^1Plusieurs hélicoptères ennemis signalés dans votre espace aérien.^7
+SO_SURVIVAL_DIALOG_TEXT_CHOPPER_MANY_2,^1Soutien aérien ennemi en approche de toutes parts.^7
+SO_SURVIVAL_DIALOG_TEXT_CHOPPER_MANY_3,"^1Attention, une escadrille d'hélicoptères ennemis approche.^7"
+SO_SURVIVAL_DIALOG_TEXT_CLAYMORE_UPDATE_1,"^1Attention, Claymores ennemies près de votre position.^7"
+SO_SURVIVAL_DIALOG_TEXT_CLAYMORE_UPDATE_2,^1L'ennemi a posé des Claymores dans votre zone d'opérations.^7
+SO_SURVIVAL_DIALOG_TEXT_CLAYMORE_UPDATE_3,^1L'ennemi a posé des Claymores autour de vous.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_ARMORED_1,^1L'ennemi a déployé des unités anti-émeute d'élite.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_ARMORED_2,"^1Escouade, un bastion ennemi est signalé près de vous.^7"
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_ARMORED_3,^1Une importante force ennemie marche sur votre position.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_CHEMICAL_1,^1Agents chimiques détectés dans votre zone.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_CHEMICAL_2,^1L'ennemi déplace des agents chimiques près de vous.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_CHEMICAL_3,"^1Escouade, l'ennemi porte des bombes chimiques.^7"
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_CLAYMORE_1,^1L'ennemi pose des explosifs tactiques. Attention où vous marchez.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_CLAYMORE_2,"^1Attention, l'ennemi est équipé de Claymores.^7"
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_DOG_1,^1Le balayage thermique montre des chiens dans votre zone.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_DOG_2,^1Des chiens d'attaque ennemis approchent de votre position.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_DOG_3,^1Chiens ennemis à proximité. Tendez l'oreille.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_DOG_SPLODE_1,^1Chiens bardés d'explosifs près de vous.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_DOG_SPLODE_2,"^1Attention, les chiens ennemis portent des explosifs.^7"
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_DOG_SPLODE_3,"^1Escouade, l'ennemi a attaché du C4 à ses chiens.^7"
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_GENERIC_1,^1Ennemis en approche de votre zone d'opérations.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_GENERIC_2,^1Ennemis en approche de plusieurs directions.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_GENERIC_3,^1Une importante force ennemie se dirige vers vous.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_JUGG_1,^1Juggernaut ennemi en approche. Préparez-vous.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_JUGG_2,^1Juggernaut ennemi tout proche. Armes lourdes conseillées.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_JUGG_MANY_1,^1Des hélicoptères ennemis larguent des Juggernauts.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_JUGG_MANY_2,"^1Attention, plusieurs Juggernauts ont été largués.^7"
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_JUGG_MANY_3,^1Juggernauts ennemis en approche par les airs. Restez mobiles.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_MARTYRDOM_1,^1Kamikazes. Gardez vos distances.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_MARTYRDOM_2,^1Ennemis signalés avec du C4 attaché sur la poitrine.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_SNIPER_1,^1Des tireurs de précision ennemis sont signalés dans votre zone.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_SNIPER_2,^1Tireurs d'élite ennemis déployés. Surveillez les environs.^7
+SO_SURVIVAL_DIALOG_TEXT_ENEMY_SNIPER_3,^1Ils ont fait venir des tireurs d'élite. Gardez la tête baissée.^7
+SO_SURVIVAL_DIALOG_TEXT_MISSION_INTRO_1,"Escouade, votre issue est coupée. Survivez par tous les moyens."
+SO_SURVIVAL_DIALOG_TEXT_MISSION_INTRO_2,"Attention, vous êtes seuls maintenant. Bonne chasse.^7"
+SO_SURVIVAL_DIALOG_TEXT_MISSION_INTRO_3,"^1Escouade, toute une armée ennemie se referme sur vous."
+SO_SURVIVAL_ENEMIES_LEFT,&&1 ennemis restants
+SO_SURVIVAL_ENEMY_LEFT,&&1 ennemi restant
+SO_SURVIVAL_GAME_OVER,Partie terminée
+SO_SURVIVAL_HELI_TARGET_WARN,"^1        Aéronef ennemi en approche, à couvert\n^2(visez au clic droit pour l'abattre)"
+SO_SURVIVAL_LAST_WAVE,Dernière vague
+SO_SURVIVAL_LOW_AMMO_HINT,^2Plus de munitions ? Réapprovisionnez-vous et achetez d'autres objets en^7 ##5^2 !^7
+SO_SURVIVAL_NEXT_CP,Prochain colis stratégique :
+SO_SURVIVAL_NEXT_KILLSTREAK,Prochaine série :
+SO_SURVIVAL_NEXT_WAVE,Vague &&1 en approche
+SO_SURVIVAL_NUM_CARDS,&&1
+SO_SURVIVAL_NUM_CARDS_UNIT, cartes assorties
+SO_SURVIVAL_PERFORMANCE_ACCURACY,Précision :
+SO_SURVIVAL_PERFORMANCE_BEST_SCORE,Meilleur score
+SO_SURVIVAL_PERFORMANCE_CREDIT_MINUS,-&&1
+SO_SURVIVAL_PERFORMANCE_CREDIT_PLUS,+&&1
+SO_SURVIVAL_PERFORMANCE_DAMAGETAKEN,Dégâts subis :
+SO_SURVIVAL_PERFORMANCE_HEADSHOT,Tirs à la tête :
+SO_SURVIVAL_PERFORMANCE_KILLS,Éliminations :
+SO_SURVIVAL_PERFORMANCE_NEW_BEST_SCORE,Nouveau meilleur score !
+SO_SURVIVAL_PERFORMANCE_PERCENT,&&1%
+SO_SURVIVAL_PERFORMANCE_POINT,&&1
+SO_SURVIVAL_PERFORMANCE_REWARD,Récompense :
+SO_SURVIVAL_PERFORMANCE_TIME,Temps :
+SO_SURVIVAL_PERFORMANCE_TOTAL_SCORE,Score total
+SO_SURVIVAL_PERFORMANCE_WAVEBONUS,Bonus de vague :
+SO_SURVIVAL_PERFORMANCE_WAVE_SCORE,Score de vague
+SO_SURVIVAL_PERFORMANCE_WAVE_SCORE_VALUE,+&&1
+SO_SURVIVAL_READY_UP_WAIT,En attente des autres joueurs
+SO_SURVIVAL_SPEND_CARDS,Dépensez vos cartes aux bornes pour des objets et des munitions
+SO_SURVIVAL_SURVIVAL_OBJECTIVE,Survivez...
+SO_SURVIVAL_SURVIVED_TO_WAVE,Survécu jusqu'à la vague &&1 !
+SO_SURVIVAL_TITLE_ASSAULT,Prochaine vague : assaut total
+SO_SURVIVAL_TITLE_BLITZ,Prochaine vague : blitz final
+SO_SURVIVAL_TITLE_EXPLOSIVE,Prochaine vague : explosifs
+SO_SURVIVAL_TITLE_HEAVY,Prochaine vague : hélicos lourds
+SO_SURVIVAL_TURRET_CARDS,Maintenez ^2[{+activate}]^7 et dépensez deux cartes assorties pour utiliser la tourelle
+SO_SURVIVAL_TURRET_COST,Il vous faut deux cartes assorties pour utiliser la tourelle
+SO_SURVIVAL_WAVE_PERFORMANCE,Score - &&1
+SO_SURVIVAL_WAVE_PERFORMANCE_ACCURACY,Précision : &&1%
+SO_SURVIVAL_WAVE_PERFORMANCE_CAMPING,Temps à camper : &&1
+SO_SURVIVAL_WAVE_PERFORMANCE_DAMAGE,Dégâts subis : &&1
+SO_SURVIVAL_WAVE_PERFORMANCE_HEADSHOT,Tirs à la tête : &&1
+SO_SURVIVAL_WAVE_PERFORMANCE_TIME,Temps : &&1
+SO_SURVIVAL_WAVE_SUCCESS_TITLE,Vague &&1 éliminée !
+SO_SURVIVAL_WAVE_TIME,Vague &&1
+SO_SURVIVAL_WAVE_TITLE,Ennemis en approche !
+SO_SURVIVAL_WAVE_TITLE_PACK,Prochaine vague : groupe mixte
+SO_TAKEOVER_ESTATE_OBJECTIVE,Récupérez les données de l'ennemi
+SO_TAKEOVER_ESTATE_PICK_UP_LAPTOP,Maintenez ^3[{+activate}]^7 pour prendre les renseignements.
+SPECIAL_OPS_CHALLENGE_FAILURE,Échec de la mission
+SPECIAL_OPS_CHALLENGE_HURRY,Vite !
+SPECIAL_OPS_CHALLENGE_SUCCESS,Mission accomplie !
+SPECIAL_OPS_DUMMY,Factice
+SPECIAL_OPS_DUMMY_DESC,Factice
+SPECIAL_OPS_ESCAPE_MESSAGE,Traître. Vous avez abandonné la mission.
+SPECIAL_OPS_ESCAPE_SPLASH,Attention !
+SPECIAL_OPS_ESCAPE_WARNING,Retournez dans la zone de combat pour continuer la mission !
+SPECIAL_OPS_FAILURE_HINT_TIME,Temps écoulé. \nGardez un oeil sur le temps restant.
+SPECIAL_OPS_HELICOPTER_DESTROYED,Hélicoptères détruits :
+SPECIAL_OPS_HOSTILES,Ennemis : 
+SPECIAL_OPS_INTERMISSION_WAVEFINAL,- Dernière vague -
+SPECIAL_OPS_INTERMISSION_WAVENUM,- Vague &&1 -
+SPECIAL_OPS_JUGGERNAUNT_TIME,Temps Juggernaut :
+SPECIAL_OPS_PERFORMANCE_PARTNER,COÉQUIPIER
+SPECIAL_OPS_PERFORMANCE_YOU,Vous
+SPECIAL_OPS_PLAYER_IS_NOT_READY,&&1 n'est pas prêt
+SPECIAL_OPS_PLAYER_IS_READY,&&1 est prêt !
+SPECIAL_OPS_PRESS_TO_CANCEL,Appuyez sur ^3[{+stance}]^7 pour ne plus être prêt
+SPECIAL_OPS_PRESS_TO_START,Appuyez sur ^3[{+gostand}]^7 pour être prêt
+SPECIAL_OPS_REVIVE_NAG_HINT,Appuyez sur ^3[{weapnext}]^7 pour appeler votre coéquipier
+SPECIAL_OPS_SKILL_ACCURACY,Précision :
+SPECIAL_OPS_SKILL_CIVILIAN_KILLS,Victimes civiles :
+SPECIAL_OPS_SKILL_CLAYMORE_KILLS,Éliminations à la Claymore : 
+SPECIAL_OPS_SKILL_DAMAGE_TAKEN,Dégâts subis :
+SPECIAL_OPS_SKILL_DOWNLOAD_INTERRUPTS,Téléchargements interrompus : 
+SPECIAL_OPS_SKILL_EXPOLOSION_KILLS,Éliminations à l'explosif :
+SPECIAL_OPS_SKILL_HEADSHOTS,Tirs à la tête :
+SPECIAL_OPS_SKILL_HELICOPTER_DESTROYED,Hélicoptères détruits :
+SPECIAL_OPS_SKILL_HELICOPTER_TIME,Temps en hélicoptère :
+SPECIAL_OPS_SKILL_JUGGERNAUNT_TIME,Temps des Juggernauts sur le terrain : 
+SPECIAL_OPS_SKILL_KILLS,Éliminations :
+SPECIAL_OPS_SKILL_MELEE_KILLS,Éliminations au corps à corps :
+SPECIAL_OPS_SKILL_SENTRY_KILLS,Éliminations à la mitrailleuse auto :
+SPECIAL_OPS_SKILL_SKILL_BONUS,Bonus de talent :
+SPECIAL_OPS_SKILL_STEALTH_KILLS,Éliminations furtives :
+SPECIAL_OPS_SKILL_TIME,Temps : 
+SPECIAL_OPS_SKILL_TIME_COMPROMISED,Temps repéré :
+SPECIAL_OPS_SO_AC130_CO_HUNTED,Surveillance
+SPECIAL_OPS_SO_AC130_CO_HUNTED_DESC,Prenez les commandes d'un AC130 et couvrez votre partenaire depuis les airs.
+SPECIAL_OPS_SO_AC130_CO_HUNTED_OBJ_DESC,Atteignez le sous-sol de la ferme \nAtteignez l'atelier à la lisière ouest \nAtteignez la serre près de la grange
+SPECIAL_OPS_SO_ALPHA_DESC,"Drones Predator, milice des favelas, fusils de précision et furtivité. Ces opérations sont courtes et savoureuses."
+SPECIAL_OPS_SO_ASSAULT_OILRIG,Cargo
+SPECIAL_OPS_SO_ASSAULT_OILRIG_DESC,Prenez d'assaut et nettoyez deux salles pleines d'ennemis et d'otages pour contrôler la plateforme pétrolière.
+SPECIAL_OPS_SO_BETA_DESC,"AC130, courses de motoneige et miniguns à balles explosives. Du plaisir pour toute la famille."
+SPECIAL_OPS_SO_BETA_UNLOCK_DESC,4 étoiles requises pour débloquer
+SPECIAL_OPS_SO_BETA_UNLOCK_NOTICE,Missions Bravo débloquées !
+SPECIAL_OPS_SO_CHARLIE_DESC,"Temps limités, brèches explosives, cimetière d'avions et ennemis en tenue ghillie. Ça se corse."
+SPECIAL_OPS_SO_CHARLIE_UNLOCK_DESC,8 étoiles requises pour débloquer
+SPECIAL_OPS_SO_CHARLIE_UNLOCK_NOTICE,Missions Charlie débloquées !
+SPECIAL_OPS_SO_CHOPPER_INVASION,Grand frère
+SPECIAL_OPS_SO_CHOPPER_INVASION_DESC,"Utilisez des explosifs, le minigun et un Black Hawk pour dégager la route."
+SPECIAL_OPS_SO_CROSSING_SO_BRIDGE,Un pont trop loin
+SPECIAL_OPS_SO_CROSSING_SO_BRIDGE_DESC,Mettez en déroute les envahisseurs sur le pont et rejoignez la zone sûre.
+SPECIAL_OPS_SO_DEFENSE_INVASION,Sécurité intérieure
+SPECIAL_OPS_SO_DEFENSE_INVASION_DESC,"Utilisez mitrailleuses automatiques, lunettes thermiques, lance-roquettes et Claymores pour survivre à 5 vagues d'attaques acharnées."
+SPECIAL_OPS_SO_DEFUSE_FAVELA_ESCAPE,Démineurs
+SPECIAL_OPS_SO_DEFUSE_FAVELA_ESCAPE_DESC,"Foncez à travers le marché de la favela, trouvez les bombes et désamorcez-les à temps."
+SPECIAL_OPS_SO_DELTA_DESC,"Blizzards, aéroports, domaines et ponts. 5 missions difficiles."
+SPECIAL_OPS_SO_DELTA_UNLOCK_DESC,20 étoiles requises pour débloquer
+SPECIAL_OPS_SO_DELTA_UNLOCK_NOTICE,Missions Delta débloquées !
+SPECIAL_OPS_SO_DEMO_SO_BRIDGE,Épaves
+SPECIAL_OPS_SO_DEMO_SO_BRIDGE_DESC,"Utilisez C4, lance-grenades, RPG, mitrailleuses automatiques, Semtex et plus pour détruire tous les véhicules du pont."
+SPECIAL_OPS_SO_DOWNLOAD_ARCADIA,Piratage mobile
+SPECIAL_OPS_SO_DOWNLOAD_ARCADIA_DESC,Désignez les cibles au laser pour le Stryker. Combattez maison par maison dans la banlieue.
+SPECIAL_OPS_SO_ECHO_DESC,"Plateformes pétrolières et favelas, avec des Juggernauts partout. Ces opérations sont rapides et brutales."
+SPECIAL_OPS_SO_ECHO_UNLOCK_DESC,40 étoiles requises pour débloquer
+SPECIAL_OPS_SO_ECHO_UNLOCK_NOTICE,Missions Echo débloquées !
+SPECIAL_OPS_SO_ESCAPE_AIRPORT,Terminal
+SPECIAL_OPS_SO_ESCAPE_AIRPORT_DESC,Percez l'embuscade des boucliers anti-émeute ennemis.
+SPECIAL_OPS_SO_FOREST_CONTINGENCY,Esquive
+SPECIAL_OPS_SO_FOREST_CONTINGENCY_DESC,Utilisez bien votre fusil de précision silencieux et glissez-vous entre les patrouilles ennemies.
+SPECIAL_OPS_SO_HIDDEN_SO_GHILLIES,Caché
+SPECIAL_OPS_SO_HIDDEN_SO_GHILLIES_DESC,Évitez les patrouilles et les tireurs d'élite ennemis près de Tchernobyl.
+SPECIAL_OPS_SO_INTEL_BONEYARD,Saisie éclair
+SPECIAL_OPS_SO_INTEL_BONEYARD_DESC,Combattez la Shadow Company et les Juggernauts dans le cimetière d'avions. Prenez les renseignements et rejoignez le point d'extraction.
+SPECIAL_OPS_SO_JUGGERNAUTS_FAVELA,Explosif puissant
+SPECIAL_OPS_SO_JUGGERNAUTS_FAVELA_DESC,Tuez les 10 Juggernauts uniquement avec des explosifs et votre couteau. Il faut être fou pour essayer.
+SPECIAL_OPS_SO_KILLSPREE_FAVELA,O Cristo Redentor
+SPECIAL_OPS_SO_KILLSPREE_FAVELA_DESC,Traquez et éliminez la milice de la favela en limitant au maximum les victimes civiles.
+SPECIAL_OPS_SO_KILLSPREE_FAVELA_OBJ_DESC,"30 ennemis, max 6 victimes civiles. \n40 ennemis et chiens, 4 victimes civiles. \n50 ennemis et chiens, 3 victimes civiles."
+SPECIAL_OPS_SO_KILLSPREE_INVASION,Wolverines !
+SPECIAL_OPS_SO_KILLSPREE_INVASION_DESC,Accumulez les éliminations. Tuez vite pour de plus gros bonus.
+SPECIAL_OPS_SO_KILLSPREE_TRAINER,La Fosse
+SPECIAL_OPS_SO_KILLSPREE_TRAINER_DESC,Tuez tous les ennemis le plus vite possible. Tirer sur des civils empêche d'obtenir trois étoiles.
+SPECIAL_OPS_SO_KILLSPREE_TRAINER_OBJ_DESC,Terminez le parcours \nTerminez en moins de 45 secondes \nTerminez en moins de 35 secondes
+SPECIAL_OPS_SO_ROOFTOP_CONTINGENCY,Tireur d'élite
+SPECIAL_OPS_SO_ROOFTOP_CONTINGENCY_DESC,"Utilisez fusils de précision, Claymores et un drone Predator pour repousser vague après vague d'ennemis."
+SPECIAL_OPS_SO_ROOFTOP_CONTINGENCY_OBJ_DESC,"3 vagues d'infanterie, 1 jeep et 1 camion \n4 vagues d'infanterie, 2 jeeps et 1 camion \n5 vagues d'infanterie, 3 jeeps et 2 camions"
+SPECIAL_OPS_SO_SABOTAGE_CLIFFHANGER,Pertes acceptables
+SPECIAL_OPS_SO_SABOTAGE_CLIFFHANGER_DESC,Utilisez des armes silencieuses et un détecteur cardiaque pour saboter une base aérienne loin derrière les lignes ennemies.
+SPECIAL_OPS_SO_SELECT_AC130_GUNNER,Choisir le mitrailleur d'AC130
+SPECIAL_OPS_SO_SELECT_CHOPPER_GUNNER,Choisir le mitrailleur d'hélico
+SPECIAL_OPS_SO_SHOWERS_GULAG,Assaut et nettoyage
+SPECIAL_OPS_SO_SHOWERS_GULAG_DESC,"Écrasez les défenses ennemies du goulag, puis sortez."
+SPECIAL_OPS_SO_SNOWRACE1_CLIFFHANGER,Course
+SPECIAL_OPS_SO_SNOWRACE1_CLIFFHANGER_DESC,"Dévalez la montagne en motoneige en évitant arbres, rochers et falaises."
+SPECIAL_OPS_SO_SNOWRACE1_CLIFFHANGER_OBJ_DESC,Terminez en moins de 2 minutes\nTerminez en moins de 90 secondes \nTerminez en moins de 70 secondes
+SPECIAL_OPS_SO_SNOWRACE2_CLIFFHANGER,Contre-la-montre
+SPECIAL_OPS_SO_SNOWRACE2_CLIFFHANGER_DESC,Traversez le canyon en motoneige avant la fin du temps. Passez entre les drapeaux pour gagner du temps.
+SPECIAL_OPS_SO_TAKEOVER_ESTATE,Assaut du domaine
+SPECIAL_OPS_SO_TAKEOVER_ESTATE_DESC,Éliminez les tireurs d'élite ennemis. La planque est gardée par des mercenaires d'élite et des Juggernauts.
+SPECIAL_OPS_SO_TAKEOVER_OILRIG,Perforant
+SPECIAL_OPS_SO_TAKEOVER_OILRIG_DESC,Tuez les 15 Juggernauts de la plateforme pétrolière.\nC'est presque impossible.
+SPECIAL_OPS_SO_UNLOCK_DESC,Gagnez des étoiles pour débloquer.
+SPECIAL_OPS_STARTING_IN,Début dans : 
+SPECIAL_OPS_TIME,Temps : 
+SPECIAL_OPS_TIME_COMPROMISED,Temps repéré :
+SPECIAL_OPS_UI_DIFFICULTY,Difficulté
+SPECIAL_OPS_UI_DIFFICULTY_OTHER,Difficulté du partenaire
+SPECIAL_OPS_UI_KILLS,Éliminations :
+SPECIAL_OPS_UI_KILLS_OTHER,Élim. partenaire :
+SPECIAL_OPS_UI_KILLS_PARTNER,Élim. partenaire
+SPECIAL_OPS_UI_MISSION_FAILED,Échec de la mission
+SPECIAL_OPS_UI_MISSION_SUCCESS,Mission accomplie !
+SPECIAL_OPS_UI_MISSION_SUCCESS_HEADER,Mission accomplie
+SPECIAL_OPS_UI_PLAY_AGAIN,Rejouer
+SPECIAL_OPS_UI_RETURN_TO_MENUS,Retour à l'accueil
+SPECIAL_OPS_UI_RETURN_TO_SPECIALOPS,Retour au choix de la carte
+SPECIAL_OPS_UI_TIME,Temps :
+SPECIAL_OPS_WAITING_FOR_PLAYER,En attente des autres joueurs
+SPECIAL_OPS_WAITING_FOR_PLAYERS,En attente des autres joueurs
+SPECIAL_OPS_WAITING_OTHER_PLAYER,En attente de l'autre joueur...
+SPECIAL_OPS_WAITING_P1,En attente du joueur 1...
+SPECIAL_OPS_WAITING_P2,En attente du joueur 2....
+SPECIAL_OPS_WAVEFINAL,Dernière vague
+SPECIAL_OPS_WAVENUM,Vague : 

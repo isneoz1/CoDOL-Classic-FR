@@ -1,0 +1,11 @@
+name: Proposer une idée
+description: Une amélioration pour la traduction ou pour cette page
+title: "[Idée] "
+labels: ["idée"]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: Votre idée
+    validations:
+      required: true

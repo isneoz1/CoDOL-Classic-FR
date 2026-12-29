@@ -1,0 +1,86 @@
+numero,francais
+1,Saisissez votre nom de compte.
+2,Saisissez votre mot de passe.
+3,Saisissez un nom de compte valide.
+4,Lisez et acceptez le contrat d'utilisation avant de vous connecter : cochez « Accepter les conditions ».
+5,La vérification a échoué. Reconnectez-vous.
+6,Délai de connexion dépassé. Vérifiez votre connexion réseau.
+7,Le jeu a rencontré un problème et doit se fermer. Veuillez nous excuser pour la gêne occasionnée.
+8,http://fcm.qq.com/
+9,Un fichier essentiel du jeu est endommagé. Veuillez réinstaller le jeu.
+10,Vérification du client terminée. Aucun fichier endommagé.
+11,Vérification du client terminée. Votre client doit être réparé. Commencer maintenant ?
+12,Vérification terminée : des fichiers essentiels sont endommagés. Cliquez sur Réparer pour lancer l'outil de réparation.
+13,Ce serveur est en maintenance et inaccessible. Consultez le site pour connaître l'heure de réouverture.
+14,Ce serveur est complet pour le moment. Choisissez-en un autre.
+15,Choisissez d'abord un serveur.
+16,La version de votre client est plus récente que celle du serveur. Utilisez la version correspondante.
+17,Cette version du client ne peut pas se connecter au serveur d'avant la mise à jour.
+18,Verr. Maj est activé.
+19,Vous n'avez aucun personnage sur ce serveur et ne pouvez pas y entrer.
+20,Ce serveur exige un code d'activation. Vous n'êtes pas autorisé à y entrer.
+21,Vérification du client terminée : des fichiers essentiels sont gravement endommagés. Réinstallez le jeu.
+22,"Fusion des fichiers, ne fermez pas le programme."
+23,Le téléchargement des fichiers de réparation a échoué. Vérifiez votre réseau ou réinstallez le jeu.
+24,Client réparé avec succès !
+25,"La réparation du client a échoué. Vérifiez que le jeu n'est pas lancé, puis réessayez."
+32,Délai de connexion dépassé. Cliquez sur Confirmer pour réessayer.
+33,Connexion au serveur d'annuaire impossible. Cliquez sur Confirmer pour réessayer ou sur Annuler pour arrêter.
+34,Impossible de récupérer les informations du personnage : aucun serveur ne peut être sélectionné.
+35,Impossible de lire la liste des serveurs. Vérifiez les fichiers du client.
+36,"Fermeture du client, veuillez patienter..."
+37,"Fermeture en cours, veuillez patienter..."
+39,Ce serveur est complet. Cliquez sur Confirmer pour entrer quand même ou sur Annuler pour en choisir un autre.
+40,"Ce serveur exige la mise à jour anticipée. Remarque : ensuite, vous ne pourrez vous connecter qu'à ce serveur jusqu'au déploiement complet."
+41,Le serveur sélectionné n'est pas encore ouvert. Consultez les actualités sur le site.
+42,Réparation du fichier $$$
+43,Le fichier de ressources $$$ ne peut pas être réparé. Téléchargez à nouveau le client.
+44,Supprimer l'identifiant enregistré du compte $$$ ?
+45,Délai de sélection du serveur dépassé. Reconnectez-vous.
+46,"Vous avez choisi une ancienne région à double ligne, plus chargée que les nouvelles. Entrer quand même ?"
+47,Entrer dans l'ancienne région ? (Les nouveaux joueurs devraient choisir une nouvelle région.)
+50,Deux lanceurs sont ouverts. Cliquez sur Confirmer pour quitter.
+60,Annuler la mise à jour ? Vous pourrez continuer à jouer avec la version actuelle.
+738197517,Le serveur de version a fermé la connexion.
+738197926,Connexion au serveur impossible.
+738197852,Espace disque insuffisant. Libérez de l'espace et réessayez.
+738197848,Impossible d'enregistrer la configuration de mise à jour. Réinstallez le jeu.
+738197519,Impossible de lire le numéro de version. Réinstallez le jeu.
+738197505,Délai de connexion au serveur de version dépassé.
+738197506,Délai de connexion au serveur de version dépassé.
+738197952,Échec de la mise à jour automatique : données du serveur illisibles. Erreur serveur 100.
+738197953,Échec de la mise à jour automatique : le serveur n'a pas pu récupérer le paquet. Erreur serveur 101.
+738197954,Échec de la mise à jour automatique : le serveur n'a pas pu créer le paquet. Erreur serveur 102.
+738197960,Échec de la mise à jour automatique : le serveur n'a pas pu lire la requête. Erreur serveur 103.
+738197961,Échec de la mise à jour automatique : votre client est trop ancien. Téléchargez la dernière version du client ou du correctif.
+738197962,Échec de la mise à jour automatique : la version de votre client n'est pas valide. Téléchargez la dernière version du client ou du correctif.
+738197992,Échec de la mise à jour automatique : APPID non valide.
+738197993,Échec de la mise à jour automatique : réponse inattendue du serveur. Erreur serveur {$ERRORCODE}.
+738197994,Échec de la mise à jour automatique : mmog_data.xml est introuvable.
+738197995,Échec de la mise à jour automatique : mmog_data.xml est illisible.
+738197996,Échec de la mise à jour automatique : VersionServerConfig.xml est illisible.
+738197997,Échec de la mise à jour automatique : chemin non valide.
+UpdateExit,Une mise à jour est en cours. Quitter quand même ?
+predownloadsuccess,Téléchargement anticipé terminé !
+predownloadfail,Échec du téléchargement anticipé !
+738197874,Le client du jeu est en cours d'exécution. Fermez-le d'abord.
+100,Impossible de récupérer la liste des fichiers (erreur %d).
+101,"Récupération de la liste des fichiers, veuillez patienter."
+103,"Liste des fichiers reçue. Analyse en cours, veuillez patienter."
+104,Vérification des fichiers de ressources.
+105,Une vérification est déjà en cours. Cliquez sur Confirmer pour quitter.
+106,Fermer l'outil de réparation du client ?
+107,"Une vérification est déjà en cours. Attendez qu'elle se termine, puis relancez le jeu."
+108,Fermez le client du jeu avant de lancer la vérification.
+109,"Le lanceur n'a pas pu charger un composant. Tentative de réparation des fichiers endommagés, veuillez patienter."
+110,Des fichiers du jeu sont endommagés et l'outil de réparation n'a pas pu démarrer. Veuillez réessayer.
+111,Aucun fichier endommagé. Cliquez sur Confirmer pour quitter.
+112,Fichiers du jeu réparés avec succès. Cliquez sur Confirmer pour quitter.
+113,Vérification des fichiers du jeu terminée.
+114,Connexion au serveur de version...
+115,Vérifiez votre connexion réseau.
+116,La réparation des fichiers du jeu a échoué. Cliquez sur Confirmer pour quitter.
+117,La fusion des fichiers du jeu a échoué. Fermez le client du jeu et réessayez.
+118,Les fichiers du jeu et l'outil de réparation sont endommagés. Veuillez réessayer.
+119,"Des fichiers du jeu sont endommagés, le jeu ne peut pas démarrer. Veuillez réessayer."
+900,"Votre compte n'est pas encore confirmé. Ouvrez le lien de confirmation que nous vous avons envoyé par e-mail, ou demandez-en un nouveau sur le site."

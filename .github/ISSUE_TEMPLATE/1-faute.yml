@@ -1,0 +1,28 @@
+name: Signaler une faute
+description: Un texte est faux, maladroit, coupé ou encore dans une autre langue
+title: "[Texte] "
+labels: ["traduction"]
+body:
+  - type: textarea
+    id: vu
+    attributes:
+      label: Ce que le jeu ou le lanceur affiche
+      placeholder: "Exemple : Recharger (E)"
+    validations:
+      required: true
+  - type: textarea
+    id: voulu
+    attributes:
+      label: Ce qu'il devrait afficher
+  - type: input
+    id: lieu
+    attributes:
+      label: Où l'avez-vous vu ?
+      placeholder: "Exemple : Réglages, onglet Audio"
+    validations:
+      required: true
+  - type: textarea
+    id: capture
+    attributes:
+      label: Capture d'écran
+      description: Facultatif. Masquez d'abord votre nom de compte et celui des autres joueurs.

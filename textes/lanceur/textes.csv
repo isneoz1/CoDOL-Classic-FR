@@ -1,0 +1,88 @@
+texte_original,francais
+静音并暂停视频,Couper son/vidéo
+关闭声音和动画渲染,Couper son/vidéo
+尚未开放,Pas encore disponible
+公告,Annonces
+快速登陆快速登陆,Connexion rapide
+快速登陆,Connexion rapide
+请输入帐号请输入帐号,Saisissez votre compte
+请输入帐号,Saisissez votre compte.
+请输入密码,Saisissez votre mot de passe
+请输入正确帐号,Saisissez un nom de compte valide
+大写锁定已打开,Verr. Maj est activé
+上次登录的帐号*,Dernier compte :\s
+历史帐号数量:*,Comptes enregistrés :\s
+当前版本号:*,Version :\s
+安全中心发现您的账号存在异常。为保护您的账号安全，本次登录需要输入验证字符。这可以防止恶意程序自动登录,"Une activité inhabituelle a été détectée sur votre compte. Pour le protéger, saisissez les caractères de vérification. Cela empêche les connexions automatisées."
+验证字符,Code de vérification
+看不清，换一张,Illisible ? Changer d'image
+综合,Général
+活动,Événements
+新闻,Actualités
+更多,Plus
+欢迎您,Bienvenue
+正在登录...,Connexion...
+正在连接服务器...,Connexion au serveur...
+连接服务器失败.....,Impossible de se connecter au serveur.
+正在加载更新日志信息...,Téléchargement des fichiers du jeu...
+当前版本：*,Version actuelle :\s
+当前游戏版本：*,Installée :\s
+最新官方游戏版本：*,Disponible :\s
+下载速度：*,Vitesse :\s
+下载速度： 0 B/s,Vitesse : 0 o/s
+文件大小：*,Taille :\s
+文件大小:*,Taille :\s
+剩余时间：10：10：10,Temps restant : 00:00:00
+剩余时间：未知,Temps restant : inconnu
+剩余时间：*,Temps restant :\s
+剩余时间:*,Temps restant :\s
+:未知,inconnu
+未知,inconnu
+升级进度,Progression
+正在下载配置,Téléchargement de la configuration
+正在检查文件：,Vérification des fichiers :
+文件出错自动修复中，请勿退出：,"Réparation des fichiers endommagés, ne quittez pas :"
+小提示：*,Astuce :\s
+1.手动下载补丁包,1. Télécharger le correctif manuellement
+2.下载完整客户端（推荐）,2. Télécharger le client complet (recommandé)
+更新遇到麻烦？试试这个:,Problème de mise à jour ? Essayez ceci :
+进入官网手动下载补丁包,Ouvrir le site pour télécharger le correctif manuellement
+正在更新，确认要退出吗？,Une mise à jour est en cours. Quitter quand même ?
+您确定要取消更新吗？取消更新将无法进行游戏,Annuler la mise à jour ? Vous ne pourrez pas jouer sans elle.
+您不在服务白名单内，请点击“确认”，回到上一个界面。,Vous n'êtes pas sur la liste blanche de ce serveur. Cliquez sur Confirmer pour revenir en arrière.
+        正在检测您的实名召唤游戏客户端. 检查完毕将开始更新，请耐心等待.,"Vérification de votre client Call of Duty Online. La mise à jour commencera une fois la vérification terminée, veuillez patienter."
+"        检测到客户端文件被修改,正在修复.跨版本修复过程中可能出现多次修复包下�?请耐心等待.","Des fichiers modifiés ont été détectés et sont en cours de réparation. Une réparation entre versions peut télécharger plusieurs paquets, veuillez patienter."
+网速良好(*,Bon (
+网络良好(*,Bon (\s
+华东一区 &nbsp;电信,Est 1 &nbsp;Telecom
+华东一区 &nbsp;电信 ,Est 1 &nbsp;Telecom\s
+网速一般(*,Lent (
+测速中,Ping en cours...
+测速>10s,Pas de réponse (> 10 s)
+正常,En ligne
+繁忙,Chargé
+拥挤,Complet
+维护,Maintenance
+爆满,Complet
+超负载,Surchargé
+电信,Telecom
+网通,Netcom
+北部区,Nord
+中部区,Centre
+南部区,Sud
+西部区,Ouest
+北部一区,Nord 1
+教育,Éducation
+服务器,Serveur
+角色数量,Personnages
+服务器状态,État
+您还没有选择服务器，请选择服务器,Choisissez d'abord un serveur.
+无法进入服务器。,Impossible d'accéder à ce serveur.
+"获取目录服务器信息失败。点击""确认""，关闭客户端",Impossible de récupérer la liste des serveurs. Cliquez sur Confirmer pour revenir à la connexion.
+        客户端安全组件加载失败，为更好保障您的帐号安全，请重启游戏客户端或使用杀毒软件杀毒，下载正确的安全组件补丁后重新登录。,Le composant de sécurité du client n'a pas pu être chargé. Redémarrez le lanceur et reconnectez-vous.
+"        客户端安全组件加载失败，为更好保障您的帐号安全，请重启游戏客户端或使用杀毒软件杀毒，<font color=""#00ff18/""><a href='http://gamesafe.qq.com/safe_repair.shtml'><u>下载正确的安全组件补丁</u></a></font>后重新登录。",Le composant de sécurité du client n'a pas pu être chargé. Redémarrez le jeu et reconnectez-vous.
+        客户端安全组件加载失败，为更好保障您的帐号安全，请重启游戏客户端或使用杀毒软件杀毒，,"Le composant de sécurité du client n'a pas pu être chargé. Redémarrez le jeu,"
+<a href='http://gamesafe.qq.com/safe_repair.shtml'><u>下载正确的安全组件补丁</u></a>,<a href='http://gamesafe.qq.com/safe_repair.shtml'><u>téléchargez le correctif de sécurité</u></a>
+后重新登录。,puis reconnectez-vous.
+大内密探007(2543778851),Agent 007 (2543778851)
+English,Français

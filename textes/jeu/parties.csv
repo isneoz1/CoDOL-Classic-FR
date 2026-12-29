@@ -1,0 +1,1318 @@
+cle,francais
+AC130_CIVILIAN_FIRE,Vous avez blessé un civil ! Mission échouée.
+AC130_CIVILIAN_FIRE_VEHICLE,Vous avez attaqué un véhicule civil ! Mission échouée.
+AC130_DEBUG_FRIENDLY_COUNT,Alliés : &&1
+AC130_DO_NOT_ENGAGE,Vous n'aviez pas l'autorisation de tirer. Mission échouée.
+AC130_FRIENDLIES_DEAD,Trop d'alliés sont morts au combat. Mission échouée.
+AC130_FRIENDLY_FIRE,Les tirs amis ne seront pas tolérés !\nGuettez les balises infrarouges clignotantes des alliés !
+AC130_FRIENDLY_FIRE_HELICOPTER,Vous avez attaqué un hélicoptère allié !
+AC130_HINT_CYCLE_WEAPONS,Appuyez sur ^3[{weapnext}]^7 pour changer d'arme.
+AC130_HUD_AGL,&&1 AGL
+AC130_OBJECTIVE_SUPPORT_FRIENDLIES,Offrez le soutien aérien de l'AC-130 aux unités du SAS au sol.
+AC130_RELOADING,Rechargement
+CGAME_COMPLAINTDISMISSED,Plainte rejetée
+CGAME_COMPLAINTFILED,Votre plainte a été déposée
+CGAME_COMPLAINTSERVERHOST,Impossible de se plaindre de l'hôte du serveur
+CGAME_COMPLAINTTEAMKILLFILE,Déposer une plainte contre &&1 pour tir fratricide ?
+CGAME_CONNECTIONINTERUPTED,Connexion interrompue
+CGAME_CONTINUE_SAVING,Sauvegarder et quitter
+CGAME_CRUSH,écrasement
+CGAME_DIED,est mort
+CGAME_DROWN,noyade
+CGAME_FALLING,chute
+CGAME_FOLLOWING,SPECTATEUR DE
+CGAME_FOR,pour
+CGAME_HEAD_SHOT,tir à la tête
+CGAME_HEALTH,Santé
+CGAME_LISTENSERVER,Serveur local
+CGAME_MELEE,corps à corps
+CGAME_MISSIONOBJECTIVES,OBJECTIFS DE MISSION
+CGAME_NO,NON
+CGAME_NOSPECTATORVOICECHAT,Pas de discussion vocale pour les spectateurs.
+CGAME_NOW_SAVING,Sauvegarde...
+CGAME_OBJECTIVE_ABOVE,Objectif au-dessus
+CGAME_OBJECTIVE_BELOW,Objectif en dessous
+CGAME_OBJECTIVE_FOLLOWTEXT_DEFAULT,Suivre
+CGAME_PAUSED,En pause
+CGAME_PLAYERRENAMES,s'appelle désormais
+CGAME_PRESSYESNO,Appuyez sur '&&1' pour OUI ou sur '&&2' pour Non
+CGAME_PRONE_BLOCKED,Impossible de s'allonger
+CGAME_PRONE_BLOCKED_WEAPON,Impossible de s'allonger avec cette arme
+CGAME_RESTART_WARNING,"Si vous recommencez maintenant, vous perdrez \ntoute la progression \nde cette mission\n\nRecommencer quand même ?"
+CGAME_SAVE_VICTORY,Voulez-vous sauvegarder votre progression ?
+CGAME_SAVE_WARNING,"Si vous sauvegardez maintenant, vous perdrez \nla progression depuis le dernier point de contrôle. \n\nSauvegarder quand même ?"
+CGAME_SAVINGREPLAY,&&1 enregistre une rediffusion à\n &&2 -> &&3
+CGAME_SB_ACCURACY,Précision
+CGAME_SB_ASSISTS,Aides
+CGAME_SB_DEATHS,Morts
+CGAME_SB_DOWNS,À terre
+CGAME_SB_HEADSHOTS,Tirs à la tête
+CGAME_SB_KILLS,Éliminations
+CGAME_SB_PING,Ping
+CGAME_SB_PLAYERS,Joueurs
+CGAME_SB_POINTS,Points
+CGAME_SB_REVIVES,Réanimations
+CGAME_SB_SCORE,Score
+CGAME_SERVERHOSTTEAMKILLED,"Vous avez été tué par l'hôte du serveur, un coéquipier"
+CGAME_SLIME,boue
+CGAME_SPECTATOR,SPECTATEUR
+CGAME_SPECTATORS,Spectateurs
+CGAME_SUICIDE,suicide
+CGAME_TEAMMATE,COÉQUIPIER
+CGAME_THIS_WEAPON_HAS_NO_ALTERNATE,Cette arme n'a pas d'autre mode de tir.
+CGAME_UNKNOWN,inconnu
+CGAME_VOTE,VOTER
+CGAME_WAITINGFORSERVERLOAD,Le serveur charge une nouvelle carte
+CGAME_YES,OUI
+CGAME_YOUKILLED,Vous avez tué &&1
+CGAME_YOUWEREKILLED,Tué par &&1
+ELEVATOR_CALL_HINT,Maintenez &&1 pour appeler l'ascenseur.
+ELEVATOR_FLOOR_SELECT_HINT,Maintenez &&1 pour choisir l'étage.
+ELEVATOR_USE_HINT,Maintenez &&1 pour utiliser l'ascenseur.
+HELLFIRE_DESTROYED,Drone Predator détruit
+HELLFIRE_DRONE_NOT_AVAILABLE,Drone Predator indisponible
+HELLFIRE_DRONE_VIEW,CAM : UAV_DRONE_011
+HELLFIRE_FIRE,--MISSILE TIRÉ--
+HELLFIRE_MISSILE_VIEW,CAM : MISSILE
+HELLFIRE_PICKUP,Maintenez^3 &&1 ^7pour ramasser la console du drone Predator
+HELLFIRE_RELOADING,--RECHARGEMENT DU MISSILE--
+HELLFIRE_RELOADING_WITH_TIME,Rechargement du missile : 
+HELLFIRE_USE_DRONE,Appuyez sur^3 [{+actionslot 4}] ^7pour piloter le drone Predator
+HELLFIRE_USE_DRONE_2,Appuyez sur^3 [{+actionslot 2}] ^7pour piloter le drone Predator
+HELLFIRE_USE_KILLSTREAK_DRONE,Appuyez sur^3 8 ^7pour guider le missile Predator
+KILLSTREAKS_AC130,AC130
+KILLSTREAKS_AC130_DESC,Soyez le mitrailleur d'un AC130.
+KILLSTREAKS_AC130_PRO,AC130 Pro
+KILLSTREAKS_AC130_PRO_DESC,Soyez le mitrailleur d'un AC130 armé d'un obusier de 105mm. Série de 11.
+KILLSTREAKS_ADDITIONALPRIMARY,Coup de mule
+KILLSTREAKS_ADDITIONALPRIMARY_DESC,- Portez une arme de plus\n- Actif après avoir survécu à 6 manches de suite
+KILLSTREAKS_AIRDROP,Colis stratégique
+KILLSTREAKS_AIRDROP_DESC,Largage d'une série aléatoire ou de munitions.
+KILLSTREAKS_AIRDROP_MEGA,Largage d'urgence
+KILLSTREAKS_AIRDROP_MEGA_DESC,Largage de 4 séries aléatoires ou de munitions.
+KILLSTREAKS_AIRDROP_MEGA_PRO,Largage d'urgence Pro
+KILLSTREAKS_AIRDROP_MEGA_PRO_DESC,"Largue 4 caisses de séries aléatoires ou de munitions, avec plus de chances de séries Pro qu'un colis stratégique ordinaire. Série de 8"
+KILLSTREAKS_AIRDROP_PRO,Colis stratégique Pro
+KILLSTREAKS_AIRDROP_PRO_DESC,Un hélicoptère largue à l'endroit de votre choix un colis avec une série aléatoire ou des munitions. Plus de chances de séries Pro qu'un colis ordinaire. Série de 4
+KILLSTREAKS_AIRDROP_SAM_TURRET,Tourelle SAM (largage)
+KILLSTREAKS_AIRDROP_SAM_TURRET_DESC,Largage d'un lanceur SAM pour abattre le soutien aérien ennemi. Série de 4
+KILLSTREAKS_AIRDROP_SAM_TURRET_PRO,Tourelle SAM Pro (largage)
+KILLSTREAKS_AIRDROP_SAM_TURRET_PRO_DESC,Largage d'un lanceur SAM avancé pour abattre le soutien aérien ennemi. Tire plus vite que la version ordinaire. Série de 4
+KILLSTREAKS_AIRDROP_SENTRY,Mitrailleuse automatique
+KILLSTREAKS_AIRDROP_SENTRY_DESC,Largage d'une mitrailleuse automatique à placer.
+KILLSTREAKS_AIRDROP_SENTRY_PRO,Mitrailleuse automatique Pro (largage)
+KILLSTREAKS_AIRDROP_SENTRY_PRO_DESC,"Largage d'une arme automatisée à placer n'importe où sur le champ de bataille. Plus précise, plus longue portée et tir plus rapide que l'ordinaire. Série de 5"
+KILLSTREAKS_AIRSTRIKE,Frappe aérienne
+KILLSTREAKS_AIRSTRIKE_DESC,Appelez une frappe aérienne à l'endroit choisi.
+KILLSTREAKS_CARPENTER,Soda Charpentier
+KILLSTREAKS_CARPENTER_DESC,- Répare les fenêtres beaucoup plus vite\n- Place automatiquement une charge de C4 derrière chaque fenêtre réparée\n- Actif après avoir survécu à 6 manches de suite
+KILLSTREAKS_COUNTER_UAV,Drone de brouillage
+KILLSTREAKS_COUNTER_UAV_DESC,Neutralise un moment le radar ennemi.
+KILLSTREAKS_COUNTER_UAV_PRO,Drone de brouillage Pro
+KILLSTREAKS_COUNTER_UAV_PRO_DESC,Brouille un certain temps le radar ennemi pour rendre votre équipe indétectable. Dure plus longtemps que l'ordinaire. Série de 4
+KILLSTREAKS_DEADSHOT,Daïquiri Tireur d'élite
+KILLSTREAKS_DEADSHOT_DESC,- Réticule plus petit\n- Lunette de précision sans tremblement\n- Actif après avoir survécu à 3 manches de suite
+KILLSTREAKS_DISCOUNT,Soda Remise
+KILLSTREAKS_DISCOUNT_DESC,- Rembourse 10% du coût des achats\n- Actif après avoir survécu à 3 manches de suite
+KILLSTREAKS_DOGS,Chiens d'attaque
+KILLSTREAKS_DOGS_DESC,Lâchez des chiens d'attaque sur l'ennemi. Série de 11
+KILLSTREAKS_DOGS_INBOUND,Chiens d'attaque en approche
+KILLSTREAKS_DOGS_NOT_AVAILABLE,Chiens d'attaque indisponibles
+KILLSTREAKS_DOGS_PRO,Chiens d'attaque Pro
+KILLSTREAKS_DOGS_PRO_DESC,Lâchez des chiens d'attaque sur l'ennemi. Les chiens Pro sont plus mortels que les autres. Série de 11
+KILLSTREAKS_ELECTRO,Cerise électrique
+KILLSTREAKS_ELECTRO_DESC,- Active les distributeurs d'atouts proches\n- Chance d'électrocuter les zombies qui vous frappent\n- Actif après avoir survécu à 6 manches de suite
+KILLSTREAKS_EMP,IEM
+KILLSTREAKS_EMP_DESC,Neutralise un moment l'électronique ennemie.
+KILLSTREAKS_EMP_PRO,IEM Pro
+KILLSTREAKS_EMP_PRO_DESC,"Neutralise un moment toute l'électronique ennemie et détruit tous les véhicules électroniques et équipements tactiques, y compris la bombe nucléaire tactique ennemie. Série de 15"
+KILLSTREAKS_FLAKJACKET,PhD Flopper
+KILLSTREAKS_FLAKJACKET_DESC,- Immunité aux explosions et aux chutes\n- Plonger de haut provoque une petite explosion\n- Actif après avoir survécu à 4 manches de suite
+KILLSTREAKS_HARRIER_AIRSTRIKE,Frappe de Harrier
+KILLSTREAKS_HARRIER_AIRSTRIKE_DESC,Frappe aérienne avec un Harrier en vol stationnaire.\n
+KILLSTREAKS_HARRIER_AIRSTRIKE_PRO,Frappe de Harrier Pro
+KILLSTREAKS_HARRIER_AIRSTRIKE_PRO_DESC,"Appelez un Harrier qui survole le champ de bataille et attaque les ennemis et leurs tourelles. Il reste plus longtemps que l'ordinaire. Avant cela, une escadrille bombarde la zone visée. Série de 7"
+KILLSTREAKS_HELICOPTER,Hélicoptère d'attaque
+KILLSTREAKS_HELICOPTER_DESC,Appelez un hélicoptère de soutien.
+KILLSTREAKS_HELICOPTER_MINIGUN,Mitrailleur d'hélico
+KILLSTREAKS_HELICOPTER_MINIGUN_DESC,Soyez le mitrailleur d'un hélicoptère d'attaque.
+KILLSTREAKS_HELICOPTER_MINIGUN_PRO,Mitrailleur d'hélico Pro
+KILLSTREAKS_HELICOPTER_MINIGUN_PRO_DESC,Tenez le minigun latéral d'un hélicoptère d'attaque et frappez les cibles au sol. Vous restez plus longtemps à bord. Série de 11
+KILLSTREAKS_HELICOPTER_PRO,Hélicoptère d'attaque Pro
+KILLSTREAKS_HELICOPTER_PRO_DESC,Appelez un hélicoptère d'attaque avancé en appui armé. Il reste plus longtemps et attaque aussi les tourelles au sol. Série de 7
+KILLSTREAKS_LONGERSPRINT,Stamin-Up
+KILLSTREAKS_LONGERSPRINT_DESC,- Sprint plus long\n- Déplacement plus rapide avec les armes lourdes\n- Actif après avoir survécu à 3 manches de suite
+KILLSTREAKS_MORTAR,Équipe de mortier
+KILLSTREAKS_MORTAR_DESC,Une équipe de mortier bombarde 3 zones de votre choix. Série de 6
+KILLSTREAKS_MORTAR_PRO,Équipe de mortier Pro
+KILLSTREAKS_MORTAR_PRO_DESC,"Une équipe de mortier bombarde 3 zones de votre choix, plus vite et plus fort. Série de 6"
+KILLSTREAKS_NONE,Aucun
+KILLSTREAKS_NONE_DESC,Aucune série choisie.
+KILLSTREAKS_PAVELOW,Pave Low
+KILLSTREAKS_PAVELOW_DESC,Hélicoptère d'assaut lourdement blindé.
+KILLSTREAKS_PAVELOW_PRO,Pave Low Pro
+KILLSTREAKS_PAVELOW_PRO_DESC,Appelez un hélicoptère lourd en soutien. Il reste plus longtemps sur le champ de bataille et peut attaquer les tourelles au sol. Série de 9
+KILLSTREAKS_PRECISION_AIRSTRIKE,Frappe aérienne de précision
+KILLSTREAKS_PRECISION_AIRSTRIKE_DESC,Appelez une frappe aérienne directionnelle.
+KILLSTREAKS_PRECISION_AIRSTRIKE_PRO,Frappe aérienne de précision Pro
+KILLSTREAKS_PRECISION_AIRSTRIKE_PRO_DESC,Choisissez le lieu et la direction du bombardement tout en suivant les ennemis sur la carte. Parfait contre les grands groupes d'ennemis. Série de 6
+KILLSTREAKS_PREDATOR_MISSILE,Missile Predator
+KILLSTREAKS_PREDATOR_MISSILE_DESC,Missile télécommandé.
+KILLSTREAKS_PREDATOR_MISSILE_PRO,Missile Predator Pro
+KILLSTREAKS_PREDATOR_MISSILE_PRO_DESC,Un missile télécommandé dont le radar montre les fantassins et les véhicules. Série de 5.
+KILLSTREAKS_RCBOMB,RC-XD
+KILLSTREAKS_RCBOMB_CRATE,Appuyez sur ^3&&1^7 pour piloter le RC-XD
+KILLSTREAKS_RCBOMB_DESC,Télécommandez une petite voiture piégée pour attaquer les ennemis. Série de 3
+KILLSTREAKS_RCBOMB_INBOUND,RC-XD en approche
+KILLSTREAKS_RCBOMB_NOT_AVAILABLE,RC-XD indisponible
+KILLSTREAKS_RCBOMB_NOT_PLACABLE,Impossible de placer le RC-XD ici
+KILLSTREAKS_RCBOMB_PRO,RC-XD Pro
+KILLSTREAKS_RCBOMB_PRO_DESC,"Télécommandez une petite voiture piégée pour attaquer les ennemis, avec un plus grand rayon d'explosion. Série de 3"
+KILLSTREAKS_SAM_TURRET,Tourelle SAM
+KILLSTREAKS_SAM_TURRET_DESC,Obtenez aussitôt un lanceur SAM pour abattre le soutien aérien ennemi. Série de 4
+KILLSTREAKS_SAM_TURRET_NOT_AVAILABLE,Tourelle SAM indisponible
+KILLSTREAKS_SAM_TURRET_PICKUP,Maintenez ^3&&1^7 pour ramasser la tourelle SAM
+KILLSTREAKS_SAM_TURRET_PRO,Tourelle SAM Pro
+KILLSTREAKS_SAM_TURRET_PRO_DESC,Obtenez aussitôt un lanceur SAM avancé pour abattre le soutien aérien ennemi. Tire plus vite que la version ordinaire. Série de 4
+KILLSTREAKS_SCAVENGER,Soda Pillard
+KILLSTREAKS_SCAVENGER_DESC,- Récupérez des munitions sur les zombies morts\n- Actif après avoir survécu à 6 manches de suite
+KILLSTREAKS_SCRAMBLER_HACKING,Maintenez ^3&&1^7 pour pirater le brouilleur
+KILLSTREAKS_SENTRY,Mitrailleuse automatique
+KILLSTREAKS_SENTRY_DESC,Obtenez aussitôt une tourelle automatique à placer n'importe où sur le champ de bataille. Série de 5
+KILLSTREAKS_SENTRY_PRO,Mitrailleuse automatique Pro
+KILLSTREAKS_SENTRY_PRO_DESC,"Obtenez aussitôt une tourelle automatique à placer n'importe où sur le champ de bataille. Plus précise, plus longue portée et tir plus rapide que l'ordinaire. Série de 5"
+KILLSTREAKS_SR71,SR-71 Blackbird
+KILLSTREAKS_SR71_DESC,Montre la position et l'orientation de tous les ennemis sur le radar. Impossible à abattre. Série de 8
+KILLSTREAKS_SR71_PRO,SR-71 Blackbird Pro
+KILLSTREAKS_SR71_PRO_DESC,Montre la position et l'orientation de tous les ennemis sur le radar. Impossible à abattre et plus long que le Blackbird ordinaire. Série de 8
+KILLSTREAKS_STEALTH_AIRSTRIKE,Bombardier furtif
+KILLSTREAKS_STEALTH_AIRSTRIKE_DESC,Frappe aérienne indétectable sur les cartes ennemies.
+KILLSTREAKS_STEALTH_AIRSTRIKE_PRO,Bombardier furtif Pro
+KILLSTREAKS_STEALTH_AIRSTRIKE_PRO_DESC,Appelez un bombardier furtif pour un tapis de bombes sur son passage. Les ennemis ne le voient pas au radar. Couvre une zone plus large que l'ordinaire. Série de 9
+KILLSTREAKS_TACTICAL_NUKE,Bombe nucléaire tactique
+KILLSTREAKS_TACTICAL_NUKE_DESC,Finissez la partie en beauté.
+KILLSTREAKS_TURRET_HACKING,Maintenez ^3&&1^7 pour pirater la tourelle
+KILLSTREAKS_UAV,Drone
+KILLSTREAKS_UAV_DESC,Affiche les ennemis sur la mini-carte.
+KILLSTREAKS_UAV_PRO,Drone Pro
+KILLSTREAKS_UAV_PRO_DESC,"Un avion de reconnaissance avancé qui montre tous les ennemis sur votre radar, avec un balayage plus rapide et une durée plus longue. Série de 3"
+MINEFIELDS_MINEDIED,Vous avez marché sur un champ de mines et vous êtes mort.\nAttention aux panneaux rouges et blancs !
+MINEFIELDS_MINEDIED_TANK,Vous avez roulé sur un champ de mines et vous êtes mort.\nAttention aux panneaux rouges et blancs !
+MP_10TH,10e
+MP_11TH,11e
+MP_12TH,12e
+MP_13TH,13e
+MP_14TH,14e
+MP_15TH,15e
+MP_16TH,16e
+MP_17TH,17e
+MP_18TH,18e
+MP_19TH,19e
+MP_1ST,1er
+MP_1_PLACE_WAYPOINT,1. Placer un point de déplacement
+MP_20TH,20e
+MP_21ST,21e
+MP_22ND,22e
+MP_23RD,23E
+MP_24TH,24e
+MP_2ND,2e
+MP_2_PLACE_WAYPOINT_DEFEND_POINT,2. Placer un point de défense
+MP_2_PLACE_WAYPOINT_RALLY_POINT,2. Placer un point de ralliement
+MP_3RD,3e
+MP_3_DELETE_LAST_WAYPOINT,3. Supprimer le dernier point
+MP_4TH,4e
+MP_4_PREV_SQUAD,4. Escouade précédente
+MP_5TH,5e
+MP_5_NEXT_SQUAD,5. Escouade suivante
+MP_6TH,6e
+MP_6_DISCARD_PLAY_CHANGES,6. Annuler les changements de tactique
+MP_7TH,7e
+MP_7_SAVE_PLAY_CHANGES,7. Enregistrer les changements de tactique
+MP_8TH,8e
+MP_9TH,9e
+MP_AAS_ACTIVE,Système anti-dépendance actif
+MP_AC130_INBOUND,AC130 appelé par &&1
+MP_AC130_NOT_AVAILABLE,Espace aérien occupé. Réessayez bientôt...
+MP_AC130_PICKUP,Maintenez ^3[{+activate}]^7 pour un AC-130
+MP_AC130_UNAVAILABLE,AC130 actuellement indisponible.
+MP_ADD_SQUAD,Ajouter une escouade
+MP_AIRSTRIKE_NOT_AVAILABLE,Espace aérien occupé. Réessayez bientôt...
+MP_AIRSTRIKE_PICKUP,Maintenez ^3[{+activate}]^7 pour une frappe aérienne
+MP_AIR_SPACE_TOO_CROWDED,Espace aérien trop encombré.
+MP_ALLIED_ATTACK,Attaquez l'objectif tenu par l'OpFor !
+MP_ALLIED_DEFEND,Défendez l'objectif contre l'attaque de l'OpFor !
+MP_ALL_PLAYS,Toutes les tactiques
+MP_AMMO_PICKUP,Maintenez ^3[{+activate}]^7 pour des munitions
+MP_ANNOUNCER,Commandant
+MP_ANYGAMESIZE,Toutes les tailles
+MP_ASSIST,Aide
+MP_ASSIST_PREFIX,Aide : 
+MP_ATTACK_PLAY,Tactique d'attaque
+MP_AUTH_BANNED,Vous avez été banni de Modern Warfare 2.
+MP_AUTH_MISC_ERROR,Modern Warfare 2 est temporairement hors ligne. Réessayez dans quelques minutes.
+MP_AUTH_NOT_ENTITLED,Vous n'êtes pas autorisé à jouer à Modern Warfare 2. Contactez Mark Rubin (x8078).
+MP_AUTOBALANCE_NEXT_ROUND,Les équipes seront équilibrées à la prochaine manche
+MP_AUTOBALANCE_NOW,Équilibrage des équipes
+MP_AUTOBALANCE_SECONDS,Équilibrage des équipes dans &&1 secondes
+MP_AXISOBJECTIVECAPTURED,L'OpFor a capturé l'objectif.
+MP_AXISOBJECTIVEHELD,L'OpFor a tenu l'objectif.
+MP_BACK,Retour
+MP_BANNED,Vous avez été banni de Modern Warfare 2.
+MP_BETACLOSED,La bêta de Modern Warfare 2 est maintenant terminée.
+MP_BIGGAME_SHORT,16 joueurs
+MP_BOMBSITE_IN_USE,Ce site de bombe est déjà utilisé.
+MP_BOMB_A_TIMER,Explosion du site de bombe A dans : 
+MP_BOMB_B_TIMER,Explosion du site de bombe B dans : 
+MP_BOMB_DEFUSED,Bombe désamorcée
+MP_BOMB_HAS_BEEN_ABANDONED,La bombe a été abandonnée !
+MP_BOMB_HAS_BEEN_DROPPED,La bombe a été lâchée !
+MP_BOMB_HAS_BEEN_RECOVERED,La bombe a été récupérée.
+MP_BUILDEXPIRED,Cette version de Modern Warfare 2 n'est plus valide pour le jeu en ligne.
+MP_C4_HOLDING_C4,^5(C4 en main)
+MP_C4_HOLDING_DETONATOR,^1(Détonateur en main)
+MP_C4_PRESS_LEFT_TRIGGER_TO_DETONATE,Appuyez sur la gâchette gauche pour faire exploser
+MP_C4_PRESS_TO_SWITCH_TO_C4,(Appuyez sur Utiliser pour passer au C4)
+MP_C4_PRESS_TO_SWITCH_TO_DETONATOR,(Appuyez sur Utiliser pour passer au détonateur)
+MP_CALLEDAVOTE,&&1 a lancé un vote.
+MP_CALLING_EXTRACTION,Appel de l'extraction
+MP_CALL_FOR_SUPPORT_OBJ,Soutien
+MP_CANCEL_NEW_PLAY,Annuler la nouvelle tactique
+MP_CANNOT_PLANT_CLAYMORE,Impossible de poser une Claymore ici
+MP_CANNOT_PLANT_IED,Impossible de poser un EEI ici
+MP_CANTJOINTEAM,Changer d'équipe déséquilibrerait le nombre de joueurs.
+MP_CANT_CAPTURE_FLAG,Vous ne pouvez capturer que les drapeaux marqués sur votre boussole.
+MP_CANT_PLANT_WITHOUT_BOMB,Vous devez avoir la bombe pour la poser.
+MP_CANT_SWITCH,Impossible de changer d'équipe avant le début de la manche
+MP_CAPTURE,Capturer
+MP_CAPTURE_AND_HOLD_FLAG,Capturez et tenez le drapeau pour marquer des points. Le premier joueur à &&1 points gagne.
+MP_CAPTURE_AND_HOLD_FLAG_NOSCORE,Capturez et tenez le drapeau pour marquer des points.
+MP_CAPTURE_HQ,Capturez le QG.
+MP_CAPTURE_PREFIX,Capture : 
+MP_CAPTURE_THE_ENEMY_FLAG,Capturez le drapeau ennemi.
+MP_CAPTURING_CRATE,Capture...
+MP_CAPTURING_FLAG,Capture du drapeau
+MP_CAPTURING_HQ,Capture du QG...
+MP_CAPTURING_NUKE,Capture de la bombe nucléaire
+MP_CAPTURING_OBJECTIVE,Capture de l'objectif...
+MP_CAUSED_DEFCON,Largage d'urgence !
+MP_CHALLENGE,Défi
+MP_CHALLENGES_COMPLETED,Défis terminés !
+MP_CHALLENGE_COMPLETED,Défi terminé !
+MP_CHALLENGE_GET_KILLS_WITHOUT_DYING,Faites &&1 éliminations sans mourir
+MP_CHANGE_CLASS_NEXT_SPAWN,Votre classe changera à votre prochaine apparition.
+MP_CHOOSE_OBJ,Choisir l'objectif
+MP_CIVILIAN_AIR_TRAFFIC,Trafic aérien civil dans la zone.
+MP_CLAYMORE_HOLDING_CLAYMORE,^5(Claymore en main)
+MP_CLAYMORE_HOLDING_DETONATOR,^1(Détonateur en main)
+MP_CLAYMORE_PRESS_TO_SWITCH_TO_CLAYMORE,(Appuyez sur Utiliser pour passer à la Claymore)
+MP_CLAYMORE_PRESS_TO_SWITCH_TO_DETONATOR,(Appuyez sur Utiliser pour passer au détonateur)
+MP_CLOSE,Fermer
+MP_COMPLETE,Match terminé
+MP_CONNECTED,&&1 s'est connecté
+MP_CONNECTING_NEW_HOST,Connexion au nouvel hôte
+MP_CONTROL_HQ,Contrôlez le QG.
+MP_COUNTER_UAV_PICKUP,Maintenez ^3[{+activate}]^7 pour un drone de brouillage
+MP_CTF_OBJ_TEXT,Gagnez des points en volant le drapeau ennemi puis en touchant le vôtre dans votre base. La première équipe à &&1 captures gagne.
+MP_CTF_OBJ_TEXT_NOSCORE,Gagnez des points en volant le drapeau ennemi puis en touchant le vôtre dans votre base.
+MP_CURRENT_CHALLENGE,Défi actuel :
+MP_DEATHMATCH,Mêlée générale 
+MP_DEATHMATCH_TIMER,Mêlée générale - &&1
+MP_DEFEAT,Défaite !
+MP_DEFEND,Défendre
+MP_DEFENDED_VIP,V.I.P. secouru
+MP_DEFEND_AREA,Défendez cette zone
+MP_DEFEND_HQ,Défendez le QG.
+MP_DEFEND_PLAY,Tactique de défense
+MP_DEFEND_PREFIX,Défense : 
+MP_DEFEND_THE_OBJECTIVE,Défendez l'objectif.
+MP_DEFUSE,Désamorcer
+MP_DEFUSE_PREFIX,Désamorçage : 
+MP_DEFUSING_EXPLOSIVE,Désamorçage...
+MP_DELETE_NO,Annuler la suppression
+MP_DELETE_SQUAD,Supprimer l'escouade
+MP_DELETE_YES,Confirmer la suppression
+MP_DESTROYING_HQ,Destruction du QG...
+MP_DESTROY_CALLFORSUPPORT,Appuyez sur ^3[{+activate}]^7 pour détruire l'appel de soutien
+MP_DESTROY_HQ,Détruisez le QG.
+MP_DESTROY_THE_OBJECTIVE,Détruisez l'objectif.
+MP_DESTROY_TI,Appuyez sur ^3[{+activate}]^7 pour détruire l'insertion tactique
+MP_DIFFICULTY_0,Facile
+MP_DIFFICULTY_1,Normale
+MP_DIFFICULTY_2,Difficile
+MP_DISCONNECTED,&&1 s'est déconnecté
+MP_DOGS_PICKUP,Maintenez ^3[{+activate}]^7 pour des chiens d'attaque
+MP_DOGS_UNAVAILABLE,Les chiens d'attaque sont indisponibles pour l'instant
+MP_DOMINATION,Capturer et tenir
+MP_DOMINATION_TIMER,Capturer et tenir - &&1
+MP_DOM_CAPTURE_ALL_THE_FLAGS,Touchez les drapeaux pour les capturer. La première équipe à tous les capturer gagne.
+MP_DOM_CAPTURING_FLAG,Capture du drapeau
+MP_DOM_ENEMY_FLAG_CAPTURED,Drapeau ennemi capturé
+MP_DOM_LOSING_FLAG,Drapeau en danger !
+MP_DOM_NEUTRAL_FLAG_CAPTURED,Drapeau capturé
+MP_DOM_YOUR_FLAG_WAS_CAPTURED,Votre drapeau a été capturé
+MP_DOWNTEAM,OpFor
+MP_DRAFT_STARTS_IN,Infection dans : &&1
+MP_DRAW,Égalité
+MP_EARNED_AC130,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : AC-130
+MP_EARNED_AC130_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : AC-130 Pro
+MP_EARNED_AIRDROP,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Colis stratégique
+MP_EARNED_AIRDROP_MEGA,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Largage d'urgence
+MP_EARNED_AIRDROP_MEGA_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Largage d'urgence Pro
+MP_EARNED_AIRDROP_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Colis stratégique Pro
+MP_EARNED_AUTO_SENTRY,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Mitrailleuse automatique
+MP_EARNED_AUTO_SENTRY_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Mitrailleuse automatique Pro
+MP_EARNED_COUNTER_UAV,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Drone de brouillage
+MP_EARNED_COUNTER_UAV_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Drone de brouillage Pro
+MP_EARNED_DOGS,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Chiens d'attaque
+MP_EARNED_DOGS_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Chiens d'attaque Pro
+MP_EARNED_EMP,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : IEM
+MP_EARNED_EMP_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : IEM Pro
+MP_EARNED_HARRIER_AIRSTRIKE,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Frappe de Harrier
+MP_EARNED_HARRIER_AIRSTRIKE_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Frappe de Harrier Pro
+MP_EARNED_HELICOPTER,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Hélicoptère d'attaque
+MP_EARNED_HELICOPTER_FLARES,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Pave Low
+MP_EARNED_HELICOPTER_FLARES_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Pave Low Pro
+MP_EARNED_HELICOPTER_MINIGUN,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Mitrailleur d'hélico
+MP_EARNED_HELICOPTER_MINIGUN_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Mitrailleur d'hélico Pro
+MP_EARNED_HELICOPTER_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Hélicoptère d'attaque Pro
+MP_EARNED_MORTAR,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Équipe de mortier
+MP_EARNED_MORTAR_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Équipe de mortier Pro
+MP_EARNED_NUKE,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Bombe nucléaire tactique
+MP_EARNED_PRECISION_AIRSTRIKE,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Frappe aérienne de précision
+MP_EARNED_PRECISION_AIRSTRIKE_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Frappe aérienne de précision Pro
+MP_EARNED_PREDATOR_MISSILE,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Missile Predator
+MP_EARNED_PREDATOR_MISSILE_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Missile Predator Pro
+MP_EARNED_RCBOMB,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : RC-XD
+MP_EARNED_RCBOMB_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : RC-XD Pro
+MP_EARNED_SAM_TURRET,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Tourelle SAM
+MP_EARNED_SAM_TURRET_AIRDROP,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Tourelle SAM
+MP_EARNED_SAM_TURRET_AIRDROP_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Tourelle SAM Pro
+MP_EARNED_SAM_TURRET_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Tourelle SAM Pro
+MP_EARNED_SENTRY_AIRDROP,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Mitrailleuse automatique
+MP_EARNED_SENTRY_AIRDROP_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Mitrailleuse automatique Pro
+MP_EARNED_SR71,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : SR-71 Blackbird
+MP_EARNED_SR71_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : SR-71 Blackbird Pro
+MP_EARNED_STEALTH_AIRSTRIKE,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Bombardier furtif
+MP_EARNED_STEALTH_AIRSTRIKE_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Bombardier furtif Pro
+MP_EARNED_TANK,Appuyez sur [{ACTION_SLOT_HELP}] : Char.
+MP_EARNED_UAV,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Drone
+MP_EARNED_UAV_PRO,Appuyez sur ^3[{ACTION_SLOT_HELP}]^7 : Drone Pro
+MP_EDIT_PLAY,Modifier la tactique
+MP_ELIMINATED_VIP,V.I.P. éliminé
+MP_ELIMINATE_ENEMIES,Éliminez les ennemis.
+MP_ELIMINATE_THE_ENEMY,Éliminez l'ennemi.
+MP_EMP_PICKUP,Maintenez ^3[{+activate}]^7 pour une IEM
+MP_ENDED_GAME,Partie terminée
+MP_ENDED_GAME_MIGRATION_FAILED,Impossible de changer d'hôte
+MP_ENEMIES_ELIMINATED,Les ennemis ont été éliminés
+MP_ENEMY_CAPTURING_OBJECTIVE,L'ennemi capture l'objectif !
+MP_ENEMY_FLAG_CAPTURED,Drapeau ennemi capturé !
+MP_ENEMY_FLAG_CAPTURED_BY,Drapeau ennemi capturé par &&1 !
+MP_ENEMY_FLAG_DROPPED_BY,&&1 a lâché le drapeau ennemi !
+MP_ENEMY_FLAG_RETURNED,Drapeau ennemi ramené !
+MP_ENEMY_FLAG_RETURNING_IN,Retour du drapeau ennemi dans 
+MP_ENEMY_FLAG_TAKEN,Drapeau ennemi pris !
+MP_ENEMY_FLAG_TAKEN_BY,Drapeau ennemi pris par &&1 !
+MP_ENEMY_HAS_TAKEN_THE_BOMB,L'ennemi a pris la bombe.
+MP_ENEMY_SCORED,L'équipe ennemie a marqué !
+MP_ESC_BACK_TO_LOBBY,Appuyez sur ÉCHAP pour revenir au salon
+MP_ESC_BACK_TO_MAINMENU,"Appuyez sur ""F5"" pour revenir au menu principal"
+MP_ESTABLISH_AND_DEFEND,Établissez et défendez votre quartier général.
+MP_EXPLOSIVESDEFUSED,Explosifs désamorcés
+MP_EXPLOSIVESPLANTED,Explosifs posés
+MP_EXPLOSIVES_DEFUSED_BY,&&1 a désamorcé les explosifs !
+MP_EXPLOSIVES_DROPPED_BY,&&1 a lâché les explosifs !
+MP_EXPLOSIVES_PLANTED,L'ennemi a posé les explosifs !
+MP_EXPLOSIVES_PLANTED_BY,&&1 a posé les explosifs !
+MP_EXPLOSIVES_RECOVERED_BY,&&1 a récupéré les explosifs !
+MP_FINAL_KILLCAM,ÉLIMINATION DE LA VICTOIRE
+MP_FIRSTPLACE_NAME,1er. &&1
+MP_FIRST_BLOOD,Le premier sang gagne.
+MP_FLAG_CAPTURED_BY,Votre drapeau a été capturé par &&1 !
+MP_FLAG_RETURNED,Votre drapeau a été ramené !
+MP_FLAG_RETURNED_BY,Votre drapeau a été ramené par &&1 !
+MP_FLAG_TAKEN_BY,Votre drapeau a été pris par &&1 !
+MP_FRIENDLY_FIRE_WILL_NOT,Les tirs amis ne seront pas tolérés !
+MP_FRIENDLY_FLAG_CAPTURED_BY,&&1 a capturé votre drapeau !
+MP_FRIENDLY_TACTICAL_NUKE,Bombe nucléaire tactique alliée en approche !
+MP_GRABBED_FLAG_FIRST,Drapeau saisi en premier !
+MP_GRABBING_FLAG,Saisie du drapeau
+MP_HACKING,Piratage...
+MP_HACK_C4,Maintenez ^3[{+activate}]^7 pour prendre le C4
+MP_HACK_CALL_FOR_SUPPORT,Appuyez sur ^3[{+activate}]^7 pour détruire ou maintenez ^3[{+activate}]^7 pour prendre l'appel de soutien
+MP_HACK_CLAYMORE,Maintenez ^3[{+activate}]^7 pour prendre la Claymore
+MP_HACK_TACTICAL_INSERTION,Appuyez sur ^3[{+activate}]^7 pour détruire ou maintenez ^3[{+activate}]^7 pour prendre l'insertion tactique
+MP_HALFTIME,Mi-temps
+MP_HARRIER_AIRSTRIKE_PICKUP,Maintenez ^3[{+activate}]^7 pour une frappe de Harrier
+MP_HEADSHOT,Tir à la tête
+MP_HEADSHOT_PREFIX,Tir à la tête : 
+MP_HELICOPTER_FLARES_PICKUP,Maintenez ^3[{+activate}]^7 pour un Pave Low
+MP_HELICOPTER_INBOUND,Hélicoptère appelé par &&1
+MP_HELICOPTER_MINIGUN_PICKUP,Maintenez ^3[{+activate}]^7 pour un mitrailleur d'hélico
+MP_HELICOPTER_NOT_AVAILABLE,Espace aérien occupé. Réessayez bientôt...
+MP_HELICOPTER_PICKUP,Maintenez ^3[{+activate}]^7 pour un hélicoptère d'attaque
+MP_HELI_IN_QUEUE,Votre hélicoptère arrivera quand l'espace aérien sera libre.
+MP_HOLD_TO_PICK_UP,Maintenez ^3[{+activate}]^7 pour ramasser la bombe
+MP_HOST_CHANGING_SETTINGS,L'hôte modifie les réglages de la partie
+MP_HOST_ENDED_GAME,L'hôte a mis fin à la partie
+MP_HOST_ENDGAME_RESPONSE,"Action indisponible, résultat déjà en cours."
+MP_HQ_AVAILABLE_IN,QG en ligne dans : &&1
+MP_HQ_CAPTURED_BY,QG capturé par &&1 !
+MP_HQ_CAPTURED_BY_ENEMY,L'ennemi a capturé le QG !
+MP_HQ_DESPAWN_IN,QG hors ligne dans : &&1
+MP_HQ_DESTROYED_BY,QG détruit par &&1 !
+MP_HQ_DESTROYED_BY_ENEMY,L'ennemi a détruit le QG !
+MP_HQ_REINFORCEMENTS_IN,Renforts dans : &&1
+MP_HQ_REINFORCEMENTS_IN_SPLITSCREEN,Soutien dans : &&1
+MP_HQ_REVEALED,Position du QG révélée.
+MP_IED_HOLDING_IED,^5(EEI en main)
+MP_IED_PRESS_LEFT_TRIGGER_TO_DETONATE,Appuyez sur la gâchette gauche pour faire exploser
+MP_INSTANT,instantané
+MP_INTERMISSION,Entracte
+MP_INVALIDGAMETYPE,Type de partie invalide.
+MP_INVALIDVOTESTRING,Vote invalide.
+MP_IS_PLATOON_LEADER,%s est le chef de section de votre équipe.
+MP_IWNOTALLOWED,Vous n'êtes pas autorisé à utiliser le sigle de clan IW.
+MP_JOINED_AUTO,%s sera affecté à une escouade au début de la mission
+MP_JOINED_ONE,%s a rejoint l'escouade un
+MP_JOINED_TWO,%s a rejoint l'escouade deux
+MP_KILL,Élimination
+MP_KILLCAM,CAMÉRA DE MORT
+MP_KILLED_BY,Tué par
+MP_KILLSTREAK_3,Série de 3 éliminations !
+MP_KILLSTREAK_5,Série de 5 éliminations !
+MP_KILLSTREAK_7,Série de 7 éliminations !
+MP_KILLSTREAK_N,Série de &&1 éliminations !
+MP_KILL_PREFIX,Élimination : 
+MP_KING_OF_THE_HILL,Roi de la colline
+MP_LEAGUE_0,Entraînement des recrues
+MP_LEAGUE_1,Détente
+MP_LEAGUE_2,Intermédiaire
+MP_LEAGUE_3,Compétiteur
+MP_LEAGUE_4,Expert
+MP_LEAGUE_TUTORIAL,Tutoriel
+MP_LEFT_MIDDLE,Milieu gauche
+MP_LEFT_PLAYS,Tactiques de gauche
+MP_LEFT_SQUAD,Flanc gauche
+MP_LOSING_FLAG,Drapeau en danger !
+MP_LOSING_HQ,QG en danger !
+MP_LOSING_LAST_FLAG,Dernier drapeau en danger !
+MP_LOSS,Défaite
+MP_LOSS_PREFIX,Défaite : 
+MP_MAPDIFFERSFROMSERVER,Votre carte est différente de celle de l'hôte. Vous ne pouvez pas y jouer ensemble.
+MP_MAPDIFFERSFROMSERVERDEV,"Votre carte est différente de celle de l'hôte. Vous ne pouvez pas y jouer ensemble. Votre somme de contrôle = &&1, serveur == &&2"
+MP_MATCHEDPLAYER,Joueur trouvé
+MP_MATCHRESUMING,Reprise du match
+MP_MATCHSTARTING,Début du match
+MP_MATCH_BONUS_IS,Bonus de match : &&1
+MP_MATCH_RESUMING_IN,Reprise du match dans : 
+MP_MATCH_STARTING,Début du match
+MP_MATCH_STARTING_IN,Début du match dans : 
+MP_MATCH_TIE,Le match est nul !
+MP_MAXHOLDTIME_ALLIES,Les Alliés ont tenu la radio pendant la durée maximale de &&1 minutes !
+MP_MAXHOLDTIME_AXIS,L'Axe a tenu la radio pendant la durée maximale de &&1 minutes !
+MP_MAXHOLDTIME_MINUTES,&&1 a défendu le QG avec succès !
+MP_MAXHOLDTIME_MINUTESANDSECONDS,&&1 a tenu la radio pendant la durée maximale de &&2 minutes &&3 secondes !
+MP_MAXHOLDTIME_SECONDS,&&1 a tenu la radio pendant la durée maximale de &&2 secondes !
+MP_MAXVOTESCALLED,Vous avez lancé le nombre maximum de votes.
+MP_MIDDLE_PLAYS,Tactiques du centre
+MP_MIDDLE_SQUAD,Attaque frontale
+MP_MIGRATINGHOSTS,Recherche du meilleur hôte
+MP_MIGRATING_SESSION,changement de session
+MP_MIGRATION_EVALUATING,évaluation des clients
+MP_MIGRATION_SENDING,&&1% des blocs envoyés
+MP_MISSINGMAP,Vous n'avez pas cette carte. Vous pouvez l'obtenir en téléchargeant des packs de cartes sur le Marché Xbox Live.
+MP_MISSION_COMPLETE,Mission accomplie
+MP_MORTAR_PICKUP,Maintenez ^3[{+activate}]^7 pour une équipe de mortier
+MP_MUTED,Muet
+MP_ND,e
+MP_NEUTRAL,Neutre :  
+MP_NEUTRAL_FLAG_CAPTURED_BY,&&1 a capturé un drapeau !
+MP_NEW_LEFT_PLAY,Nouvelle tactique de gauche
+MP_NEW_MIDDLE_PLAY,Nouvelle tactique du centre
+MP_NEW_PLAY,Nouvelle tactique
+MP_NEW_RIGHT_PLAY,Nouvelle tactique de droite
+MP_NEXT_OBJ,Objectif suivant
+MP_NEXT_PLAY,Tactique suivante
+MP_NEXT_SQUAD,Escouade suivante
+MP_NOGOODHOST,"Impossible de changer d'hôte. Pour en savoir plus, \nvoir infinityward.com/hostmigration"
+MP_NOSPECTATORCALLVOTE,Un spectateur ne peut pas lancer de vote.
+MP_NOSPECTATORVOTE,Un spectateur ne peut pas voter.
+MP_NOTIFY_TEXT_MESSAGE_AND,Message et infos de notification.
+MP_NOTIFY_TEXT_MESSAGE_AND1,Message et infos de notification.
+MP_NOTIFY_TITLE_MESSAGE,Titre de notification
+MP_NOVICE_HUD_KS_PLURAL,Encore &&1 éliminations
+MP_NOVICE_HUD_KS_SINGULAR,Encore &&1 éliminations
+MP_NOVOTEINPROGRESS,Aucun vote en cours.
+MP_NO_ATTACK_PLAYS_FOUND,Aucune tactique offensive trouvée
+MP_NO_DEFEND_PLAYS_FOUND,Aucune tactique défensive trouvée
+MP_NO_RESPAWN,Sans réapparition
+MP_NO_WINNER,Personne ne gagne.
+MP_NUKE_ALREADY_INBOUND,Bombe nucléaire tactique déjà en approche !
+MP_NUKE_PICKUP,Maintenez ^3[{+activate}]^7 pour une bombe nucléaire tactique
+MP_N_REMAINING,(&&1 restants)
+MP_OBJ_ATTACKERS,Détruisez la cible A ou B en posant des explosifs sur l'un des sites. La première équipe à &&1 points gagne.
+MP_OBJ_ATTACKERS_NOSCORE,Détruisez la cible A ou B en posant des explosifs sur l'un des sites.
+MP_OBJ_DEFENDERS,"Protégez les cibles A et B de la destruction. Si des explosifs sont posés, désamorcez-les avant l'explosion. La première équipe à &&1 points gagne."
+MP_OBJ_DEFENDERS_NOSCORE,"Protégez les cibles A et B de la destruction. Si des explosifs sont posés, désamorcez-les avant l'explosion."
+MP_OBJ_DM_ELIMINATE_OTHERS,Gagnez des points en éliminant les autres joueurs.
+MP_OBJ_DM_ELIMINATE_OTHERS_SCORE,Gagnez des points en éliminant les autres joueurs. Le premier joueur à &&1 points gagne.
+MP_OBJ_DM_HINT,Éliminez les autres joueurs.
+MP_OBJ_DOM_CAPTURE_FLAGS,Capturez et tenez tous les drapeaux.
+MP_OBJ_DOM_CAPTURE_FLAGS_SCORE,Capturez et tenez les drapeaux. La première équipe à &&1 points gagne.
+MP_OBJ_SAB_DESTROY_TARGET,Récupérez la bombe et détruisez le point stratégique ennemi.
+MP_OBJ_SAB_DESTROY_TARGET_SCORE,Récupérez la bombe et posez-la sur le point stratégique ennemi. La première équipe à le détruire gagne.
+MP_OBJ_SD_PLANT_BOMB,Posez des explosifs sur une cible et détruisez-la. La première équipe à 
+MP_OBJ_SD_PLANT_BOMB_SCORE,Gagnez des points en éliminant les joueurs ennemis.
+MP_OBJ_TEXT,Gagnez des points en capturant et défendant les QG neutres pendant 2 minutes ou en détruisant les QG ennemis. La première équipe à &&1 points gagne.
+MP_OBJ_TEXT_NOSCORE,Gagnez des points en capturant et défendant les QG neutres pendant 2 minutes ou en détruisant les QG ennemis.
+MP_OBJ_WAR_ELIMINATE_ENEMIES,Gagnez des points en éliminant les joueurs ennemis.
+MP_OBJ_WAR_ELIMINATE_ENEMIES_SCORE,Gagnez des points en éliminant les joueurs ennemis. La première équipe à &&1 points gagne.
+MP_OBJ_WAR_HINT,Éliminez les joueurs ennemis.
+MP_ONE_SQUAD,Une escouade
+MP_OPFORCE_ARCTIC_NAME,OpFor
+MP_OPFORCE_ARCTIC_SHORT_NAME,OpFor
+MP_OPFORCE_COMPOSITE_NAME,OpFor
+MP_OPFORCE_COMPOSITE_SHORT_NAME,OpFor
+MP_OPFOR_DEFENDED_TARGET,L'OpFor a défendu la cible
+MP_OPFOR_DESTROYED_TARGET,L'OpFor a détruit la cible
+MP_OPFOR_ELIMINATED,OpFor éliminée
+MP_OPFOR_FORFEITED,L'OpFor a déclaré forfait
+MP_OPFOR_MISSION_ACCOMPLISHED,Mission de l'OpFor accomplie
+MP_OPFOR_NAME,OpFor
+MP_OPFOR_WIN,L'OpFor gagne !
+MP_OPFOR_WIN_MATCH,L'OpFor a gagné le match !
+MP_OPFOR_WIN_ROUND,L'OpFor a gagné la manche !
+MP_OPPONENT_FORFEITING_IN,Forfait des ennemis dans :
+MP_ORIGINALMAPS,Cartes d'origine
+MP_ORIGINAL_MAPS,Cartes d'origine
+MP_OVERTIME,Prolongation
+MP_PICKING_NEW_HOST,Choix d'un nouvel hôte
+MP_PICKUP_CALLFORSUPPORT,Appuyez sur ^3&&1^7 pour ramasser l'appel de soutien
+MP_PICKUP_TI,Appuyez sur ^3&&1^7 pour ramasser l'insertion tactique
+MP_PINCER,Tenaille
+MP_PIPEBOMB_HOLDING_DETONATOR,^1(Détonateur en main)
+MP_PIPEBOMB_HOLDING_PIPEBOMB,^5(Bombe artisanale en main)
+MP_PIPEBOMB_PRESS_TO_SWITCH_TO_DETONATOR,(Appuyez sur Utiliser pour passer au détonateur)
+MP_PIPEBOMB_PRESS_TO_SWITCH_TO_PIPEBOMB,(Appuyez sur Utiliser pour passer à la bombe artisanale)
+MP_PLACE_WAYPOINTS,Placer des points de passage
+MP_PLANTING_CLAYMORE,Pose de la Claymore...
+MP_PLANTING_EXPLOSIVE,Pose...
+MP_PLANTING_IED,Pose de l'EEI...
+MP_PLAYERS_FORFEITED,Les joueurs ont déclaré forfait
+MP_PLAYER_CALLED_FOR_SUPPORT,&&1 a appelé du soutien !
+MP_PLAYER_TOGGLE_MUTE,Activer/couper le son
+MP_PLAY_TYPE,Choisir le type de tactique
+MP_POINTS_TO_WIN,%s points pour gagner.
+MP_PRECISION_AIRSTRIKE_PICKUP,Maintenez ^3[{+activate}]^7 pour une frappe aérienne de précision
+MP_PREDATOR_MISSILE_PICKUP,Maintenez ^3[{+activate}]^7 pour un missile Predator
+MP_PRESS_ACTIVATE_TO_RESPAWN,Appuyez sur ^3[{+activate}]^7 pour réapparaître
+MP_PRESS_ACTIVATE_TO_SKIP,Appuyez sur ^3[{+activate}]^7 pour passer
+MP_PRESS_ATTACK_TO_RESPAWN,Appuyez sur Attaquer pour réapparaître
+MP_PRESS_ATTACK_TO_SKIP,Appuyez sur Attaquer pour passer
+MP_PRESS_TO_RAPPEL,Maintenez ^3[{+activate}]^7 pour descendre en rappel
+MP_PRESS_USERELOAD_TO_RESPAWN,Appuyez sur ^3[{+usereload}]^7 pour réapparaître
+MP_PRESS_USERELOAD_TO_SKIP,Appuyez sur ^3[{+usereload}]^7 pour passer
+MP_PRESS_USE_TO_RESPAWN,Appuyez sur Utiliser pour réapparaître
+MP_PRESS_USE_TO_SKIP,Appuyez sur Utiliser pour passer
+MP_PREVIOUS_SPAWN_ID,^5Identifiant d'apparition précédent : ^3&&1
+MP_PREV_OBJ,Objectif précédent
+MP_PREV_PLAY,Tactique précédente
+MP_PREV_SQUAD,Escouade précédente
+MP_PTS,pts
+MP_RADAR_NOT_AVAILABLE,Radar indisponible
+MP_RADIOS_SPAWN_IN_SECONDS,Apparition des radios dans &&1 secondes
+MP_RALLY_REACHED,Point de ralliement atteint
+MP_RANK_REQUIRED,Cette arme requiert le grade %s
+MP_RCBOMB_PICKUP,Maintenez ^3[{+activate}]^7 pour un RC-XD
+MP_RD,e
+MP_REINFORCEMENTS,Apparition des renforts dans &&1 secondes
+MP_REINFORCEMENTS_HUD,Renforts : &&1
+MP_REMOTEMISSILE_NOT_AVAILABLE,Tir du missile Predator indisponible
+MP_RESPAWN_TOKEN,Jeton de réapparition
+MP_RESPAWN_TOKEN_DESC,Sert à réapparaître après avoir été tué
+MP_RESPAWN_WHEN_RADIO_NEUTRALIZED,Mort jusqu'à la neutralisation du QG
+MP_RETURNING_FLAG,Retour du drapeau
+MP_RETURN_EDITOR,Retour à la liste des missions
+MP_RIGHT_MIDDLE,Milieu droit
+MP_RIGHT_PLAYS,Tactiques de droite
+MP_RIGHT_SQUAD,Flanc droit
+MP_ROUNDCAM,CAMÉRA DE MANCHE
+MP_ROUNDDRAW,Manche nulle
+MP_ROUNDEND,Manche terminée
+MP_ROUND_DRAW,Manche nulle
+MP_ROUND_KILLCAM,ÉLIMINATION DÉCISIVE DE LA MANCHE
+MP_ROUND_LIMIT_REACHED,Limite de manches atteinte
+MP_ROUND_LOSS,Manche perdue
+MP_ROUND_WIN,Manche gagnée
+MP_SABOTAGE,Ancien Sabotage
+MP_SABOTAGE_COUNTDOWN,Sabotage
+MP_SABOTAGE_TIMER,Sabotage - &&1
+MP_SAM_PICKUP,Maintenez ^3[{+activate}]^7 pour une tourelle SAM
+MP_SAM_PICKUP_PRO,Maintenez ^3[{+activate}]^7 pour une tourelle SAM Pro
+MP_SAVE_PLAY,Enregistrer la tactique
+MP_SCORE_LIMIT_REACHED,Limite de score atteinte
+MP_SEARCHING_FOR_LOBBY_OF_TYPE_ORIGINAL,Recherche de salons avec les cartes d'origine
+MP_SEARCHING_FOR_PLAYER,Recherche
+MP_SEARCH_AND_DESTROY,Recherche et destruction
+MP_SEARCH_AND_DESTROY_CLASSIC,Ancienne Recherche et destruction
+MP_SEARCH_AND_DESTROY_TIMER,Recherche et destruction - &&1
+MP_SECONDPLACE_NAME,2e. &&1
+MP_SECURING_POSITION,Sécurisation de la position
+MP_SENTRY_MELEE_HINT,Les armes de corps à corps n'ont aucun effet
+MP_SENTRY_PICKUP,Maintenez ^3[{+activate}]^7 pour une mitrailleuse automatique
+MP_SENTRY_PICKUP_PRO,Maintenez ^3[{+activate}]^7 pour une mitrailleuse automatique Pro
+MP_SMALLGAME_SHORT,8 joueurs
+MP_SPAWN_NEXT_ROUND,Vous réapparaîtrez à la prochaine manche.
+MP_SR71_PICKUP,Maintenez ^3[{+activate}]^7 pour un SR-71 Blackbird
+MP_ST,er
+MP_STARTING_NEW_ROUND,Nouvelle manche...
+MP_STEALTH_AIRSTRIKE_PICKUP,Maintenez ^3[{+activate}]^7 pour un bombardier furtif
+MP_SUDDEN_DEATH,Mort subite
+MP_SUICIDE,Suicide
+MP_SUICIDE_PREFIX,Suicide : 
+MP_SWITCHING_SIDES,CHANGEMENT DE CAMP
+MP_TACTICAL_NUKE,Bombe nucléaire tactique
+MP_TACTICAL_NUKE_CALLED,Bombe nucléaire tactique appelée par &&1
+MP_TARGETS_DESTROYED,Cibles détruites
+MP_TARGET_DEFENDED,Cible défendue
+MP_TARGET_DESTROYED,Cible détruite
+MP_TASKFORCE_NAME,Task Force 141
+MP_TASKFORCE_SHORT_NAME,TF 141
+MP_TEAMBALANCE_NOTIFICATION_OPFOR,Vous passez dans l'OpFor pour équilibrer les équipes
+MP_TEAMBALANCE_NOTIFICATION_SPETSNAZ,Vous passez chez les Spetsnaz pour équilibrer les équipes
+MP_TEAMKILL,Tir fratricide
+MP_TEAMKILL_PREFIX,Tir fratricide : 
+MP_TEAMS_FORFEITED,Les deux équipes ont déclaré forfait
+MP_TEAM_HARDPOINT,Match à mort par équipe
+MP_TEAM_SCORED,Votre équipe a marqué ! 
+MP_TEAM_TYPE,Choisir le type d'équipe
+MP_TEMP_DRAW,Égalité
+MP_TF141_ELIMINATED,TF141 éliminée
+MP_TF141_FORFEITED,La TF141 a déclaré forfait
+MP_TH,e
+MP_THE_ENEMY,L'ennemi
+MP_THE_SERVER_DOES_NOT_HAVE,Le serveur n'a pas cette carte.
+MP_THIRDPLACE_NAME,3e. &&1
+MP_THIS_OBJ,Cet objectif
+MP_THIS_PLAY,Choisir cette tactique
+MP_THIS_SPAWN_ID,^5Identifiant de cette apparition : ^3&&1
+MP_THREE_SQUADS,Trois escouades
+MP_TIE,La partie est nulle !
+MP_TIE_BREAKER,Départage
+MP_TIME_EXPIRED,Le temps est écoulé
+MP_TIME_LIMIT_REACHED,Temps limite atteint
+MP_TIME_TILL_SPAWN,Apparition dans 
+MP_TOO_CLOSE_NOFIRE,TROP PRÈS DE LA CIBLE - TIR IMPOSSIBLE
+MP_TOO_CLOSE_NOLOCK,TROP PRÈS POUR VERROUILLER
+MP_TUTORIAL_END01,"Félicitations, vous avez terminé tous les exercices !"
+MP_TUTORIAL_END02,Continuez à affûter vos talents de combat dans vos prochains matchs !
+MP_TUTORIAL_PREPARE,Préparez-vous !
+MP_TUTORIAL_S0_WELCOME01,"Bienvenue au Camp d'entraînement, soldat !"
+MP_TUTORIAL_S0_WELCOME02,"Dans cet entraînement à balles réelles, suivez les instructions et terminez autant d'exercices que possible."
+MP_TUTORIAL_S0_WELCOME03,"Avant de commencer, voici quelques bases à connaître."
+MP_TUTORIAL_S0_WELCOME04,"Au combat, quand votre réticule est sur un ennemi, son nom s'affiche en rouge :"
+MP_TUTORIAL_S0_WELCOME05,"Si vous visez un coéquipier, son nom s'affiche en vert :"
+MP_TUTORIAL_S0_WELCOME06,Gardez aussi toujours un oeil sur la mini-carte en haut à gauche de l'écran.
+MP_TUTORIAL_S0_WELCOME07,Les ennemis qui tirent ou repérés par un drone sont marqués par des points rouges.
+MP_TUTORIAL_S0_WELCOME08,Vous et vos coéquipiers êtes représentés par des flèches.
+MP_TUTORIAL_S1_KILL2SEC,Tuez 2 ennemis avec votre arme secondaire
+MP_TUTORIAL_S1_KILL3PRI,Tuez 3 ennemis avec votre arme principale
+MP_TUTORIAL_S1_MINIMAP,Regardez la mini-carte en haut à gauche
+MP_TUTORIAL_S2_KILL2MEL,Tuez un ennemi au corps à corps
+MP_TUTORIAL_S2_KILL3ADS,Tuez 3 ennemis en visant
+MP_TUTORIAL_S2_RELOAD,Appuyez sur ^3[{+reload}]^7 pour recharger votre arme
+MP_TUTORIAL_S2_START01,Les ennemis vont maintenant bouger
+MP_TUTORIAL_S2_USELET,Appuyez sur ^3[{+frag}]^7 pour lancer une grenade à fragmentation
+MP_TUTORIAL_S3_EARNUAV,Gagnez un drone
+MP_TUTORIAL_S3_KILL1LET,Tuez un ennemi à la grenade
+MP_TUTORIAL_S3_KILL3CRO,Tuez 3 ennemis en étant accroupi
+MP_TUTORIAL_S3_KILL5ADS,Appuyez sur ^3[{+toggleads_throw}]^7 pour viser et tuez 5 ennemis
+MP_TUTORIAL_S3_KILL5MEL,Appuyez sur ^3[{+melee}]^7 pour tuer 5 ennemis au corps à corps
+MP_TUTORIAL_S3_KILL5PRI,Tuez 5 ennemis avec votre arme principale
+MP_TUTORIAL_S3_KILL5SEC,Appuyez sur ^3[{weapnext}]^7 pour prendre votre arme secondaire et tuez 5 ennemis
+MP_TUTORIAL_S3_PICKWEP,Ramassez une arme lâchée par un ennemi
+MP_TUTORIAL_S3_START01,Passons au vrai test. Les ennemis vont riposter.
+MP_TUTORIAL_S3_START02,Je vous ai envoyé quelques coéquipiers en renfort.
+MP_TUTORIAL_S3_START03,Terminez autant de défis que possible.
+MP_TUTORIAL_S3_USE1UAV,Appuyez sur ^3[{+actionslot 2}]^7 pour utiliser un drone.\nGagnez-le avec 3 éliminations de suite.
+MP_TUTORIAL_S3_USE3UAV,Utilisez ^3[{+actionslot 2}]^7 pour appeler 3 drones.\nChacun demande 3 éliminations de suite.
+MP_TWO_SQUADS,Deux escouades
+MP_UAV_PICKUP,Maintenez ^3[{+activate}]^7 pour un drone
+MP_UNAVAILABLE_FOR_N,Série indisponible pendant encore &&1 secondes.
+MP_UNAVAILABLE_FOR_N_WHEN_NUKE,L'effet de la bombe nucléaire tactique durera encore &&1 secondes.
+MP_UNAVAILABLE_USING_TURRET,Série indisponible avec une tourelle.
+MP_UNAVAILABLE_WHEN_EMP,Série indisponible pendant une IEM.
+MP_UNAVAILABLE_WHEN_INCAP,Série indisponible à terre.
+MP_UNAVAILABLE_WHEN_NUKE,Les séries sont indisponibles tant que la bombe nucléaire tactique fait effet.
+MP_UNAVILABLE_IN_LASTSTAND,Série inutilisable en Baroud d'honneur.
+MP_UNKNOWN,Inconnu
+MP_UNKNOWN_PLAYER,Joueur inconnu
+MP_USEVEHICLE,Maintenez use_button pour monter dans le véhicule.
+MP_VICTORY,Victoire !
+MP_VICTORY_SCREEN_UPGRADE_ACTIVATE,Appuyez sur ^3[{+attack}]^7
+MP_VICTORY_SCREEN_UPGRADE_PROMPT,Maintenez ^3[{+activate}]^7 pour acheter une amélioration d'écran de victoire
+MP_VICTORY_SCREEN_UPGRADE_PURCHASING,Achat de l'amélioration...
+MP_VOTEALREADYINPROGRESS,Un vote est déjà en cours.
+MP_VOTECAST,Vote enregistré.
+MP_VOTECOMMANDS,"Commandes de vote : map_restart, map_rotate, map <mapname>, g_gametype <typename>, typemap <typename> <mapname>, kick <player>, clientkick <clientnum>, tempBanUser <player>, tempBanClient <clientNum>"
+MP_VOTEFAILED,Vote rejeté.
+MP_VOTEPASSED,Vote adopté.
+MP_VOTE_CALLED,Vote lancé :  
+MP_VOTE_CHANGEMAP,Changer de carte : &&1
+MP_VOTE_GAMETYPE,Type de partie : &&1
+MP_VOTE_KICK,Exclure le joueur : &&1
+MP_VOTE_MAPRESTART,Relancer la carte
+MP_VOTE_NEXTMAP,Carte suivante
+MP_VOTE_NO,(F2)  Non :  
+MP_VOTE_TEMPBAN,Bannir temporairement le joueur : &&1
+MP_VOTE_YES,(F1) Oui :  
+MP_WAITINGFORPARTYHOST,En attente du retour de &&1 dans le groupe
+MP_WAITING_FOR_HQ,En attente de la destruction du QG...
+MP_WAITING_FOR_MORE_PLAYERS,En attente d'autres joueurs...
+MP_WAITING_FOR_PLAYERS,En attente de joueurs...
+MP_WAITING_FOR_TEAMS,En attente des équipes...
+MP_WAITING_MATCH,En attente du début du match...
+MP_WAITING_NEW_HOST,En attente d'un nouvel hôte
+MP_WAITING_RESUME,En attente des joueurs pour reprendre le match
+MP_WAITING_TO_SAFESPAWN,En attente d'une apparition sûre...
+MP_WAITING_TO_SPAWN,En attente de réapparition
+MP_WAR,Match à mort par équipe
+MP_WAR_AIRSTRIKE_INBOUND,Frappe aérienne appelée par &&1
+MP_WAR_AIRSTRIKE_INBOUND_NEAR_YOUR_POSITION,Frappe aérienne alliée sur votre position !
+MP_WAR_AIRSTRIKE_INSTRUCTIONS1,Appuyez sur ATTAQUER pour appeler la frappe aérienne
+MP_WAR_AIRSTRIKE_INSTRUCTIONS2,Appuyez sur UTILISER pour annuler
+MP_WAR_AIRSTRIKE_INSTRUCTIONS3,La frappe aérienne touchera l'endroit que vous visez.
+MP_WAR_ARTILLERY_INBOUND,Frappe d'artillerie en approche.
+MP_WAR_ARTILLERY_INBOUND_NEAR_YOUR_POSITION,Frappe d'artillerie en approche près de votre position !
+MP_WAR_ARTILLERY_INSTRUCTIONS1,Appuyez sur ATTAQUER pour appeler l'artillerie
+MP_WAR_ARTILLERY_INSTRUCTIONS2,Appuyez sur UTILISER pour annuler
+MP_WAR_ARTILLERY_INSTRUCTIONS3,L'artillerie tombera à l'endroit que vous visez.
+MP_WAR_CAPTURING_ARMOR,Capture des blindés
+MP_WAR_CAPTURING_ARTILLERY,Capture de l'artillerie
+MP_WAR_CAPTURING_COPTER,Capture du soutien aérien
+MP_WAR_CAPTURING_RADAR,Capture du radar
+MP_WAR_COPTER_INSTRUCTIONS1,Appuyez sur ATTAQUER pour envoyer l'hélicoptère dans cette zone
+MP_WAR_COPTER_INSTRUCTIONS2,Appuyez sur UTILISER pour annuler
+MP_WAR_COUNTER_RADAR_ACQUIRED,Drone de brouillage appelé par &&1 pendant &&2 secondes
+MP_WAR_COUNTER_RADAR_ACQUIRED_ENEMY,L'ennemi a obtenu un drone de brouillage pendant &&1 secondes
+MP_WAR_COUNTER_RADAR_EXPIRED,Drone de brouillage expiré
+MP_WAR_COUNTER_RADAR_EXPIRED_ENEMY,Drone de brouillage ennemi expiré
+MP_WAR_ENEMY_ARMOR_CAPTURED,Blindés ennemis capturés
+MP_WAR_ENEMY_ARTILLERY_CAPTURED,Artillerie ennemie capturée
+MP_WAR_ENEMY_COPTER_CAPTURED,Soutien aérien ennemi capturé
+MP_WAR_ENEMY_RADAR_CAPTURED,Radar ennemi capturé
+MP_WAR_MORTAR_INBOUND_NEAR_YOUR_POSITION,Tir de mortier en approche !
+MP_WAR_NEUTRAL_ARMOR_CAPTURED,Blindés capturés
+MP_WAR_NEUTRAL_ARTILLERY_CAPTURED,Artillerie capturée
+MP_WAR_NEUTRAL_COPTER_CAPTURED,Soutien aérien capturé
+MP_WAR_NEUTRAL_RADAR_CAPTURED,Radar capturé
+MP_WAR_PRESS_TO_REPLENISH_AMMO,Appuyez sur [{+activate}] pour vous réapprovisionner en munitions
+MP_WAR_RADAR_ACQUIRED,Drone de reconnaissance appelé par &&1 pendant &&2 secondes
+MP_WAR_RADAR_ACQUIRED_ENEMY,L'ennemi a obtenu un drone de reconnaissance pendant &&1 secondes
+MP_WAR_RADAR_EXPIRED,Drone de reconnaissance expiré
+MP_WAR_RADAR_EXPIRED_ENEMY,Drone de reconnaissance ennemi expiré
+MP_WAR_TIMER,Match à mort par équipe - &&1
+MP_WAR_WAITING_FOR_AIRSTRIKE,En attente de la frappe aérienne...
+MP_WAR_WAITING_FOR_AMMO,En attente de munitions...
+MP_WAR_WAITING_FOR_ARTILLERY,En attente de l'artillerie...
+MP_WAR_WAITING_FOR_COPTER_TO_BE_AVAILABLE,En attente du soutien aérien...
+MP_WAR_WAITING_FOR_COPTER_TO_BE_READY_FOR_ORDERS,En attente de l'hélicoptère...
+MP_WAR_WAITING_FOR_COPTER_TO_REACH_DESTINATION,L'hélicoptère rejoint sa destination...
+MP_WAR_WAITING_FOR_RADAR,En attente du drone de reconnaissance...
+MP_WAR_YOUR_ARMOR_CAPTURED,Vos blindés ont été capturés
+MP_WAR_YOUR_ARTILLERY_CAPTURED,Votre artillerie a été capturée
+MP_WAR_YOUR_COPTER_CAPTURED,Votre soutien aérien a été capturé
+MP_WAR_YOUR_RADAR_CAPTURED,Votre radar a été capturé
+MP_WIN,Victoire
+MP_WINS,&&1 gagne !
+MP_WIN_PREFIX,Victoire : 
+MP_XP_PICKUP,Maintenez ^3[{+activate}]^7 pour récupérer l'XP
+MP_YOUR_FLAG_RETURNING_IN,Retour de votre drapeau dans 
+MP_YOUR_FLAG_WAS_CAPTURED,Votre drapeau a été capturé
+MP_YOUR_FLAG_WAS_RETURNED,Votre drapeau a été ramené
+MP_YOUR_FLAG_WAS_TAKEN,Votre drapeau a été pris !
+MP_YOUR_TEAM,Votre équipe
+MP_YOUR_TEAM_HAS_RECOVERED_THE_BOMB,Votre équipe a récupéré la bombe.
+MP_YOU_ARE_THE_ONLY_REMAINING_PLAYER,Vous êtes le dernier joueur de votre équipe.
+MP_YOU_HAVE_RECOVERED_THE_BOMB,Vous avez récupéré la bombe.
+MP_YOU_KILLED,Vous avez tué
+MP_YOU_WILL_BE_AUTOASSIGNED_NEXT_ROUND,Une escouade vous sera attribuée à la prochaine manche
+MP_YOU_WILL_JOIN_SQUAD_ONE_NEXT_ROUND,Vous rejoindrez l'escouade un à la prochaine manche
+MP_YOU_WILL_JOIN_SQUAD_TWO_NEXT_ROUND,Vous rejoindrez l'escouade deux à la prochaine manche
+OBJECTIVES_ARENA,Élimination par équipe avec une variante
+OBJECTIVES_ARENA_HINT,Éliminez l'ennemi ou capturez le drapeau
+OBJECTIVES_ARENA_SCORE,Éliminez l'ennemi ou capturez le drapeau. Le drapeau apparaît quand une équipe n'a plus qu'un joueur.
+OBJECTIVES_CONF,Ramassez les plaques pour marquer des points et en priver l'ennemi.
+OBJECTIVES_CONF_HINT,Ramassez plus de plaques pour gagner.
+OBJECTIVES_CONF_SCORE,Ramassez les plaques pour marquer des points et en priver l'ennemi. La première équipe à &&1 points gagne.
+OBJECTIVES_CONF_SHORT,Plaques
+OBJECTIVES_CTF,Gagnez des points en volant le drapeau ennemi puis en touchant le vôtre dans votre base.
+OBJECTIVES_CTF_HINT,Capturez le drapeau ennemi.
+OBJECTIVES_CTF_SCORE,Gagnez des points en volant le drapeau ennemi puis en touchant le vôtre dans votre base. La première équipe à &&1 captures gagne.
+OBJECTIVES_CTF_SHORT,Drapeaux
+OBJECTIVES_DD_ATTACKER,Détruisez les deux cibles en posant des explosifs en A et en B.
+OBJECTIVES_DD_ATTACKER_HINT,Détruisez les cibles A et B.
+OBJECTIVES_DD_ATTACKER_SCORE,Détruisez les cibles A et B en y posant des explosifs. Empêchez l'ennemi de les désamorcer une fois posés.
+OBJECTIVES_DD_DEFENDER,Protégez les cibles A et B de la destruction.
+OBJECTIVES_DD_DEFENDER_HINT,Protégez les cibles A et B.
+OBJECTIVES_DD_DEFENDER_SCORE,"Protégez les cibles de la destruction. Si des explosifs sont posés, désamorcez-les avant l'explosion."
+OBJECTIVES_DD_OVERTIME_HINT,Détruisez l'objectif pour gagner
+OBJECTIVES_DD_SHORT,Bombe
+OBJECTIVES_DM,Gagnez des points en éliminant les autres joueurs.
+OBJECTIVES_DM_HINT,Éliminez les autres joueurs.
+OBJECTIVES_DM_SCORE,Gagnez des points en éliminant les autres joueurs. Le premier joueur à &&1 points gagne.
+OBJECTIVES_DOM,Capturez et défendez les drapeaux.
+OBJECTIVES_DOM_HINT,Capturez les drapeaux et défendez-les.
+OBJECTIVES_DOM_SCORE,Capturez et défendez les drapeaux. La première équipe à &&1 gagne.
+OBJECTIVES_DOM_SHORT,Drapeaux
+OBJECTIVES_FLAG_AWAY,ABSENT
+OBJECTIVES_FLAG_HOME,À LA BASE
+OBJECTIVES_GRAB_FLAG,Le premier à saisir le drapeau gagne !
+OBJECTIVES_GRAB_FLAG_HINT,Saisissez le drapeau ennemi.
+OBJECTIVES_GRAB_FLAG_SCORE,La première équipe à saisir le drapeau ennemi gagne !
+OBJECTIVES_GTNW,Soyez la première équipe à capturer la caisse de frappe nucléaire pour gagner.
+OBJECTIVES_GTNW_HINT,Capturez la bombe nucléaire.
+OBJECTIVES_GTNW_SCORE,Soyez la première équipe à capturer la caisse de frappe nucléaire pour gagner. La première équipe à &&1 capture gagne.
+OBJECTIVES_INFECT,Les survivants se font infecter. Infectez tout le monde ou survivez jusqu'au bout pour gagner
+OBJECTIVES_INFECT_HINT,Surveillez vos arrières
+OBJECTIVES_INFECT_SCORE,Les survivants se font infecter. Infectez tout le monde ou survivez jusqu'au bout pour gagner
+OBJECTIVES_KOTH,Gagnez des points en tenant le quartier général.
+OBJECTIVES_KOTH_HINT,Tenez le quartier général.
+OBJECTIVES_KOTH_SCORE,Gagnez des points en tenant le quartier général. La première équipe à &&1 points gagne.
+OBJECTIVES_KOTH_SHORT,QG
+OBJECTIVES_ONE_FLAG_ATTACKER,Gagnez des points en volant le drapeau ennemi puis en touchant la balise de votre base.
+OBJECTIVES_ONE_FLAG_ATTACKER_HINT,Capturez le drapeau ennemi.
+OBJECTIVES_ONE_FLAG_ATTACKER_SCORE,Gagnez des points en volant le drapeau ennemi puis en touchant la balise de votre base. La première équipe à &&1 captures gagne.
+OBJECTIVES_ONE_FLAG_DEFENDER,Protégez le drapeau de la capture.
+OBJECTIVES_ONE_FLAG_DEFENDER_HINT,Défendez le drapeau.
+OBJECTIVES_ONE_FLAG_DEFENDER_SCORE,Protégez le drapeau de la capture. La première équipe à &&1 captures gagne.
+OBJECTIVES_OVERTIME_CTF,Soyez la première équipe à saisir le drapeau ennemi pour gagner.
+OBJECTIVES_SAB,"Récupérez les explosifs et posez-les sur la cible ennemie, tout en protégeant la vôtre."
+OBJECTIVES_SAB_HINT,Détruisez la cible ennemie.
+OBJECTIVES_SAB_SCORE,"Récupérez les explosifs et posez-les sur la cible ennemie, tout en protégeant la vôtre. La première équipe à &&1 gagne."
+OBJECTIVES_SAB_SHORT,Bombe
+OBJECTIVES_SD_ATTACKER,Détruisez la cible A ou B en y posant des explosifs.
+OBJECTIVES_SD_ATTACKER_HINT,Détruisez la cible A ou B.
+OBJECTIVES_SD_ATTACKER_SCORE,Détruisez la cible A ou B en y posant des explosifs. Empêchez l'ennemi de les désamorcer une fois posés. La première équipe à &&1 gagne.
+OBJECTIVES_SD_DEFENDER,Protégez les cibles de la destruction.
+OBJECTIVES_SD_DEFENDER_HINT,Protégez les cibles A et B.
+OBJECTIVES_SD_DEFENDER_SCORE,"Protégez les cibles de la destruction. Si des explosifs sont posés, désamorcez-les avant l'explosion. La première équipe à &&1 gagne."
+OBJECTIVES_SD_SHORT,Bombe
+OBJECTIVES_VIP,Mode VIP
+OBJECTIVES_VIP_ATTACKER,Tuez le VIP et empêchez-le d'atteindre la zone d'extraction.
+OBJECTIVES_VIP_ATTACKER_HINT,Tuez le VIP et empêchez-le d'atteindre la zone d'extraction.
+OBJECTIVES_VIP_ATTACKER_SCORE,Tuez le VIP et ses défenseurs. Empêchez son extraction du champ de bataille.
+OBJECTIVES_VIP_DEFENDER,Défendez le VIP et aidez-le à atteindre la zone d'extraction.
+OBJECTIVES_VIP_DEFENDER_HINT,Défendez le VIP et aidez-le à atteindre la zone d'extraction.
+OBJECTIVES_VIP_DEFENDER_SCORE,"Protégez le VIP et aidez à son extraction. Une fois dans la zone, défendez-le jusqu'à la fin de l'extraction."
+OBJECTIVES_WAR,Gagnez des points en éliminant les joueurs ennemis.
+OBJECTIVES_WAR_HINT,Éliminez les joueurs ennemis.
+OBJECTIVES_WAR_SCORE,Gagnez des points en éliminant les joueurs ennemis. La première équipe à &&1 gagne.
+QUICKMESSAGE_1_ENEMY_SPOTTED,1. Contact !
+QUICKMESSAGE_1_FOLLOW_ME,1. Sur moi !
+QUICKMESSAGE_1_YES_SIR,1. Reçu.
+QUICKMESSAGE_2_MOVE_IN,2. En avant !
+QUICKMESSAGE_2_MULTIPLE_CONTACTS,2. Contacts multiples !
+QUICKMESSAGE_2_NO_SIR,2. Négatif.
+QUICKMESSAGE_3_FALL_BACK,3. Repliez-vous !
+QUICKMESSAGE_3_IM_IN_POSITION,3. En position.
+QUICKMESSAGE_3_IM_ON_MY_WAY,3. J'arrive.
+QUICKMESSAGE_4_AREA_SECURE,4. Zone sécurisée !
+QUICKMESSAGE_4_SORRY,4. Désolé.
+QUICKMESSAGE_4_SUPPRESSING_FIRE,4. Tir de couverture !
+QUICKMESSAGE_5_ATTACK_LEFT_FLANK,5. Attaquez le flanc gauche !
+QUICKMESSAGE_5_GREAT_SHOT,5. Joli tir !
+QUICKMESSAGE_5_WATCH_SIX,5. Surveillez vos arrières !
+QUICKMESSAGE_6_ATTACK_RIGHT_FLANK,6. Attaquez le flanc droit !
+QUICKMESSAGE_6_SNIPER,6. Sniper !
+QUICKMESSAGE_6_TOOK_LONG_ENOUGH,6. Allez !
+QUICKMESSAGE_7_HOLD_THIS_POSITION,7. Tenez cette position !
+QUICKMESSAGE_7_NEED_REINFORCEMENTS,7. Besoin de renforts !
+QUICKMESSAGE_8_REGROUP,8. Regroupement !
+QUICKMESSAGE_AREA_SECURE,Zone sécurisée !
+QUICKMESSAGE_ARE_YOU_CRAZY,Vous êtes fou ?
+QUICKMESSAGE_ATTACK_LEFT_FLANK,Attaquez le flanc gauche !
+QUICKMESSAGE_ATTACK_RIGHT_FLANK,Attaquez le flanc droit !
+QUICKMESSAGE_COME_ON,Allez.
+QUICKMESSAGE_ENEMIES_SPOTTED,Contacts multiples !
+QUICKMESSAGE_ENEMY_SPOTTED,Contact !
+QUICKMESSAGE_ESC_EXIT,Échap. Quitter
+QUICKMESSAGE_FALL_BACK,Repliez-vous !
+QUICKMESSAGE_FOLLOW_ME,Sur moi !
+QUICKMESSAGE_GREAT_SHOT,Joli tir !
+QUICKMESSAGE_GRENADE,Grenade !
+QUICKMESSAGE_HOLD_THIS_POSITION,Tenez cette position !
+QUICKMESSAGE_HOLD_YOUR_FIRE,Cessez le feu !
+QUICKMESSAGE_IM_IN_POSITION,En position.
+QUICKMESSAGE_IM_ON_MY_WAY,J'arrive.
+QUICKMESSAGE_MOVE_IN,En avant !
+QUICKMESSAGE_NEED_REINFORCEMENTS,Besoin de renforts !
+QUICKMESSAGE_NO_SIR,Négatif.
+QUICKMESSAGE_QUICK_MESSAGE,Message rapide
+QUICKMESSAGE_REGROUP,Regroupement !
+QUICKMESSAGE_SNIPER,Sniper !
+QUICKMESSAGE_SORRY,Désolé.
+QUICKMESSAGE_SUPPRESSING_FIRE,Tir de couverture !
+QUICKMESSAGE_TOOK_LONG_ENOUGH,Ce n'est pas trop tôt !
+QUICKMESSAGE_WATCH_SIX,Surveillez vos arrières !
+QUICKMESSAGE_YES_SIR,Reçu.
+SCRIPT_1UP,1UP
+SCRIPT_ARMOR_DAMAGE,Le blindage ne craint que\nle C4 et les roquettes.
+SCRIPT_ARTILLERY_TOOFAR,Vous êtes trop loin de votre opérateur radio pour utiliser l'artillerie.
+SCRIPT_BREACH_ILLEGAL_WEAPON,Brèche impossible avec cette arme
+SCRIPT_BREACH_NEED_FRIENDLY,En attente du placement des alliés...
+SCRIPT_BREACH_NEED_PLAYER,Les deux joueurs doivent être près d'une porte pour l'assaut
+SCRIPT_BREACH_PARTNER_NOT_READY,Les deux joueurs ne sont pas prêts pour l'assaut
+SCRIPT_BREACH_RELOADING,Assaut impossible pendant le rechargement
+SCRIPT_BREACH_TOO_MANY_ENEMIES,Assaut impossible. Nettoyez la zone de tous ses ennemis
+SCRIPT_BREACH_YOU_NOT_READY,Vous n'êtes pas prêt pour l'assaut
+SCRIPT_C4_USE,Appuyez sur^3 [{+actionslot 2}] ^7pour utiliser le C4.
+SCRIPT_CHECKPOINT,POINT DE CONTRÔLE !
+SCRIPT_CHECKPOINT_TIME,Point de contrôle : 
+SCRIPT_CLEARBUILDING,Nettoyez le bâtiment aux mitrailleuses.
+SCRIPT_COLON,:
+SCRIPT_COOP_BLEEDING_OUT,Hémorragie
+SCRIPT_COOP_BLEEDING_OUT_PARTNER,Partenaire à terre
+SCRIPT_COOP_DROP,Maintenez ^3[{+activate}]^7 pour lâcher
+SCRIPT_COOP_PICKUP,Maintenez ^3[{+activate}]^7 pour ramasser
+SCRIPT_COOP_REVIVE,Maintenez ^3[{+activate}]^7 pour réanimer
+SCRIPT_COOP_REVIVING,Réanimation...
+SCRIPT_COOP_REVIVING_PARTNER,Réanimation du partenaire...
+SCRIPT_DEBUG_LEVEL_END,Fin du niveau actuel.
+SCRIPT_DIFFICULTY_BONUS_FOUR,BONUS DE DIFFICULTÉ x4
+SCRIPT_DIFFICULTY_BONUS_ONEANDAHALF,BONUS DE DIFFICULTÉ x1.5
+SCRIPT_DIFFICULTY_BONUS_THREE,BONUS DE DIFFICULTÉ x3
+SCRIPT_ELIMINATE_THE_FLAK_88,Éliminez les servants des Flak 88.^3 &&1 restants^7
+SCRIPT_ELIMINATE_THE_FLAK_88_DONE,Éliminez les servants des Flak 88.
+SCRIPT_EXPLODING_BARREL_DEATH,Vous avez été tué par l'explosion d'un baril.\nLes barils rouges explosent quand on tire dessus.
+SCRIPT_EXPLODING_DESTRUCTIBLE_DEATH,Vous avez été tué par une explosion.\nCertains objets en feu peuvent exploser.
+SCRIPT_EXPLODING_VEHICLE_DEATH,Vous avez été tué par l'explosion d'un véhicule.\nLes véhicules en feu risquent d'exploser.
+SCRIPT_EXPLOSIVESPLANTED,EXPLOSIFS POSÉS. RECULEZ !
+SCRIPT_EXTRA_LIFE,VIE SUPPLÉMENTAIRE X 
+SCRIPT_FIRE_TO_SKIP,Cliquez sur TIRER pour passer.
+SCRIPT_GAME_OVER,PARTIE TERMINÉE
+SCRIPT_GLOWING_MARKER,Cherchez le marqueur lumineux sur le véhicule antiaérien allemand.
+SCRIPT_GRENADE_DEATH,Vous avez été tué par une grenade.\nGuettez l'indicateur de danger de grenade.
+SCRIPT_GRENADE_SUICIDE_COMBINED,Vous êtes mort en gardant une grenade trop longtemps. Maintenir ^3[{+frag}]^7 permet de retenir une grenade active.
+SCRIPT_GRENADE_SUICIDE_LINE1,Vous êtes mort en gardant une grenade trop longtemps.
+SCRIPT_GRENADE_SUICIDE_LINE2,Maintenir ^3[{+frag}]^7 permet de retenir une grenade active.
+SCRIPT_HINTSTR_GRENADESFULL,Vous ne pouvez pas porter plus de grenades.
+SCRIPT_HINT_CANT_OPEN_DOORS,Cette porte ne s'ouvre pas. Inutile d'essayer d'ouvrir les portes fermées.
+SCRIPT_HINT_LEANINGSLOWMOVE,Vous êtes plus lent quand vous vous penchez.
+SCRIPT_HINT_OBJECTIVEONCOMPASS,L'étoile de votre boussole marque votre prochain objectif
+SCRIPT_HINT_PICKUPAMMOKEY,"Pour prendre les munitions d'une autre arme, approchez-vous ou regardez-la et appuyez sur UTILISER^3 &&1^7."
+SCRIPT_HINT_THROW_C4,Appuyez sur ^3[{+throw}]^7 pour lancer le C4.
+SCRIPT_HINT_THROW_C4_SPEED,Appuyez sur ^3[{+speed_throw}]^7 pour lancer le C4.
+SCRIPT_HINT_THROW_C4_SPEED_TRIGGER,Appuyez sur ^3[{+speed_throw}]^7 pour lancer le C4.
+SCRIPT_HINT_THROW_C4_TOGGLE,Appuyez sur ^3[{+toggleads_throw}]^7 pour lancer le C4.
+SCRIPT_HOLD_TO_USE,Maintenez^3 &&1 ^7pour utiliser
+SCRIPT_INTELLIGENCE_FOUND,Vous avez trouvé des renseignements ennemis.
+SCRIPT_INTELLIGENCE_OF_FOURTYFIVE,&&1/45 renseignements ennemis trouvés.
+SCRIPT_INTELLIGENCE_OF_MAX,&&1/54 renseignements ennemis trouvés.
+SCRIPT_INTELLIGENCE_OF_SIXTY,&&1/60 renseignements ennemis trouvés.
+SCRIPT_INTELLIGENCE_OF_THIRTY,&&1/30 renseignements ennemis trouvés.
+SCRIPT_INTELLIGENCE_ONEREMAINING,&&1 renseignement ennemi restant.
+SCRIPT_INTELLIGENCE_PICKUP,Maintenez^3 &&1 ^7pour récupérer les renseignements ennemis.
+SCRIPT_INTELLIGENCE_PREV_FOUND,Renseignements ennemis déjà trouvés.
+SCRIPT_INTELLIGENCE_PTS,Vous avez trouvé &&1 pts de renseignements ennemis.
+SCRIPT_INTELLIGENCE_REMAINING,&&1 renseignements ennemis restants.
+SCRIPT_INVULERABLE_BULLETS,Les balles sont sans effet sur ce véhicule
+SCRIPT_INVULERABLE_FRAGS,Les grenades à fragmentation sont sans effet sur ce véhicule
+SCRIPT_LEARN_CHOPPER_AIR_SUPPORT1,Soutien aérien rapproché en attente !
+SCRIPT_LEARN_CHOPPER_AIR_SUPPORT1_PC,Soutien aérien rapproché en attente ! Appuyez sur ^3[{+actionslot 4}].
+SCRIPT_LEARN_CLAYMORES,Appuyez sur ^3[{weapnext}]^7 pour prendre les Claymores.
+SCRIPT_LEARN_CLAYMORE_PLACEMENT,Appuyez sur^3 [{+attack}] ^7pour poser des Claymores.
+SCRIPT_LEARN_GRENADE_LAUNCHER,Appuyez sur^3 [{+actionslot 1}] ^7pour utiliser le lance-grenades M203.
+SCRIPT_LEARN_JAVELIN,Appuyez sur ^3[{weapnext}]^7 pour passer au Javelin
+SCRIPT_LEARN_M14_SWITCH,Appuyez sur ^3[{weapnext}]^7 pour passer au fusil de précision M21
+SCRIPT_MANTLE,Appuyez sur ^3[{+gostand}]^7 pour 
+SCRIPT_MISSIONFAIL_CIVILIAN_KILLED,Vous avez tiré sur un civil. Attention à vos tirs !
+SCRIPT_MISSIONFAIL_HOSTAGEEXECUTED,Mission échouée. Un otage a été exécuté.
+SCRIPT_MISSIONFAIL_HOSTAGEEXECUTED_USEMULTIDOOR,Mission échouée. Un otage a été exécuté.\nEssayez d'entrer par des portes opposées.
+SCRIPT_MISSIONFAIL_KILLEDHOSTAGE,Mission échouée. Vous avez tué un otage.
+SCRIPT_MISSIONFAIL_KILLEDHOSTAGE_THROUGH_ENEMY,Mission échouée. Vous avez touché un otage à travers un ennemi.\nCertaines armes ont une forte pénétration.
+SCRIPT_MISSIONFAIL_KILLTEAM_AMERICAN,Les tirs amis ne seront pas tolérés !
+SCRIPT_MISSIONFAIL_KILLTEAM_BRITISH,Les tirs amis ne seront pas tolérés !
+SCRIPT_MISSIONFAIL_KILLTEAM_RUSSIAN,Vous êtes un traître à la mère patrie !
+SCRIPT_MISSION_COMPLETE,MISSION ACCOMPLIE
+SCRIPT_MISSION_SCORE,SCORE DE LA MISSION :
+SCRIPT_NEW_HIGH_SCORE,NOUVEAU RECORD !
+SCRIPT_NIGHTVISION_STOP_USE,Appuyez sur^3 [{+actionslot 1}] ^7pour retirer les lunettes de vision nocturne.
+SCRIPT_NIGHTVISION_USE,Appuyez sur^3 [{+actionslot 2}] ^7pour mettre les lunettes de vision nocturne.
+SCRIPT_OBJ_DESTROYFLAKPANZERS,Détruisez les chars antiaériens 'Flakpanzer'.^3 &&1 restants^7
+SCRIPT_OBJ_FOLEYDEBRIEF,Débriefing avec le capitaine Foley au carrefour.
+SCRIPT_PICKUPSTIELHANDGRANATES,Vous avez ramassé des Stielhandgranates.
+SCRIPT_PLATFORM_AC130_HINT_TOGGLE_THERMAL,Appuyez sur ^3[{+activate}]^7 pour alterner la vision thermique\nentre blanc chaud et noir chaud
+SCRIPT_PLATFORM_AC130_HINT_ZOOM_AND_FIRE,"Appuyez sur ^3[{+speed}]^7 pour zoomer, ^3[{+attack}]^7 pour tirer"
+SCRIPT_PLATFORM_BREACH_ACTIVATE,Appuyez sur^3 [{+activate}] ^7pour l'assaut
+SCRIPT_PLATFORM_CHEAT_USETOSLOWMO,Utilisez ^3[{+melee}]^7 pour lancer ou arrêter le ralenti.
+SCRIPT_PLATFORM_DOG_DEATH_DO_NOTHING,Frappez le chien au moment où il mord pour le saisir à la gorge. ^3([{+melee}])^7 
+SCRIPT_PLATFORM_DOG_DEATH_TOO_LATE,Frappez le chien avant qu'il morde pour le saisir à la gorge. ^3([{+melee}])^7 
+SCRIPT_PLATFORM_DOG_DEATH_TOO_SOON,Attendez que le chien morde pour le saisir à la gorge. ^3([{+melee}])^7 
+SCRIPT_PLATFORM_DOG_HINT,Appuyez sur ^3([{+melee}])^7
+SCRIPT_PLATFORM_FIRE_TO_SKIP,Appuyez sur Tirer pour passer
+SCRIPT_PLATFORM_HINTSTR_PICKUPEXPLOSIVES,Appuyez sur^3 &&1 ^7pour ramasser les explosifs.
+SCRIPT_PLATFORM_HINTSTR_PICKUPGRENADES,Appuyez sur^3 &&1 ^7pour ramasser les grenades.
+SCRIPT_PLATFORM_HINTSTR_PLANTEXPLOSIVES,Appuyez sur^3 &&1 ^7pour poser les explosifs.
+SCRIPT_PLATFORM_HINTSTR_POPFLARE,Appuyez sur ^3[{+attack}]^7 pour lancer les leurres
+SCRIPT_PLATFORM_HINTSTR_TAKEEXPLOSIVES,Appuyez sur^3 &&1 ^7pour prendre les explosifs.
+SCRIPT_PLATFORM_HINT_ADSKEY,Appuyez sur^3 &&1 ^7pour viser
+SCRIPT_PLATFORM_HINT_ADSSTOP,Appuyez sur^3 &&1 ^7une seconde fois pour ne plus viser.
+SCRIPT_PLATFORM_HINT_CHECKCURRENTOBJECTIVE,Appuyez sur^3 &&1 ^7pour voir votre objectif actuel.
+SCRIPT_PLATFORM_HINT_CROUCHKEY,Appuyez sur^3 &&1 ^7pour vous accroupir.
+SCRIPT_PLATFORM_HINT_CROUCHTOGGLEFROM,Appuyez sur^3 &&1 ^7une seconde fois pour vous relever.
+SCRIPT_PLATFORM_HINT_DOUBLETAPPRONEKEY,Appuyez deux fois sur [&&1] pour vous allonger
+SCRIPT_PLATFORM_HINT_DOUBLETAPSTANDKEY,Appuyez deux fois sur [&&1] pour vous relever
+SCRIPT_PLATFORM_HINT_FIRSTOBJECTIVE,Regardez votre premier objectif et appuyez sur UTILISER^3 &&1 ^7pour le récupérer
+SCRIPT_PLATFORM_HINT_FIRSTWEAPONKEY,Appuyez sur^3 &&1 ^7pour passer à votre première arme.
+SCRIPT_PLATFORM_HINT_FLASH,Appuyez sur ^3[{+smoke}]^7 pour lancer une grenade flash
+SCRIPT_PLATFORM_HINT_GET_DETONATOR,Maintenez^3 &&1 ^7pour ramasser le détonateur.
+SCRIPT_PLATFORM_HINT_HOLDDOWNADSKEY,Maintenez [&&1] pour viser
+SCRIPT_PLATFORM_HINT_HOLDDOWNCROUCHKEY,Maintenez [&&1] pour vous accroupir.
+SCRIPT_PLATFORM_HINT_HOLDDOWNPRONEKEY,Maintenez [&&1] pour vous allonger
+SCRIPT_PLATFORM_HINT_JUMPSTANDKEY,"Debout, appuyez sur^3 &&1 ^7pour sauter."
+SCRIPT_PLATFORM_HINT_LEANLEFTKEY,Maintenez [&&1] pour vous pencher à gauche.
+SCRIPT_PLATFORM_HINT_LEANOUTWINDOW,Appuyez sur UTILISER^3 &&1 ^7pour vous pencher à la fenêtre
+SCRIPT_PLATFORM_HINT_LEANRIGHTKEY,Maintenez [&&1] pour vous pencher à droite.
+SCRIPT_PLATFORM_HINT_MELEEATTACK,Appuyez sur^3 &&1 ^7pour attaquer au corps à corps
+SCRIPT_PLATFORM_HINT_MOVEBACKWARD,Appuyez sur la touche Reculer^3 &&1 ^7pour reculer.
+SCRIPT_PLATFORM_HINT_MOVEFORWARD,Appuyez sur la touche Avancer^3 &&1 ^7pour avancer.
+SCRIPT_PLATFORM_HINT_OBJECTIVEKEY,Appuyez sur^3 &&1 ^7pour voir vos objectifs.
+SCRIPT_PLATFORM_HINT_PICKUPWEAPONKEY,"Pour ramasser une arme, regardez-la et appuyez sur UTILISER^3 &&1 ^7."
+SCRIPT_PLATFORM_HINT_PLANTBEACON,Appuyez sur^3 &&1 ^7pour poser la balise infrarouge.
+SCRIPT_PLATFORM_HINT_PLANTEXPLOSIVES,Regardez l'emplacement et appuyez sur^3 &&1 ^7pour poser les explosifs.
+SCRIPT_PLATFORM_HINT_PRONEKEY,Appuyez sur^3 &&1 ^7pour s'allonger
+SCRIPT_PLATFORM_HINT_RAISEFROMCROUCHTOSTAND,Appuyez une fois sur [&&1] pour vous relever.
+SCRIPT_PLATFORM_HINT_RAISEFROMPRONETOCROUCH,Appuyez sur^3 &&1 ^7pour vous accroupir depuis le sol.
+SCRIPT_PLATFORM_HINT_RELOAD,Appuyez sur^3 &&1 ^7pour recharger à tout moment.
+SCRIPT_PLATFORM_HINT_SECONDWEAPONKEY,Appuyez sur^3 &&1 ^7pour passer à votre seconde arme.
+SCRIPT_PLATFORM_HINT_STANDFROMCROUCHKEY,Appuyez deux fois sur [&&1] pour vous relever.
+SCRIPT_PLATFORM_HINT_STANDFROMPRONEKEY,Appuyez sur^3 &&1 ^7pour vous relever du sol
+SCRIPT_PLATFORM_HINT_STANDKEY,Appuyez sur^3 &&1 ^7pour vous lever.
+SCRIPT_PLATFORM_HINT_STANDLETGOCROUCHKEY,Relâchez [&&1] pour ne plus être accroupi.
+SCRIPT_PLATFORM_HINT_STANDLETGOPRONEKEY,Relâchez [&&1] pour ne plus être allongé.
+SCRIPT_PLATFORM_HINT_STANDLETGOSECONDKEY,"Si cela vous allonge, appuyez deux fois sur [&&1]."
+SCRIPT_PLATFORM_HINT_STRAFELEFT,Appuyez sur la touche Gauche^3 &&1 ^7pour aller à gauche.
+SCRIPT_PLATFORM_HINT_STRAFERIGHT,Appuyez sur la touche Droite^3 &&1 ^7pour aller à droite.
+SCRIPT_PLATFORM_HINT_SWAPWEAPONSKEY,MAINTENEZ UTILISER [&&1] pour échanger votre arme contre celle que vous regardez.
+SCRIPT_PLATFORM_HINT_SWITCHTOGRENADE,Appuyez sur^3 &&1 ^7pour passer aux grenades
+SCRIPT_PLATFORM_HINT_SWITCHTOSECONDWEAPON,Vous avez maintenant deux armes. Appuyez sur^3 &&1 ^7pour passer à la seconde.
+SCRIPT_PLATFORM_HINT_TRAINING_SWITCHTOGRENADE,Appuyez sur^3 &&1 ^7pour passer à vos grenades.
+SCRIPT_PLATFORM_LAUNCHFACILITY_A_HINT_PLANT_C4_GLOW,"Pour poser le C4, approchez du marqueur lumineux et maintenez ^3[{+activate}]^7."
+SCRIPT_PLATFORM_LAUNCHFACILITY_A_HINT_SMOKE,Lancez un fumigène ^3[{+smoke}]^7 pour approcher du véhicule ennemi sans danger.
+SCRIPT_PLATFORM_LEARN_CHOPPER_AIR_SUPPORT2,Appuyez sur ^3[{+attack}]^7 pour donner les coordonnées d'attaque.
+SCRIPT_PLATFORM_MINIGUN_FIRE_HINT,^3[{+attack}]^7 = Tirer
+SCRIPT_PLATFORM_MINIGUN_SPIN_HINT,^3[{+speed}]^7 = Lancer la rotation
+SCRIPT_PLATFORM_OILRIG_HINT_STEALTH_KILL,Appuyez sur^3 [{+melee}] ^7pour neutraliser le garde
+SCRIPT_PLATFORM_SNOWMOBILE_ATTACK,Appuyez sur ^3[{+attack}]^7 pour tirer
+SCRIPT_PLATFORM_SNOWMOBILE_DRIVE,Maintenez ^3[{+forward}]^7 pour conduire
+SCRIPT_PLATFORM_SNOWMOBILE_REVERSE,Appuyez sur ^3[{+back}]^7 pour reculer
+SCRIPT_PLATFORM_SPOOL_MINIGUN,Maintenez ^3[{+speed_throw}]^7 pour lancer la rotation du minigun.
+SCRIPT_PLATFORM_STEER_DRONE,Utilisez la souris pour guider le missile
+SCRIPT_PLATFORM_ZODIAC_STEADY,Maintenez ^3[{+stance}]^7 pour stabiliser le bateau
+SCRIPT_RADIATION_DEATH,Évitez les zones irradiées.\nÉcoutez les clics du compteur Geiger.
+SCRIPT_SHOT_TEAMMATE,Vous avez tiré sur un coéquipier !
+SCRIPT_STREAK_BONUS_LOST,BONUS DE SÉRIE PERDU
+SCRIPT_STREAK_COMPLETE,-SÉRIE TERMINÉE-
+SCRIPT_TAKELEFTFLANK,Prenez le flanc gauche.
+SCRIPT_TIME_REMAINING,TEMPS RESTANT :
+SCRIPT_TIME_UP,TEMPS ÉCOULÉ
+SCRIPT_TOTAL_SCORE,SCORE TOTAL :
+SCRIPT_USE_THE_PANZERFAUST_ANTITANK,Utilisez les Panzerfaust derrière le bunker pour détruire les chars.
+SCRIPT_WAYPOINT_BREACH,Assaut
+SCRIPT_WAYPOINT_COVER,Couverture
+SCRIPT_WAYPOINT_TARGETS,Cibles
+SCRIPT_ZERO_DEATHS,BONUS ZÉRO MORT x2
+SENTRY_CANNOT_PLACE,Déplacez la tourelle vers un endroit valide.
+SENTRY_DEBUG_SPAWN_ENEMIES,Apparition des ennemis dans 10 secondes
+SENTRY_MOVE,Maintenez ^3&&1^7 pour déplacer la tourelle.
+SENTRY_PICKUP,Maintenez ^3&&1^7 pour ramasser la tourelle.
+SENTRY_PICKUP_SAM_TURRET,Maintenez ^3&&1^7 pour ramasser la tourelle SAM
+SENTRY_PICKUP_TURRET,Maintenez ^3&&1^7 pour ramasser la tourelle.
+SENTRY_PLACE,Appuyez sur ^3[{+attack}]^7 pour placer la tourelle.
+SPLASHES_ASSAULT,Attaque !
+SPLASHES_ASSAULT_DESC,Défenseur ennemi tué.
+SPLASHES_ASSIST,Aide !
+SPLASHES_ASSISTEDSUICIDE,Suicide assisté !
+SPLASHES_ASSISTEDSUICIDE_DESC,Vous avez aidé un ennemi à se tuer.
+SPLASHES_AVENGER,Vengeur !
+SPLASHES_AVENGER_CLAN_DESC,Vous avez vengé un membre du clan
+SPLASHES_AVENGER_DESC,Coéquipier vengé.
+SPLASHES_BOMB_DEFUSED,Bombe désamorcée !
+SPLASHES_BOMB_DROPPED,Bombe lâchée !
+SPLASHES_BOMB_PLANTED,Bombe posée !
+SPLASHES_BOMB_TAKEN,Bombe prise !
+SPLASHES_BUZZKILL,Rabat-joie !
+SPLASHES_BUZZKILL_DESC,Ennemi arrêté juste avant une série.
+SPLASHES_C4DEATH_DESC,Sortez du C4 avant de mourir.
+SPLASHES_CALLFORSUPPORT,Appel entendu !
+SPLASHES_CALLFORSUPPORT_DESC,Vous avez répondu à l'appel de soutien d'un membre du clan
+SPLASHES_CAPTURE,Position sécurisée !
+SPLASHES_CAPTURED_HQ,QG capturé !
+SPLASHES_CAPTURED_NUKE,Bombe nucléaire capturée !
+SPLASHES_CAPTURE_DESC,Objectif capturé.
+SPLASHES_COMBATHIGH_DESC,Santé accrue pendant un court instant.
+SPLASHES_COMEBACK,Retour en force !
+SPLASHES_COMEBACK_DESC,Vous avez brisé votre série de morts.
+SPLASHES_COPIED,Classe copiée !
+SPLASHES_COPYCAT_DESC,Volez la classe de votre tueur pendant la caméra de mort.
+SPLASHES_CRATE_TRAP_DEFUSE,Colis piégé désamorcé
+SPLASHES_CRATE_TRAP_DEFUSE_DESC,Coupez le fil bleu !
+SPLASHES_DEFCON_1,DEFCON 1
+SPLASHES_DEFCON_1_DESC,Points doublés pour les objectifs !
+SPLASHES_DEFCON_2,DEFCON 2
+SPLASHES_DEFCON_2_DESC,Les séries se cumulent !
+SPLASHES_DEFCON_3,DEFCON 3
+SPLASHES_DEFCON_3_DESC,Largage d'urgence en approche !
+SPLASHES_DEFCON_4,DEFCON 4
+SPLASHES_DEFCON_4_DESC,Début du match !
+SPLASHES_DEFCON_5,DEFCON 5
+SPLASHES_DEFCON_5_DESC,DEFCON 5
+SPLASHES_DEFCON_LOWER,DEFCON abaissé !
+SPLASHES_DEFCON_LOWER_DESC,Séries améliorées !
+SPLASHES_DEFCON_RAISE,DEFCON relevé
+SPLASHES_DEFCON_RAISE_DESC,Séries affaiblies.
+SPLASHES_DEFEND,Défense !
+SPLASHES_DEFENDER,Sauveur !
+SPLASHES_DEFENDER_CLAN_DESC,Vous avez sauvé un membre du clan
+SPLASHES_DEFENDER_DESC,Coéquipier sauvé.
+SPLASHES_DEFEND_DESC,Objectif défendu.
+SPLASHES_DEFUSE,Héros !
+SPLASHES_DEFUSE_DESC,Bombe désamorcée.
+SPLASHES_DEMOLITIONIST,Démolisseur !
+SPLASHES_DENIED,Refusé !
+SPLASHES_DENIED_DESC,Vous avez détruit une insertion tactique ennemie !
+SPLASHES_DENIED_KILL,Élimination refusée !
+SPLASHES_DESC_CAPTURED_NUKE,Vous avez capturé la bombe nucléaire.
+SPLASHES_DESTROYED_AC130,AC130 détruit !
+SPLASHES_DESTROYED_COUNTER_UAV,Drone rétabli !
+SPLASHES_DESTROYED_HARRIER,Harrier détruit !
+SPLASHES_DESTROYED_HELICOPTER,Hélicoptère détruit !
+SPLASHES_DESTROYED_HQ,QG détruit !
+SPLASHES_DESTROYED_INSERTION,Votre insertion est bloquée !
+SPLASHES_DESTROYED_MINIGUNNER,Hélico de combat détruit !
+SPLASHES_DESTROYED_OBJECTIVE,Objectif détruit !
+SPLASHES_DESTROYED_PAVELOW,Pave Low détruit !
+SPLASHES_DESTROYED_SAM,Tourelle SAM détruite !
+SPLASHES_DESTROYED_SENTRY,Mitrailleuse auto détruite !
+SPLASHES_DESTROYED_UAV,Drone détruit !
+SPLASHES_DOUBLEKILL,Double élimination !
+SPLASHES_DRAFTED,Infecté !
+SPLASHES_DRAFTED_ROGUE,Survivant infecté !
+SPLASHES_ENDGAME_DESC,Vous avez plus de santé pendant quelques secondes.
+SPLASHES_EXECUTION,Exécution !
+SPLASHES_FINALSTAND_DESC,Vous aurez une seconde chance une fois à terre.
+SPLASHES_FINAL_ROGUE,Dernier en vie !
+SPLASHES_FIRSTBLOOD,Premier sang !
+SPLASHES_FIRSTBLOOD_DESC,Première élimination.
+SPLASHES_FIRST_MERCENARY,Premier infecté !
+SPLASHES_FLAGPICKUP,Porteur du drapeau !
+SPLASHES_FLAGRETURN,Drapeau ramené !
+SPLASHES_FLAGS_CAPTURE,Drapeau capturé !
+SPLASHES_FLAG_ASSAULT,Assaut du drapeau !
+SPLASHES_FLAG_ASSAULT_DESC,Défenseur du drapeau ennemi tué.
+SPLASHES_FLAG_CAPTURE,Drapeau capturé !
+SPLASHES_FLAG_CAPTURED,Drapeau capturé !
+SPLASHES_FLAG_CAPTURED_DESC,Drapeau ennemi capturé.
+SPLASHES_FLAG_DEFEND,Drapeau défendu !
+SPLASHES_FLAG_DEFEND_DESC,Vous avez défendu le drapeau.
+SPLASHES_FLAG_PICKUP,Drapeau pris !
+SPLASHES_FLAG_PICKUP_ENEMY,Drapeau ennemi pris !
+SPLASHES_FLAG_PICKUP_FRIENDLY,Votre drapeau est pris !
+SPLASHES_FLAG_RETURN,Drapeau ramené !
+SPLASHES_GIVEAWAY_AIRDROP,... a pris une série larguée.
+SPLASHES_GIVEAWAY_SENTRY,...a pris une mitrailleuse automatique
+SPLASHES_GOT_DRAFTED,Infecté !
+SPLASHES_GRABBED_THE_FLAG,Drapeau saisi !
+SPLASHES_GTNW_OVERTIME,Mort subite !
+SPLASHES_GTNW_OVERTIME_DESC,Sans réapparition.
+SPLASHES_HEADSHOT,Tir à la tête !
+SPLASHES_HEROIC,Héroïque !
+SPLASHES_HEROIC_DESC,Objectif capturé en Baroud d'honneur !
+SPLASHES_HIJACKED,&&1 a pris votre caisse.
+SPLASHES_HIJACKED_AIRDROP,Votre caisse est prise !
+SPLASHES_HIJACKED_EMERGENCY_AIRDROP,Votre caisse est prise !
+SPLASHES_HIJACKED_SENTRY,Votre mitrailleuse est prise !
+SPLASHES_HIJACKER,Détournement !
+SPLASHES_HIJACKER_DESC,Vous avez pris une caisse ennemie.
+SPLASHES_KILL,Élimination !
+SPLASHES_KILLED_CARRIER,Porteur de la bombe tué !
+SPLASHES_KILL_CONFIRMED,Élimination confirmée !
+SPLASHES_KILL_DENIED,Élimination refusée !
+SPLASHES_KNIFETHROW,En plein dans le mille !
+SPLASHES_KNIFETHROW_DESC,Ennemi tué au couteau de lancer.
+SPLASHES_LAST_ENEMY_ALIVE,Dernier en vie !
+SPLASHES_LAST_TEAM_MEMBER_ALIVE,Dernier en vie !
+SPLASHES_LONGSHOT,Tir longue distance !
+SPLASHES_LONGSHOT_DESC,Élimination de loin.
+SPLASHES_MARKSMAN,Tireur d'élite !
+SPLASHES_MARTYRDOM_DESC,Vous lâcherez une grenade active à votre mort.
+SPLASHES_MULTIKILL,Élimination multiple !
+SPLASHES_NINJA_DEFUSE,Désamorçage ninja
+SPLASHES_NINJA_DEFUSE_DESC,Ni vu ni connu...
+SPLASHES_ONE_SHOT_KILL,"Un tir, un mort"
+SPLASHES_ONE_SHOT_KILL_DESC,Un tir... un mort
+SPLASHES_PLANT,Saboteur !
+SPLASHES_PLANT_DESC,Bombe posée.
+SPLASHES_POSTHUMOUS,D'outre-tombe !
+SPLASHES_POSTHUMOUS_DESC,Ennemi tué après votre mort.
+SPLASHES_RESCUER,Sauveur !
+SPLASHES_RESTED,Bonus d'XP du jour !
+SPLASHES_RESTED_DESC,Vous gagnez votre bonus d'XP du jour !
+SPLASHES_RESTED_DONE,Bonus d'XP du jour terminé.
+SPLASHES_RESTED_DONE_DESC,XP bonus acquise.
+SPLASHES_REVENGE,Vengeance !
+SPLASHES_REVENGE_DESC,Vous vous êtes vengé.
+SPLASHES_REVIVED,Vous a réanimé
+SPLASHES_REVIVER,Réanimateur !
+SPLASHES_REVIVER_CLAN_DESC,Vous avez réanimé un membre du clan
+SPLASHES_REVIVER_DESC,Vous avez réanimé un coéquipier.
+SPLASHES_SAB_OVERTIME,Prolongation !
+SPLASHES_SAB_OVERTIME_DESC,La base la plus proche de la bombe sera détruite.
+SPLASHES_SAVED_OBJECTIVE,Objectif sauvé !
+SPLASHES_SECURED_POSITION,Position sécurisée !
+SPLASHES_SECURED_POSITION_A,A sécurisé !
+SPLASHES_SECURED_POSITION_B,B sécurisé !
+SPLASHES_SECURED_POSITION_C,C sécurisé !
+SPLASHES_SEMTEX_STUCK,Vous a collé une Semtex
+SPLASHES_SHAREPACKAGE,Colis partagé !
+SPLASHES_SHAREPACKAGE_DESC,Un coéquipier a récupéré votre caisse.
+SPLASHES_SHIELDASSIST,Contrôle de foule !
+SPLASHES_SHIELDASSIST_DESC,Vous faites une excellente diversion.
+SPLASHES_SLASHER,Maître du corps à corps !
+SPLASHES_STUCK_SEMTEX,Collé !
+SPLASHES_STUCK_SEMTEX_DESC,Semtex collée sur un ennemi !
+SPLASHES_SURVIVOR,Survivant !
+SPLASHES_TAGS_RETRIEVED,Plaques récupérées !
+SPLASHES_TIMEADDED,Temps ajouté !
+SPLASHES_TIME_ADDED,Temps prolongé !
+SPLASHES_TIME_ADDED_DESC,Site de bombe détruit. Temps de jeu prolongé.
+SPLASHES_TRIPLEKILL,Triple élimination !
+SPLASHES_UNLOCKED_AKIMBO,Akimbo débloqué !
+SPLASHES_UNLOCKED_EOTECH,Viseur holographique débloqué !
+SPLASHES_UNLOCKED_EXTENDED_MAGS,Chargeurs grande capacité débloqués !
+SPLASHES_UNLOCKED_HEARTBEAT,Détecteur cardiaque débloqué !
+SPLASHES_UNLOCKED_SHOTGUN,Fusil à pompe débloqué !
+SPLASHES_UNLOCKED_THERMAL,Lunette thermique débloquée !
+SPLASHES_VIP,Vous êtes le VIP
+SPLASHES_ZBOSSDMG,Cible prioritaire : zombies blindés
+SPLASHES_ZBOSSDMG_DESC,Infligez plus de dégâts aux zombies blindés
+SPLASHES_ZCRIT,Chance critique
+SPLASHES_ZCRITICAL,Coup critique !
+SPLASHES_ZCRIT_DESC,Chance de coup critique sur les zombies
+SPLASHES_ZDEFENDER,Tenez la ligne !
+SPLASHES_ZEXPL,Dégâts explosifs 2x
+SPLASHES_ZKEYS,Clé du gardien
+SPLASHES_ZKEYS_DESC,Ouvre le [Casier à fournitures] et des raccourcis
+SPLASHES_ZOMBIE_KILLER,Chasseur de zombies !
+SPLASHES_ZRESCUE_ALL,^2Mission accomplie !^7
+SPLASHES_ZRESCUE_ALL_DESC,Tous les membres de l'escouade sont sauvés !
+SPLASHES_ZRESCUE_EXFIL,^3Exfiltration d'urgence !^7
+SPLASHES_ZRESCUE_EXFIL_DESC,Quelqu'un a été abandonné !
+SPLASHES_ZRESCUE_LEFT,^4Abandonné !^7
+SPLASHES_ZRESCUE_LEFT_DESC,Vos coéquipiers sont partis sans vous !
+SPLASHES_ZSWARM,Horde de zombies !!!
+SPLASHES_ZSWARM_DESC,N'en laissez aucun debout !
+SPLASHES_ZSWARM_DONE,Zone sécurisée !
+SPLASHES_ZSWARM_DONE_DESC,Allez voir les civils

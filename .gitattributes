@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.swf binary
+*.ff binary
+*.png binary
+*.jpg binary
+A-COPIER-DANS-LE-JEU/** -text
+*.csv text eol=lf
+SHA256SUMS.txt text eol=lf

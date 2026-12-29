@@ -1,0 +1,625 @@
+cle,francais
+ZOMBIE_ACTIVATE_TELEPORTER,Maintenez^3 &&1 ^7pour activer le téléporteur
+ZOMBIE_ACTIVATE_TRAP,Appuyez sur ^3&&1^7 pour activer le piège [Coût : 750]
+ZOMBIE_ADRENALINE,Dose d'adrénaline
+ZOMBIE_AUG_GL_UPGRADED,AUG avec lance-grenades amélioré
+ZOMBIE_AUTO_TURRET,Maintenez ^3[{+activate}]^7 pour activer la tourelle automatique [Coût : &&1]
+ZOMBIE_BALLISTIC_KNIFE_PICKUP,Appuyez sur ^3&&1^7 pour ramasser le couteau
+ZOMBIE_BATTERIES,Piles
+ZOMBIE_BETTY_ALREADY_PURCHASED,Vous avez déjà acheté des mines bondissantes
+ZOMBIE_BETTY_HOWTO,Appuyez sur ^3[{+actionslot 4}]^7 puis ^3[{+attack}]^7 pour poser une mine bondissante
+ZOMBIE_BETTY_PURCHASE,Maintenez ^3&&1^7 pour acheter la mine bondissante [Coût : 1000 - une seule fois]
+ZOMBIE_BLACK_HOLE_BOMB,Dispositif de Gersh
+ZOMBIE_BONUS_ITEM,Objet bonus :
+ZOMBIE_BUILD_BRIDGE,Maintenez^3 &&1 ^7pour construire le pont [Coût : 1000]
+ZOMBIE_BUTTON_BUY_BACK_BARRIER_10,Maintenez ^3&&1^7 pour racheter la barricade [Coût : 10]
+ZOMBIE_BUTTON_BUY_BACK_BARRIER_100,Maintenez ^3&&1^7 pour racheter la barricade [Coût : 100]
+ZOMBIE_BUTTON_BUY_BACK_BARRIER_20,Maintenez ^3&&1^7 pour racheter la barricade [Coût : 20]
+ZOMBIE_BUTTON_BUY_BACK_BARRIER_50,Maintenez ^3&&1^7 pour racheter la barricade [Coût : 50]
+ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_100,Maintenez ^3&&1^7 pour dégager les débris [Coût : 100]
+ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_1000,Maintenez ^3&&1^7 pour dégager les débris [Coût : 1000]
+ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_1250,Maintenez ^3&&1^7 pour dégager les débris [Coût : 1250]
+ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_1500,Maintenez ^3&&1^7 pour dégager les débris [Coût : 1500]
+ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_1750,Maintenez ^3&&1^7 pour dégager les débris [Coût : 1750]
+ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_200,Maintenez ^3&&1^7 pour dégager les débris [Coût : 200]
+ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_2000,Maintenez ^3&&1^7 pour dégager les débris [Coût : 2000]
+ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_250,Maintenez ^3&&1^7 pour dégager les débris [Coût : 250]
+ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_500,Maintenez ^3&&1^7 pour dégager les débris [Coût : 500]
+ZOMBIE_BUTTON_BUY_CLEAR_DEBRIS_750,Maintenez ^3&&1^7 pour dégager les débris [Coût : 750]
+ZOMBIE_BUTTON_BUY_OPEN_AREA_100,Maintenez ^3&&1^7 pour ouvrir la zone [Coût : 100]
+ZOMBIE_BUTTON_BUY_OPEN_AREA_1000,Maintenez ^3&&1^7 pour ouvrir la zone [Coût : 1000]
+ZOMBIE_BUTTON_BUY_OPEN_AREA_1250,Maintenez ^3&&1^7 pour ouvrir la zone [Coût : 1250]
+ZOMBIE_BUTTON_BUY_OPEN_AREA_1500,Maintenez ^3&&1^7 pour ouvrir la zone [Coût : 1500]
+ZOMBIE_BUTTON_BUY_OPEN_AREA_1750,Maintenez ^3&&1^7 pour ouvrir la zone [Coût : 1750]
+ZOMBIE_BUTTON_BUY_OPEN_AREA_200,Maintenez ^3&&1^7 pour ouvrir la zone [Coût : 200]
+ZOMBIE_BUTTON_BUY_OPEN_AREA_2000,Maintenez ^3&&1^7 pour ouvrir la zone [Coût : 2000]
+ZOMBIE_BUTTON_BUY_OPEN_AREA_250,Maintenez ^3&&1^7 pour ouvrir la zone [Coût : 250]
+ZOMBIE_BUTTON_BUY_OPEN_AREA_2500,Maintenez ^3&&1^7 pour ouvrir la zone [Coût : 2500]
+ZOMBIE_BUTTON_BUY_OPEN_AREA_500,Maintenez ^3&&1^7 pour ouvrir la zone [Coût : 500]
+ZOMBIE_BUTTON_BUY_OPEN_AREA_750,Maintenez ^3&&1^7 pour ouvrir la zone [Coût : 750]
+ZOMBIE_BUTTON_BUY_OPEN_DOOR_100,Maintenez ^3&&1^7 pour ouvrir la porte [Coût : 100]
+ZOMBIE_BUTTON_BUY_OPEN_DOOR_1000,Maintenez ^3&&1^7 pour ouvrir la porte [Coût : 1000]
+ZOMBIE_BUTTON_BUY_OPEN_DOOR_1250,Maintenez ^3&&1^7 pour ouvrir la porte [Coût : 1250]
+ZOMBIE_BUTTON_BUY_OPEN_DOOR_1500,Maintenez ^3&&1^7 pour ouvrir la porte [Coût : 1500]
+ZOMBIE_BUTTON_BUY_OPEN_DOOR_1750,Maintenez ^3&&1^7 pour ouvrir la porte [Coût : 1750]
+ZOMBIE_BUTTON_BUY_OPEN_DOOR_200,Maintenez ^3&&1^7 pour ouvrir la porte [Coût : 200]
+ZOMBIE_BUTTON_BUY_OPEN_DOOR_2000,Maintenez ^3&&1^7 pour ouvrir la porte [Coût : 2000]
+ZOMBIE_BUTTON_BUY_OPEN_DOOR_250,Maintenez ^3&&1^7 pour ouvrir la porte [Coût : 250]
+ZOMBIE_BUTTON_BUY_OPEN_DOOR_2500,Maintenez ^3&&1^7 pour ouvrir la porte [Coût : 2500]
+ZOMBIE_BUTTON_BUY_OPEN_DOOR_500,Maintenez ^3&&1^7 pour ouvrir la porte [Coût : 500]
+ZOMBIE_BUTTON_BUY_OPEN_DOOR_750,Maintenez ^3&&1^7 pour ouvrir la porte [Coût : 750]
+ZOMBIE_BUTTON_BUY_TRAP,Maintenez ^3[{+activate}]^7 pour activer le piège [Coût : &&1]
+ZOMBIE_BUTTON_NORTH_FLAMES,Appuyez sur ^3&&1^7 pour activer la barrière électrique [Coût : 1000]
+ZOMBIE_BUTTON_REWARD_BARRIER,Maintenez ^3&&1^7 pour reconstruire la barricade
+ZOMBIE_BUTTON_REWARD_BARRIER_10,Maintenez ^3&&1^7 pour reconstruire la barricade [Récompense : 10]
+ZOMBIE_BUTTON_REWARD_BARRIER_20,Maintenez ^3&&1^7 pour reconstruire la barricade [Récompense : 20]
+ZOMBIE_BUTTON_REWARD_BARRIER_30,Maintenez ^3&&1^7 pour reconstruire la barricade [Récompense : 30]
+ZOMBIE_BUTTON_REWARD_BARRIER_40,Maintenez ^3&&1^7 pour reconstruire la barricade [Récompense : 40]
+ZOMBIE_BUTTON_REWARD_BARRIER_50,Maintenez ^3&&1^7 pour reconstruire la barricade [Récompense : 50]
+ZOMBIE_BUTTON_SOUTH_FLAMES,Maintenez ^3&&1^7 pour activer la barrière de feu [Coût : 500]
+ZOMBIE_BUY_RAYGUN,- Trouvez la boîte mystère
+ZOMBIE_BUY_SPEED_COLA,- Achetez un Passe-passe cola
+ZOMBIE_BUY_STAKEOUT,- Achetez un MP5K
+ZOMBIE_BUY_WEAPON,- Suivez le marqueur pour acheter un M14
+ZOMBIE_CABINET_OPEN_1000,Maintenez ^3&&1^7 pour ouvrir l'armoire [Coût : 1000]
+ZOMBIE_CABINET_OPEN_1500,Maintenez ^3&&1^7 pour ouvrir l'armoire [Coût : 1500]
+ZOMBIE_CABINET_OPEN_2000,Maintenez ^3&&1^7 pour ouvrir l'armoire [Coût : 2000]
+ZOMBIE_CABINET_OPEN_500,Maintenez ^3&&1^7 pour ouvrir l'armoire [Coût : 500]
+ZOMBIE_CALLING_LANDER,Appel du module lunaire 
+ZOMBIE_CARE_PACKAGE_ALL_REVIVE,[{+activate}] Série Tout réanimer
+ZOMBIE_CARE_PACKAGE_CARPENTER,[{+activate}] Série Charpentier
+ZOMBIE_CARE_PACKAGE_DOUBLE_POINTS,[{+activate}] Série Points doublés
+ZOMBIE_CARE_PACKAGE_FIRE_SALE,[{+activate}] Série Liquidation
+ZOMBIE_CARE_PACKAGE_FREE_PERK,[{+activate}] Série Atout gratuit
+ZOMBIE_CARE_PACKAGE_FULL_AMMO,[{+activate}] Série Munitions max
+ZOMBIE_CARE_PACKAGE_INSTA_KILL,[{+activate}] Série Mort instantanée
+ZOMBIE_CARE_PACKAGE_MINIGUN,[{+activate}] Série Minigun
+ZOMBIE_CARE_PACKAGE_NUKE,[{+activate}] Série Bombe atomique
+ZOMBIE_CARE_PACKAGE_RCBOMB,[{+activate}] Série RC-XD
+ZOMBIE_CARE_PACKAGE_SENTRY,[{+activate}] Série Mitrailleuse auto
+ZOMBIE_CARE_PACKAGE_TESLA,[{+activate}] Série Wunderwaffe
+ZOMBIE_CARE_PACKAGE_USE,Ouverture...
+ZOMBIE_CHINA_LAKE_UPGRADED,China Beach
+ZOMBIE_CLAYMORE_ALREADY_PURCHASED,Vous avez déjà acheté des Claymores
+ZOMBIE_CLAYMORE_HOWTO,Appuyez sur ^3[{+actionslot 4}]^7 puis ^3[{+attack}]^7 pour poser une Claymore
+ZOMBIE_CLAYMORE_PURCHASE,Maintenez ^3&&1^7 pour acheter la Claymore [Coût : 1000]
+ZOMBIE_CLEAR_DEBRIS,Il faut d'abord ouvrir le portail
+ZOMBIE_COAST_ZIPLINE,Maintenez^3 &&1 ^7pour utiliser la tyrolienne [Coût : 1000]
+ZOMBIE_COAST_ZIPLINE_ACTIVATE,Maintenez^3 &&1 ^7pour activer la tyrolienne
+ZOMBIE_COAST_ZIPLINE_WAIT,Il faut d'abord activer la tyrolienne
+ZOMBIE_COMMANDO_UPGRADED,Prédateur
+ZOMBIE_CROSSBOW,Arbalète
+ZOMBIE_CROSSBOW_EXPLOSIVE,Arbalète explosive
+ZOMBIE_CROSSBOW_EXPLOSIVE_UPGRADED,Awful Lawton
+ZOMBIE_CROSSBOW_UPGRADED,Awful Lawton
+ZOMBIE_CYMBAL_MONKEY,Singe aux cymbales
+ZOMBIE_CZ75_DW_UPGRADED,Calamity & Jane
+ZOMBIE_CZ75_UPGRADED,Calamity
+ZOMBIE_DID_NOT_SURVIVE,Vous ne vous êtes pas échappé.
+ZOMBIE_DISGUISE,Déguisement
+ZOMBIE_DOOR_ACTIVATE_COUNTER,Maintenez ^3[{+activate}]^7 pour activer le compteur d'éliminations. [Coût : &&1]
+ZOMBIE_DRAGUNOV_UPGRADED,Désassembleur D115
+ZOMBIE_DRAW_BOX,- Obtenez une arme de la boîte mystère
+ZOMBIE_ELECTRIC_SWITCH,Maintenez ^3&&1^7 pour allumer le courant
+ZOMBIE_ENFIELD_UPGRADED,Enfield amélioré
+ZOMBIE_EXTRA_LIFE,Vie supplémentaire obtenue\n
+ZOMBIE_EXTRA_TIME,Durée du piège +^3&&1^7 s
+ZOMBIE_FINAL_DOOR_OPEN,- Ouvrez la dernière porte
+ZOMBIE_FIND_DEBRIS,- Suivez le marqueur pour dégager les débris
+ZOMBIE_FIND_DOOR,- Ouvrez une porte
+ZOMBIE_FIND_MACHINES,- Trouvez les deux distributeurs d'Atout-Cola
+ZOMBIE_FIND_POWER,- Trouvez et allumez le courant
+ZOMBIE_FIND_THREE_WINDOWS,- Suivez le marqueur jusqu'à la dernière salle
+ZOMBIE_FIND_WINDOW,- Trouvez la fenêtre
+ZOMBIE_FIRE_SALE_COST,Appuyez sur^3 &&1 ^7pour une arme aléatoire [Coût : 10]
+ZOMBIE_FLAMES_UNAVAILABLE,Il faut d'abord allumer le courant.
+ZOMBIE_FREEZEGUN,Hurlement d'hiver
+ZOMBIE_FREEZEGUN_UPGRADED,Furie d'hiver
+ZOMBIE_G11_LPS_UPGRADED,Générateur G115
+ZOMBIE_G11_UPGRADED,Générateur G115
+ZOMBIE_GALIL_UPGRADED,Lamentation
+ZOMBIE_GAME_OVER,PARTIE TERMINÉE
+ZOMBIE_GAME_OVER_IN,Fin de la partie dans : 
+ZOMBIE_GERMANGRENADE,Stielhandgranate
+ZOMBIE_GET_UPGRADED,Maintenez^3 &&1 ^7pour prendre votre arme améliorée
+ZOMBIE_HK21_UPGRADED,Oscillateur H115
+ZOMBIE_HS10_UPGRADED,Typhoid & Mary
+ZOMBIE_HUMANGUN_UPGRADED,V-R11 amélioré
+ZOMBIE_INACTIVE_TPAD,Il faut activer la plateforme de téléportation
+ZOMBIE_INTEL_ITEMS_TO_GO,Renseignements restants : &&1
+ZOMBIE_ITEM_BATTERY_USE,Appuyez sur [{+tact}] pour brancher la batterie
+ZOMBIE_ITEM_KEY_USE,Appuyez sur [{+tact}] pour utiliser la clé
+ZOMBIE_ITEM_WINDOW_USE,Appuyez sur [{+tact}] pour barricader la fenêtre
+ZOMBIE_ITHACA,Stakeout
+ZOMBIE_ITHACA_UPGRADED,Raid
+ZOMBIE_KILL_CYBORG,- Tuez le zombie mecha dans la vitrine
+ZOMBIE_KNIFE_BALLISTIC,Couteau balistique
+ZOMBIE_KNIFE_BALLISTIC_UPGRADED,Refibrillateur Krauss
+ZOMBIE_L96A1_UPGRADED,Isolateur L115
+ZOMBIE_LANDER_HAS_ARRIVED,"Module posé, prêt à l'emploi"
+ZOMBIE_LANDER_LAUNCH_IN,Décollage lunaire dans 
+ZOMBIE_LAST_SURVIVE,- Tuez tous les zombies mechas
+ZOMBIE_LINK_ACTIVE,Liaison activée
+ZOMBIE_LINK_TPAD,Maintenez ^3&&1^7 pour relier la plateforme de téléportation à l'unité centrale
+ZOMBIE_LOOK_WINDOW,- Suivez le marqueur pour trouver les cinq fenêtres
+ZOMBIE_M14_UPGRADED,Mnésie
+ZOMBIE_M16_UPGRADED,Brise-crâne
+ZOMBIE_M1911_UPGRADED,Mustang & Sally
+ZOMBIE_M202_FLASH_UPGRADED,Grande Faucheuse améliorée
+ZOMBIE_M72_LAW_UPGRADED,M72 Anarchie
+ZOMBIE_MAC11_UPGRADED,MAC11 amélioré
+ZOMBIE_MAG_EXP,Balles explosives
+ZOMBIE_MELEE,Fracasseur de crâne...
+ZOMBIE_MINE_BOUNCING_BETTY,Mine bondissante
+ZOMBIE_MINIGUN,Machine de mort
+ZOMBIE_MISSION_ACCOMPLISHED,Mission accomplie
+ZOMBIE_MONEY_KNIFE,Couteau à fric
+ZOMBIE_MP40_UPGRADED,La Postcombustion
+ZOMBIE_MP5K_UPGRADED,Kollisionneur MP115
+ZOMBIE_NEED_MORE_INTEL,"Renseignements incomplets, continuez à chercher"
+ZOMBIE_NEED_POWER,Il faut d'abord allumer le courant !
+ZOMBIE_NESTING_DOLLS,Poupée russe
+ZOMBIE_NEW_WINDOWS,- Trouvez les quatre nouvelles fenêtres
+ZOMBIE_NOW_TRY_EXPERT,Vous avez récupéré tous les renseignements. Essayez maintenant la difficulté Expert.
+ZOMBIE_NOW_TRY_HARD,Vous avez récupéré tous les renseignements. Essayez maintenant la difficulté Difficile.
+ZOMBIE_NOW_TRY_MEDIUM,Vous avez récupéré tous les renseignements. Essayez maintenant la difficulté Moyen.
+ZOMBIE_NOW_TRY_NOVICE,Vous avez terminé le tutoriel. Essayez maintenant la difficulté Débutant.
+ZOMBIE_OPEN_DOOR,- Ouvrez la porte devant vous
+ZOMBIE_PANDORASKEY,Clé de Pandore
+ZOMBIE_PAP,Pack-a-Punch portable
+ZOMBIE_PAY_TURRET,Maintenez ^3[{+activate}]^7 pour utiliser la tourelle [Coût : &&1]
+ZOMBIE_PERKPOP_ADDITIONALPRIMARY,Coup de mule
+ZOMBIE_PERKPOP_ARMORVEST,Mastodonte
+ZOMBIE_PERKPOP_CARPENTER,Charpentier
+ZOMBIE_PERKPOP_DEADSHOT,Daïquiri Tireur d'élite
+ZOMBIE_PERKPOP_DISCOUNT,Remise
+ZOMBIE_PERKPOP_DISGUISE,Déguisement
+ZOMBIE_PERKPOP_ELECTRO,Électro
+ZOMBIE_PERKPOP_FASTRELOAD,Passe-passe cola
+ZOMBIE_PERKPOP_FLAKJACKET,PhD Flopper
+ZOMBIE_PERKPOP_LONGERSPRINT,Stamin-Up
+ZOMBIE_PERKPOP_PANDORA,Clé de Pandore
+ZOMBIE_PERKPOP_PAP,Amélioration
+ZOMBIE_PERKPOP_QUICKREVIVE,Réanimation rapide
+ZOMBIE_PERKPOP_ROF,Double coup
+ZOMBIE_PERKPOP_SCAVENGER,Soda Pillard
+ZOMBIE_PERK_ADDITIONALPRIMARYWEAPON,Maintenez ^3[{+activate}]^7 pour acheter Coup de mule [Coût : &&1]
+ZOMBIE_PERK_BANDOLIER,Maintenez ^3[{+activate}]^7 pour acheter Soda Bandoulière [Coût : &&1]
+ZOMBIE_PERK_DEADSHOT,Maintenez ^3[{+activate}]^7 pour acheter Daïquiri Tireur d'élite [Coût : &&1]
+ZOMBIE_PERK_DIVETONUKE,Maintenez ^3[{+activate}]^7 pour acheter PhD Flopper [Coût : &&1]
+ZOMBIE_PERK_DOUBLETAP,Maintenez ^3[{+activate}]^7 pour acheter Soda Double coup [Coût : &&1]
+ZOMBIE_PERK_FASTRELOAD,Maintenez ^3[{+activate}]^7 pour acheter Passe-passe cola [Coût : &&1]
+ZOMBIE_PERK_GENERIC,Maintenez ^3&&1^7 pour acheter 
+ZOMBIE_PERK_JUGGERNAUT,Maintenez ^3[{+activate}]^7 pour acheter Mastodonte [Coût : &&1]
+ZOMBIE_PERK_MARATHON,Maintenez ^3[{+activate}]^7 pour acheter Stamin-Up [Coût : &&1]
+ZOMBIE_PERK_PACKAPUNCH,Maintenez ^3[{+activate}]^7 pour acheter Pack-a-Punch [Coût : &&1]
+ZOMBIE_PERK_QUICKREVIVE,Maintenez ^3[{+activate}]^7 pour acheter Réanimation [Coût : &&1]
+ZOMBIE_PERK_QUICKREVIVE_SOLO,Maintenez ^3[{+activate}]^7 pour acheter une réanimation [Coût : &&1]
+ZOMBIE_PERK_STOPPINGPOWER,Maintenez ^3[{+activate}]^7 pour acheter Limonade de dégâts [Coût : &&1]
+ZOMBIE_PLACEABLE_TELEPORTER,Téléporteur portable
+ZOMBIE_PLACEABLE_TRAP_FIRE,Piège de feu portable
+ZOMBIE_PLACEABLE_TRAP_FREEZE,Piège de glace portable
+ZOMBIE_PLACEABLE_TRAP_SHOCK,Piège électrique portable
+ZOMBIE_PLACEABLE_TRAP_SHRINK,Piège rétrécissant portable
+ZOMBIE_PM63_UPGRADED,Tokyo & Rose
+ZOMBIE_POWERUP_DOUBLE_POINTS,Points doublés : 
+ZOMBIE_POWERUP_INSTA_KILL,Mort instantanée : 
+ZOMBIE_POWERUP_MAX_AMMO,Munitions max !
+ZOMBIE_POWERUP_MINIGUN,Minigun !
+ZOMBIE_POWERUP_NUKE,Bombe anti-zombies !
+ZOMBIE_POWERUP_RCBOMB,RC-XD !
+ZOMBIE_POWERUP_SENTRY,Mitrailleuse automatique !\n
+ZOMBIE_POWER_UP_TPAD,Maintenez ^3&&1^7 pour lancer la liaison avec l'unité centrale
+ZOMBIE_PROJ_DOOR,Maintenez ^3&&1^7 pour ouvrir la porte
+ZOMBIE_PROJ_LIFT,Maintenez ^3&&1^7 pour activer l'ascenseur [Coût : 500]
+ZOMBIE_PROXIMITY_ALARM,Alarme de proximité
+ZOMBIE_PYTHON_UPGRADED,Cobra
+ZOMBIE_QUANTUM_BOMB,Dispositif d'intrication quantique
+ZOMBIE_RANDOM_WEAPON_650,Appuyez sur^3 &&1 ^7pour une arme aléatoire [Coût : 650]
+ZOMBIE_RANDOM_WEAPON_750,Appuyez sur^3 &&1 ^7pour une arme aléatoire [Coût : 750]
+ZOMBIE_RANDOM_WEAPON_850,Appuyez sur^3 &&1 ^7pour une arme aléatoire [Coût : 850]
+ZOMBIE_RANDOM_WEAPON_950,Appuyez sur^3 &&1 ^7pour une arme aléatoire [Coût : 950]
+ZOMBIE_RAY_GUN,Pistolet laser
+ZOMBIE_RAY_GUN_UPGRADED,Pistolet laser X2 de Porter
+ZOMBIE_RCBOMB,RC-XD
+ZOMBIE_REFILL_AMMO,- Refaites le plein de munitions du M14
+ZOMBIE_RELOAD_HINT,"Tirez quelques coups, puis appuyez sur ^3[{+reload}]^7 pour recharger"
+ZOMBIE_REPAIR_WINDOW,- Réparez toutes les fenêtres abîmées
+ZOMBIE_REPAIR_WINDOW_HINT,Placez-vous près d'une fenêtre et maintenez ^3[{+activate}]^7 pour la réparer
+ZOMBIE_RESCUE_BEGIN,Dernière manche
+ZOMBIE_RESCUE_DISTANCE,Arrivée des secours dans : &&1 min
+ZOMBIE_RESCUE_HINT,Sprintez et appuyez sur ^3[{+gostand}]^7 pour sauter dans l'hélico de secours
+ZOMBIE_RESCUE_LEAVING,Départ des secours dans : 
+ZOMBIE_RESCUE_OBJECTIVE,Rejoignez le point d'extraction
+ZOMBIE_REVIVE_KNIFE,Couteau de réanimation
+ZOMBIE_REVIVING_SOLO,Réanimation 
+ZOMBIE_ROTTWEIL72,Olympia
+ZOMBIE_ROTTWEIL72_UPGRADED,Hadès
+ZOMBIE_ROUND,Manche
+ZOMBIE_ROUNDSTREAK,Bonus de &&1 manches survécues !
+ZOMBIE_ROUNDS_FINAL,Arrivée des secours dans 1 manche
+ZOMBIE_ROUNDS_REMAINING,Arrivée des secours dans &&1 manches
+ZOMBIE_ROUND_GOAL,Objectif de manches : &&1
+ZOMBIE_RPK_UPGRADED,Résonateur R115
+ZOMBIE_SENTRYGUN,Mitrailleuse automatique
+ZOMBIE_SHRINK_RAY_UPGRADED,Pistolet à bébés
+ZOMBIE_SNIPER_EXPLOSIVE,Pillard
+ZOMBIE_SNIPER_EXPLOSIVE_UPGRADED,Hyène infra-morte
+ZOMBIE_SOLO_LIFE_LOST,"Vie perdue, réanimation du joueur"
+ZOMBIE_SPECTRE_UPGRADED,Phantom
+ZOMBIE_STARBURST_BOMB,Bombe étoilée
+ZOMBIE_START_TPAD,Retournez au noyau
+ZOMBIE_STICKY_GRENADE,SEMTEX
+ZOMBIE_STORY_INTEL_ASYLUM_E1,Journal du développeur (I)
+ZOMBIE_STORY_INTEL_ASYLUM_E1_DESC,"17 sept. Pour ne pas être encerclés par les zombies mechas, nous avons dû couper le courant et déclencher le système d'urgence pour fermer la grille de sécurité au milieu de la salle..."
+ZOMBIE_STORY_INTEL_ASYLUM_E2,Affiche publicitaire
+ZOMBIE_STORY_INTEL_ASYLUM_E2_DESC,Une affiche pour une nouvelle boisson. Elle prétend qu'on réanime plus vite ses coéquipiers après l'avoir bue. Est-ce vraiment si bon ?
+ZOMBIE_STORY_INTEL_ASYLUM_E3,Journal
+ZOMBIE_STORY_INTEL_ASYLUM_E3_DESC,"Cet article rapporte que, depuis que les mechas font le travail quotidien des gens, les maladies ont fortement augmenté et la santé de la population ne cesse de se dégrader."
+ZOMBIE_STORY_INTEL_ASYLUM_E4,Journal d'un survivant (I)
+ZOMBIE_STORY_INTEL_ASYLUM_E4_DESC,"Fichu hélico de secours, pourquoi atterrit-il toujours au point le plus éloigné de nous ?"
+ZOMBIE_STORY_INTEL_ASYLUM_H1,Schéma du Pistolet laser
+ZOMBIE_STORY_INTEL_ASYLUM_H1_DESC,Ce manuel explique le fonctionnement du Pistolet laser. Ses tirs font des dégâts explosifs : attention à ne pas vous blesser.
+ZOMBIE_STORY_INTEL_ASYLUM_H2,Manuel des pièges
+ZOMBIE_STORY_INTEL_ASYLUM_H2_DESC,"Des pièges électriques ont été installés dans le bâtiment en cas d'urgence. Laissés allumés trop longtemps, ils doivent refroidir."
+ZOMBIE_STORY_INTEL_ASYLUM_H3,Journal d'un chercheur (I)
+ZOMBIE_STORY_INTEL_ASYLUM_H3_DESC,"Comme prévu, nous avons saboté la programmation des mechas. Nous pensions qu'ils cesseraient simplement de fonctionner, mais au lieu de cela..."
+ZOMBIE_STORY_INTEL_ASYLUM_H4,Journal d'un chercheur (II)
+ZOMBIE_STORY_INTEL_ASYLUM_H4_DESC,Nous avons vérifié encore et encore le programme de sabotage sans trouver d'erreur. Alors pourquoi les mechas ne se sont-ils pas arrêtés et pourquoi attaquent-ils les humains ?
+ZOMBIE_STORY_INTEL_ASYLUM_M1,Document classifié (I)
+ZOMBIE_STORY_INTEL_ASYLUM_M1_DESC,"L'humanité ne doit pas trop dépendre des mechas. Si cela continue, l'espèce humaine sera anéantie tôt ou tard !"
+ZOMBIE_STORY_INTEL_ASYLUM_M2,Document classifié (II)
+ZOMBIE_STORY_INTEL_ASYLUM_M2_DESC,Mieux vaut modifier d'avance la programmation des mechas et saboter leurs fonctions pour les neutraliser. (Signé : HUMAIN)
+ZOMBIE_STORY_INTEL_ASYLUM_M3,Journal d'un survivant (II)
+ZOMBIE_STORY_INTEL_ASYLUM_M3_DESC,"Nous pensions pouvoir nous retrancher à un endroit et tenir, mais il y avait bien plus de zombies mechas que prévu. Mieux vaut combattre en mouvement..."
+ZOMBIE_STORY_INTEL_ASYLUM_M4,Schéma d'arme
+ZOMBIE_STORY_INTEL_ASYLUM_M4_DESC,Vous n'avez jamais vu l'arme de ce schéma. Elle semble être une nouvelle arme en développement qui inflige des dégâts électriques sur une large zone.
+ZOMBIE_STORY_INTEL_PROTO_E1,Manuel d'utilisation des mechas
+ZOMBIE_STORY_INTEL_PROTO_E1_DESC,Protégez la tête du mecha. Les dégâts à la tête sont très difficiles à réparer. Viser la tête d'un zombie mecha ferait donc plus de dégâts...
+ZOMBIE_STORY_INTEL_PROTO_E2,Photo - Bons amis
+ZOMBIE_STORY_INTEL_PROTO_E2_DESC,"Les mechas étaient les fidèles assistants de l'humanité, à la maison comme au travail, puis en une nuit ils se sont retournés contre leurs maîtres. Que s'est-il passé ?"
+ZOMBIE_STORY_INTEL_PROTO_E3,Magazine - Article de Mecha Magazine
+ZOMBIE_STORY_INTEL_PROTO_E3_DESC,Les mechas se sont répandus dans le monde en un rien de temps. Des millions sont en service. Ils font désormais partie du quotidien et on en voit partout.
+ZOMBIE_STORY_INTEL_PROTO_E4,Prospectus du nouveau distributeur
+ZOMBIE_STORY_INTEL_PROTO_E4_DESC,"Grande nouvelle ! Essayez la nouvelle Nano Boisson. Une dose complète par jour vous garde en forme, prêt à relever tous les défis !"
+ZOMBIE_STORY_INTEL_PROTO_H1,Document classifié
+ZOMBIE_STORY_INTEL_PROTO_H1_DESC,"Les programmes d'IA des mechas semblent avoir été trafiqués, ce qui les pousse à attaquer l'humanité en masse. Mais qui a fait ça ?"
+ZOMBIE_STORY_INTEL_PROTO_H2,Journal d'un survivant (II)
+ZOMBIE_STORY_INTEL_PROTO_H2_DESC,"25 mai. Nous avons enfin trouvé l'interrupteur du courant, mais en l'allumant, il s'est passé une chose inattendue... (la suite du document est illisible)"
+ZOMBIE_STORY_INTEL_PROTO_H3,Carte du monde
+ZOMBIE_STORY_INTEL_PROTO_H3_DESC,"En suivant l'itinéraire de cette carte, vous trouverez peut-être l'origine de tout cela."
+ZOMBIE_STORY_INTEL_PROTO_H4,Note griffonnée
+ZOMBIE_STORY_INTEL_PROTO_H4_DESC,"On peut peut-être alimenter les distributeurs autrement, sans allumer le courant, et éviter des ennuis inutiles... mais où trouver ça ?"
+ZOMBIE_STORY_INTEL_PROTO_M1,Journal d'un survivant (I)
+ZOMBIE_STORY_INTEL_PROTO_M1_DESC,"19 mai. Pourchassés et acculés par les zombies mechas, nous avons enfin atteint ce bâtiment abandonné. Les distributeurs de boissons nous ont offert un répit, mais leur courant semble coupé."
+ZOMBIE_STORY_INTEL_PROTO_M2,Maquette - Tête de mecha
+ZOMBIE_STORY_INTEL_PROTO_M2_DESC,"Avec les progrès rapides de la technologie, l'humanité a appris à construire des robots très intelligents et à les employer partout, pour gagner en productivité ou faire les travaux dangereux."
+ZOMBIE_STORY_INTEL_PROTO_M3,Schéma avancé (page 1)
+ZOMBIE_STORY_INTEL_PROTO_M3_DESC,Ce schéma semble décrire un mecha plus mortel. Il a l'air terminé... Pourrait-il vraiment apparaître ?
+ZOMBIE_STORY_INTEL_PROTO_M4,Schéma avancé (page 2)
+ZOMBIE_STORY_INTEL_PROTO_M4_DESC,"(Suite) À cause de ses matériaux instables, ce mecha explose quand il est détruit et peut même emporter d'autres mechas aux alentours."
+ZOMBIE_STORY_INTRO,Appuyez sur ^3[{+activate}]^7 pour lancer l'introduction
+ZOMBIE_STORY_INTRO_ASYLUM1,"""Laboratoire de mechas"""
+ZOMBIE_STORY_INTRO_ASYLUM2,Jour 200
+ZOMBIE_STORY_INTRO_ASYLUM3,Périphérie
+ZOMBIE_STORY_INTRO_ASYLUM4,Centre de recherche
+ZOMBIE_STORY_INTRO_FACTORY1,"""Usine de mechas"""
+ZOMBIE_STORY_INTRO_FACTORY2,Jour 400
+ZOMBIE_STORY_INTRO_FACTORY3,Derrière les lignes ennemies
+ZOMBIE_STORY_INTRO_FACTORY4,Usine de fabrication
+ZOMBIE_STORY_INTRO_ONBOARDING1,Zombies
+ZOMBIE_STORY_INTRO_ONBOARDING2,Jour 1
+ZOMBIE_STORY_INTRO_ONBOARDING3,"""Ville du futur"""
+ZOMBIE_STORY_INTRO_PROTO1,"""Avant-poste"""
+ZOMBIE_STORY_INTRO_PROTO2,Jour 100
+ZOMBIE_STORY_INTRO_PROTO3,Première ligne de la Résistance
+ZOMBIE_STORY_INTRO_PROTO4,Avant-poste temporaire
+ZOMBIE_STORY_INTRO_SWAMP1,"""Marais"""
+ZOMBIE_STORY_INTRO_SWAMP2,Jour 157
+ZOMBIE_STORY_INTRO_SWAMP3,Institut de recherche
+ZOMBIE_STORY_INTRO_SWAMP4,Zone d'atterrissage A
+ZOMBIE_STORY_INTRO_THEATER1,"""Théâtre"""
+ZOMBIE_STORY_INTRO_THEATER2,Jour 210
+ZOMBIE_STORY_INTRO_THEATER3,Cellule Alpha de la Résistance
+ZOMBIE_STORY_INTRO_THEATER4,Théâtre Garrick
+ZOMBIE_STORY_INTRO_TUTORIAL1,"""Tutoriel Siège de zombies"""
+ZOMBIE_STORY_INTRO_TUTORIAL2,Jour 1
+ZOMBIE_STORY_INTRO_TUTORIAL3,Entraînement de base
+ZOMBIE_STORY_INTRO_TUTORIAL4,Avant-poste temporaire
+ZOMBIE_SUPPORT_AC130_ARRIVE,Soutien aérien : l'AC-130 est arrivé
+ZOMBIE_SUPPORT_COBRA_ARRIVED,Soutien aérien : l'hélicoptère d'attaque est arrivé
+ZOMBIE_SURVIVED_NONE,Vous avez survécu à 0 manche
+ZOMBIE_SURVIVED_ROUND,Vous avez survécu à 1 manche
+ZOMBIE_SURVIVED_ROUNDS,Vous avez survécu à &&1 manches
+ZOMBIE_SWITCH_WEAPON,Appuyez sur ^3[{weapnext}]^7 pour changer d'arme
+ZOMBIE_TELEPORT_COOLDOWN,Le téléporteur refroidit
+ZOMBIE_TELEPORT_TO_CORE,Maintenez ^3&&1^7 pour vous téléporter à l'unité centrale [Coût : 1500]
+ZOMBIE_TESLA_GUN,Wunderwaffe DG-2
+ZOMBIE_TESLA_GUN_UPGRADED,Wunderwaffe DG-3 JZ\n
+ZOMBIE_THEATER_FILM_REEL,Maintenez ^2[{+activate}]^7 pour ramasser la bobine de film
+ZOMBIE_THEATER_LINK_CORE,Maintenez ^2[{+activate}]^7 pour lancer la liaison avec la plateforme
+ZOMBIE_THEATER_LINK_PAD,Maintenez ^2[{+activate}]^7 pour relier la plateforme au noyau
+ZOMBIE_THEATER_REEL_PROJECTOR,Maintenez ^2[{+activate}]^7 pour ajouter la bobine de film
+ZOMBIE_THEATER_START_CORE,Liaison inactive
+ZOMBIE_THEATER_USE_TELEPORTER,Maintenez ^2[{+activate}]^7 pour utiliser le téléporteur
+ZOMBIE_THUNDERGUN,Fusil tonnerre
+ZOMBIE_THUNDERGUN_UPGRADED,Canon de Zeus
+ZOMBIE_TRADE_WEAPONS,Maintenez ^3&&1^7 pour échanger d'arme
+ZOMBIE_TRAP_ACTIVE,Le piège est actif.
+ZOMBIE_TRAP_COOLDOWN,Le piège se recharge.
+ZOMBIE_TRAP_DOOR,Maintenez ^3&&1^7 pour activer la trappe [Coût : 1000]
+ZOMBIE_TUTORIAL_ADVANCED_WEAPON,"^2Guide : ^7Chaque carte a de nombreuses armes murales. Plus vous ouvrez de portes, meilleures sont les armes à acheter."
+ZOMBIE_TUTORIAL_AUG_ACOG_ZM,Un AUG à lunette ACOG. Plus précis que les autres armes.
+ZOMBIE_TUTORIAL_BACK_TO_START,^2Guide : ^7Ouah. Nous revoilà au point de départ.
+ZOMBIE_TUTORIAL_BOX,^2Guide : ^7Chaque niveau a une boîte mystère. Elle peut contenir de nombreuses armes.
+ZOMBIE_TUTORIAL_BOX_VARIETY,^2Guide : ^7Bien. On dirait que vous avez trouvé la boîte.
+ZOMBIE_TUTORIAL_BROKEN_WINDOW,^2Guide : ^7Cette fenêtre semble cassée. Allez la réparer.
+ZOMBIE_TUTORIAL_BUY_M14_1,"^2Guide : ^7Les zombies gagnent en santé à chaque manche. Pour les abattre plus vite, il vous faut"
+ZOMBIE_TUTORIAL_BUY_M14_2,de meilleures armes. Allez acheter un M14.
+ZOMBIE_TUTORIAL_BUY_PERKS,^2Guide : ^7Bien. Retournons maintenant acheter un Passe-passe cola.
+ZOMBIE_TUTORIAL_BUY_WEAPON_1,"^2Guide : ^7Dans chaque niveau, vous trouverez de nombreuses armes à acheter sur les murs."
+ZOMBIE_TUTORIAL_BUY_WEAPON_2,^2Guide : ^7Suivez maintenant le marqueur et achetez une arme.
+ZOMBIE_TUTORIAL_BUY_WEAPON_HINT,Placez-vous près de l'arme et appuyez sur ^3[{+activate}]^7 pour l'acheter
+ZOMBIE_TUTORIAL_COMMANDO_ZM,Pas mal. Le Commando est célèbre pour sa haute cadence de tir.
+ZOMBIE_TUTORIAL_CONTROL_1,"D'abord, les commandes en Zombies sont presque les mêmes qu'en multijoueur : vous ne serez pas dépaysé."
+ZOMBIE_TUTORIAL_DOOR,^2Guide : ^7Chaque niveau Zombies compte de nombreuses salles.
+ZOMBIE_TUTORIAL_DOOR_BENEFIT_1,"^2Guide : ^7Il faut des points pour entrer dans de nouvelles salles. Plus vous en ouvrez,"
+ZOMBIE_TUTORIAL_DOOR_BENEFIT_2,meilleures sont les armes obtenues.
+ZOMBIE_TUTORIAL_DRAW_BOX_START,^2Guide : ^7Essayez maintenant et voyez ce que la boîte vous donne.
+ZOMBIE_TUTORIAL_DRINK_PERK_HINT,Placez-vous près du distributeur vert et appuyez sur ^3[{+activate}]^7 pour acheter une boisson
+ZOMBIE_TUTORIAL_END,^2Guide : ^7Félicitations ! Vous avez terminé le tutoriel.
+ZOMBIE_TUTORIAL_FINAL_DOOR,^2Guide : ^7Ouvrez la dernière porte et voyez où nous sommes.
+ZOMBIE_TUTORIAL_FINAL_ROOM_1,"^2Guide : ^7Vous connaissez maintenant quelques bases du mode Zombies. Pas si dur, n'est-ce pas ?"
+ZOMBIE_TUTORIAL_FINAL_ROOM_2,^2Guide : ^7Passez maintenant dans la salle suivante et finissez la dernière partie du tutoriel.
+ZOMBIE_TUTORIAL_FINAL_ROOM_3,"^2Guide : ^7D'abord, suivez les marqueurs et trouvez trois fenêtres."
+ZOMBIE_TUTORIAL_FINAL_ROOM_4,"^2Guide : ^7Bien, on dirait que vous avez trouvé les trois fenêtres."
+ZOMBIE_TUTORIAL_FINAL_ROOM_5,^2Guide : ^7Des zombies vont maintenant apparaître au hasard à ces trois fenêtres. Tuez-les !
+ZOMBIE_TUTORIAL_FINAL_ROUND,^2Guide : ^7Encore une étape et le tutoriel est fini. Préparez-vous pour la manche quatre !
+ZOMBIE_TUTORIAL_FIND_BOX,^2Guide : ^7Trouvons d'abord la boîte.
+ZOMBIE_TUTORIAL_FIND_NEW_WINDOW,^2Guide : ^7Suivez maintenant les marqueurs d'objectif et trouvez toutes les nouvelles fenêtres.
+ZOMBIE_TUTORIAL_FIND_STAKEOUT,^2Guide : ^7Bien. Vous êtes à l'étage. Allez acheter une meilleure arme.
+ZOMBIE_TUTORIAL_FIND_WINDOW,^2Guide : ^7Suivez maintenant les marqueurs d'objectif et trouvez toutes les fenêtres.
+ZOMBIE_TUTORIAL_FINISH_ROUND_2,^2Guide : ^7Excellent ! Vous avez tué tous les zombies de la manche deux.
+ZOMBIE_TUTORIAL_FINISH_ROUND_3,"^2Guide : ^7Vous avez terminé la manche trois. Pas si dur, n'est-ce pas ?"
+ZOMBIE_TUTORIAL_FINISH_ROUND_4,"^2Guide : ^7Vous avez tué tous les zombies de la manche quatre. Cette arme est bien meilleure, non ?"
+ZOMBIE_TUTORIAL_GALIL_ZM,Pas mal. Un fusil d'assaut. Réessayez la boîte.
+ZOMBIE_TUTORIAL_GET_MAXAMMO,Prenez-le et préparez-vous pour la manche deux. Une grosse vague de zombies arrive.
+ZOMBIE_TUTORIAL_GLOCKDW_ZM,Deux CZ75 ! Deux valent toujours mieux qu'un.
+ZOMBIE_TUTORIAL_GLOCK_ZM,Un pistolet. Sans doute la pire arme de la boîte.\nMais mieux que certaines armes murales.
+ZOMBIE_TUTORIAL_GO_BACK_TO_MACHINE,^2Guide : ^7Allez maintenant acheter un Passe-passe cola.
+ZOMBIE_TUTORIAL_GO_BUY_M16,"^2Guide : ^7Bien, allez maintenant acheter un MP5K."
+ZOMBIE_TUTORIAL_GUARD_WINDOW,^2Guide : ^7Attention ! Des zombies arrivent par ici. Placez-vous derrière la fenêtre et tuez-les !
+ZOMBIE_TUTORIAL_GUARD_WINDOW_SUCCESS,^2Guide : ^7Bien ! Les zombies entrent souvent par ce genre d'endroit : il faut garder ces fenêtres.
+ZOMBIE_TUTORIAL_HK21_ZM,Quelle chance. Le HK 21 a le plus grand chargeur de tous.
+ZOMBIE_TUTORIAL_KILL_CYBORG,^2Guide : ^7Utilisez votre arme pour tuer le zombie dans la vitrine.
+ZOMBIE_TUTORIAL_KNOW_1,"Bien. Contrairement au multijoueur ou aux Opérations spéciales, en Zombies vous repoussez des vagues sans fin dans un espace limité."
+ZOMBIE_TUTORIAL_LOOK_FOR_WINDOW,^2Guide : ^7Trouvons les fenêtres que les zombies briseront en premier.
+ZOMBIE_TUTORIAL_M16_DOOR,^2Guide : ^7Bien. Ouvrez maintenant la porte à côté de vous.
+ZOMBIE_TUTORIAL_MAX_AMMO,Je vous donne maintenant un bonus Munitions max.\nPrenez-le et préparez-vous pour la manche deux. D'autres zombies vous attendent !
+ZOMBIE_TUTORIAL_MORE_WINDOWS_1,"^2Guide : ^7De nouvelles salles permettent d'acheter plus d'armes, mais il faut aussi"
+ZOMBIE_TUTORIAL_MORE_WINDOWS_2,défendre plus de fenêtres.
+ZOMBIE_TUTORIAL_MOVE,"Montrez-moi ce que vous avez appris. Bougez, tirez à volonté et rechargez."
+ZOMBIE_TUTORIAL_NEW_DOOR1_AMMO_BELOW_TEN,^2Instructeur : ^7Vous devriez aller à l'arme murale et reprendre des munitions.
+ZOMBIE_TUTORIAL_NEW_DOOR1_BOUGHT_GUN,"^2Instructeur : ^7Vous en aurez souvent besoin pour vous réapprovisionner. Bien sûr, cela coûte aussi des points."
+ZOMBIE_TUTORIAL_NEW_DOOR1_NOT_OPEN,^2Instructeur : ^7Soldat ! La civilisation humaine compte sur vous pour la sauver !
+ZOMBIE_TUTORIAL_NEW_DOOR1_OPENED,^2Instructeur : ^7Trouvons-vous d'abord une arme correcte.
+ZOMBIE_TUTORIAL_NEW_DOOR1_OPEN_IT,^2Instructeur : ^7Utilisez vos points pour ouvrir cette porte.
+ZOMBIE_TUTORIAL_NEW_DOOR1_RANDOM_SHOOT,"^2Instructeur : ^7Le bleu, ne gaspillez pas vos munitions ! Gardez-les pour les zombies !"
+ZOMBIE_TUTORIAL_NEW_DOOR1_REBUKE,^2Instructeur : ^7Suivez vos ordres !
+ZOMBIE_TUTORIAL_NEW_DOOR1_TURN_BACK,^2Instructeur : ^7Le bleu ! Suivez le marqueur bleu ! Avancez !
+ZOMBIE_TUTORIAL_NEW_DOOR1_WALLGUN_INTRO_01,^2Instructeur : ^7Vous pouvez acheter à tout moment des armes et des munitions sur les murs.
+ZOMBIE_TUTORIAL_NEW_DOOR1_WALLGUN_INTRO_02,"^2Instructeur : ^7Allons, vous voulez les combattre à mains nues ?"
+ZOMBIE_TUTORIAL_NEW_DOOR2_1ST_CYBORG,"^2Instructeur : ^7Et voilà, un vrai zombie. Mignon, non ? Tuez-le !"
+ZOMBIE_TUTORIAL_NEW_DOOR2_KILLED,"^2Instructeur : ^7Tuer des zombies est le principal moyen de gagner des points, alors pas de quartier."
+ZOMBIE_TUTORIAL_NEW_DOOR2_LMB,^2Instructeur : ^7N'ayez pas pitié. Ils ne sont pas si gentils sur le champ de bataille !
+ZOMBIE_TUTORIAL_NEW_DOOR2_NOT_AT_DOOR_IN_TEN,"^2Instructeur : ^7Ce zombie n'était pas très malin ! Le bleu, passez à la porte suivante !"
+ZOMBIE_TUTORIAL_NEW_DOOR2_NOT_KILLED_IN_TEN,"^2Instructeur : ^7Tirez, soldat. Vous n'avancerez pas tant qu'il ne sera pas mort."
+ZOMBIE_TUTORIAL_NEW_DOOR2_PROCEED,^2Instructeur : ^7Tuer des zombies est le principal moyen de gagner des points. Pas de quartier.
+ZOMBIE_TUTORIAL_NEW_DOOR3_BOUGHT_GUN,^2Instructeur : ^7Voilà qui est mieux.
+ZOMBIE_TUTORIAL_NEW_DOOR3_MUSEUM,^2Instructeur : ^7Cette exposition contient des archives de la guerre. Jetez-y un oeil si cela vous intéresse.
+ZOMBIE_TUTORIAL_NEW_DOOR3_MUSEUM_A_01,^2Instructeur : ^7Vous êtes maintenant aux abords d'Alamo City ! C'est le dernier bastion de l'humanité.
+ZOMBIE_TUTORIAL_NEW_DOOR3_MUSEUM_A_02,^2Instructeur : ^7Le Dôme de fer nous protège encore. Mais nul ne sait pour combien de temps.
+ZOMBIE_TUTORIAL_NEW_DOOR3_MUSEUM_A_03,^2Instructeur : ^7Vous et votre escouade devez sortir du Dôme de fer pour trouver des données.
+ZOMBIE_TUTORIAL_NEW_DOOR3_MUSEUM_B_01,^2Instructeur : ^7Ces données nous aideront à comprendre ce qui s'est vraiment passé.
+ZOMBIE_TUTORIAL_NEW_DOOR3_MUSEUM_B_02,"^2Instructeur : ^7Récupérez les données, puis repoussez les zombies jusqu'à l'évacuation de votre escouade."
+ZOMBIE_TUTORIAL_NEW_DOOR3_MUSEUM_C_01,^2Instructeur : ^7Quelque part entre les terres désolées et le front se cache un immense secret.
+ZOMBIE_TUTORIAL_NEW_DOOR3_MUSEUM_C_02,"^2Instructeur : ^7Qui sait, vous vivrez peut-être assez pour voir la vérité éclater."
+ZOMBIE_TUTORIAL_NEW_DOOR3_MUSEUM_GUIDE_01,"^2Narrateur : ^7Notre ville est protégée par le Dôme de fer. C'est la dernière ligne de défense de l'humanité, mais nul ne sait combien de temps nous tiendrons."
+ZOMBIE_TUTORIAL_NEW_DOOR3_MUSEUM_GUIDE_02,"^2Narrateur : ^7Nous ignorons pourquoi les zombies sont soudain devenus fous, mais nous pensons que des bribes de vérité se trouvent dans les ruines hors du Dôme de fer."
+ZOMBIE_TUTORIAL_NEW_DOOR3_MUSEUM_GUIDE_03,"^2Narrateur : ^7Nous avons envoyé nombre de nos meilleurs éléments au coeur de la zone de guerre pour explorer et recueillir des informations. Grâce à eux, la vérité éclatera et l'humanité pourra peut-être riposter."
+ZOMBIE_TUTORIAL_NEW_DOOR3_OPENED,^2Instructeur : ^7Félicitations !
+ZOMBIE_TUTORIAL_NEW_DOOR3_RANDOM_SHOOT,^2Instructeur : ^7Vous semblez aimer tirer. Gardez ça pour les zombies.
+ZOMBIE_TUTORIAL_NEW_DOOR3_SWITCH_SUCCESS,^2Instructeur : ^7Reprenez votre autre arme et tirez encore quelques coups.
+ZOMBIE_TUTORIAL_NEW_DOOR3_SWITCH_WEAPON,^2Instructeur : ^7Prenez-la d'abord en main. Changez d'arme.
+ZOMBIE_TUTORIAL_NEW_DOOR3_TO_DOOR,"^2Instructeur : ^7Le bleu, il vous faut une nouvelle arme ! Suivez vos ordres !"
+ZOMBIE_TUTORIAL_NEW_DOOR3_WAIT_LONG,^2Instructeur : ^7Suivez vos ordres !
+ZOMBIE_TUTORIAL_NEW_DOOR3_WALLGUN,^2Instructeur : ^7Il y a de nouvelles armes ici. Une arme de rechange ne fait jamais de mal.
+ZOMBIE_TUTORIAL_NEW_DOOR4_LAST_KILLED,^2Instructeur : ^7Bien. Voyons ce qu'il y a d'autre plus loin.
+ZOMBIE_TUTORIAL_NEW_DOOR4_PROCEED,^2Instructeur : ^7Suivez le marqueur jusqu'à votre prochain objectif.
+ZOMBIE_TUTORIAL_NEW_DOOR4_REMINDER,^2Instructeur : ^7Repérez les fenêtres du bâtiment et réparez-les dès que possible.
+ZOMBIE_TUTORIAL_NEW_DOOR4_REPAIR_WINDOW,^2Instructeur : ^7Réparer les fenêtres vous laisse souffler et vous rapporte des points. Guettez donc celles qui sont cassées.
+ZOMBIE_TUTORIAL_NEW_DOOR4_TIPS,^2Instructeur : ^7Votre prochaine tâche : réparer des fenêtres ! On n'a jamais trop de talents.
+ZOMBIE_TUTORIAL_NEW_DOOR4_TO_WINDOW,^2Instructeur : ^7Allez à la fenêtre.
+ZOMBIE_TUTORIAL_NEW_DOOR4_WARNING,"^2Instructeur : ^7Attention, les voilà ! Éliminez ces idiots !"
+ZOMBIE_TUTORIAL_NEW_DOOR5_DEBRIS_CLEARED,"^2Instructeur : ^7Beaucoup d'équipements ont besoin de courant, alors allons l'allumer."
+ZOMBIE_TUTORIAL_NEW_DOOR5_DEBRIS_FOUND,^2Instructeur : ^7Ah ! On dirait que quelqu'un a dressé une barricade ici.
+ZOMBIE_TUTORIAL_NEW_DOOR5_DEBRIS_NEED_CLEAR,"^2Instructeur : ^7Pour avancer, suivez l'indication et dégagez les débris."
+ZOMBIE_TUTORIAL_NEW_DOOR5_DRINKING,^2Instructeur : ^7Quel goût ça a ? Vous sentez-vous plus fort ? On dit que la verte fait recharger plus vite.\nDrôle d'effet pour une boisson.
+ZOMBIE_TUTORIAL_NEW_DOOR5_IN_STAIRS,"^2Instructeur : ^7N'ayez crainte, cet interrupteur ne vous électrocutera pas. Allez l'actionner."
+ZOMBIE_TUTORIAL_NEW_DOOR5_LEVER_UP,^2Instructeur : ^7Un distributeur de boissons ! Ça a l'air costaud. Vous en voulez une ?
+ZOMBIE_TUTORIAL_NEW_DOOR5_NOT_DRINKING,"^2Instructeur : ^7Je sais que ça paraît louche, mais ne voulez-vous pas goûter notre boisson spéciale ?"
+ZOMBIE_TUTORIAL_NEW_DOOR5_NOT_MOVING,"^2Instructeur : ^7Hum, c'est l'heure du test. Allez ouvrir la porte suivante."
+ZOMBIE_TUTORIAL_NEW_DOOR5_NO_ACTION,^2Instructeur : ^7L'électricité est notre arme ! Actionnez cet interrupteur !
+ZOMBIE_TUTORIAL_NEW_DOOR5_PROCEED,^2Instructeur : ^7Vous vous souvenez de tout ? Voici maintenant un petit test de survie. Bonne chance.
+ZOMBIE_TUTORIAL_NEW_DOOR5_REMINDER,^2Instructeur : ^7N'oubliez pas : le courant active les distributeurs et les pièges ! Cherchez l'interrupteur !
+ZOMBIE_TUTORIAL_NEW_DOOR5_SPEED_SODA,^2Instructeur : ^7Cette boisson semble faire recharger plus vite. Essayez-la !
+ZOMBIE_TUTORIAL_NEW_DOOR6_CONGRATS,"^2Instructeur : ^7Bon, vous devriez pouvoir vous débrouiller dehors. Enfin, euh, plus ou moins."
+ZOMBIE_TUTORIAL_NEW_DOOR6_ENCOURAGE,^2Instructeur : ^7Tuez-les tous !
+ZOMBIE_TUTORIAL_NEW_DOOR6_ENTERING,"^2Instructeur : ^7Bon, cette fois c'est pour de vrai. Ne gâchez pas tout."
+ZOMBIE_TUTORIAL_NEW_DOOR6_INSTRUCTION,"^2Instructeur : ^7Avant de rejoindre votre escouade, vous devez tuer tous les zombies."
+ZOMBIE_TUTORIAL_NEW_DOOR6_KILLING_CYBORG,^2Instructeur : ^7Joli tir !
+ZOMBIE_TUTORIAL_NEW_DOOR6_ONE_LEFT,^2Instructeur : ^7Oui ! On dirait que vous pourriez aller jusqu'au bout !
+ZOMBIE_TUTORIAL_NEW_DOOR6_PROCEED,"^2Instructeur : ^7Bref, bonne chance. Un hélicoptère vous attend plus loin."
+ZOMBIE_TUTORIAL_NEW_END_DISTANT,^2Instructeur : ^7La guerre ne nous attendra pas. Dépêchons.
+ZOMBIE_TUTORIAL_NEW_END_IN_CORRIDOR,"^2Instructeur : ^7Des doutes ? Soyez brave, je crois en vous !"
+ZOMBIE_TUTORIAL_NEW_END_LEAVING_DOME,^1Alarme : ^7Danger. Danger. Vous avez quitté le Dôme de fer. Nous ne pouvons plus garantir votre sécurité.
+ZOMBIE_TUTORIAL_NEW_END_NOT_MOVING_1,^2Instructeur : ^7Perdu ? Cherchez le marqueur.
+ZOMBIE_TUTORIAL_NEW_END_NOT_MOVING_2,^2Instructeur : ^7Continuons d'avancer.
+ZOMBIE_TUTORIAL_NEW_END_NOT_MOVING_3,"^2Instructeur : ^7N'oubliez pas : ouvrir des portes offre de nouvelles opportunités, et peut-être de nouveaux dangers."
+ZOMBIE_TUTORIAL_NEW_GET_RAY_GUN,^2Instructeur : ^7Quelle chance ! Un de nos ingénieurs a transformé le sèche-cheveux de sa femme en arme. Essayez-la.
+ZOMBIE_TUTORIAL_NEW_NOT_TAKE_RAY_GUN,^2Instructeur : ^7N'ayez crainte. L'un des nôtres s'en est sorti tout seul avec cette arme.
+ZOMBIE_TUTORIAL_NEW_OPEN_MAGIC_BOX,^2Instructeur : ^7Essayons cette boîte avec le point d'interrogation. Je crois sentir des champignons.
+ZOMBIE_TUTORIAL_NEW_TOKEN_INSTRUCTION,"^2Instructeur : ^7N'oubliez pas : à terre, vous pouvez demander l'aide de vos coéquipiers. En cas d'urgence, vous pouvez aussi utiliser un de nos nouveaux jetons de réanimation."
+ZOMBIE_TUTORIAL_NEW_WELCOME_01,^2Instructeur : ^7Bienvenue au centre d'entraînement. Allons ouvrir la première porte.
+ZOMBIE_TUTORIAL_NEW_WELCOME_02,^2Instructeur : ^7Avancez !
+ZOMBIE_TUTORIAL_NEW_WELCOME_03,"^2Instructeur : ^7Ouvrir des portes coûte des points, mais cette fois je vous en ai donné beaucoup, n'ayez crainte."
+ZOMBIE_TUTORIAL_NEW_WELCOME_04,^2Instructeur : ^7Sous le Dôme de fer se trouve le dernier bastion d'une civilisation humaine jadis glorieuse.
+ZOMBIE_TUTORIAL_NEW_WELCOME_05,"^2Instructeur : ^7Avant d'ouvrir cette porte, regardez une dernière fois la vue. Vous ne la reverrez peut-être jamais."
+ZOMBIE_TUTORIAL_NEW_WELCOME_06,"^2Instructeur : ^7Hors du Dôme de fer, chaque porte ouverte mène à de nouvelles armes et à des objets cachés."
+ZOMBIE_TUTORIAL_NEW_WELCOME_07,"^2Instructeur : ^7Allons, du courage. C'est la porte au bout du couloir. Allez l'ouvrir."
+ZOMBIE_TUTORIAL_NEW_WELCOME_1,"^2Guide : ^7Bienvenue dans la ""Ville du futur"". Vous apprendrez ici les bases"
+ZOMBIE_TUTORIAL_NEW_WELCOME_2,du mode Zombies. Elles vous aideront dans les vrais combats.
+ZOMBIE_TUTORIAL_NEW_WELCOME_3,"^2Guide : ^7D'abord, chaque niveau a des portes que vous pouvez ouvrir."
+ZOMBIE_TUTORIAL_NEW_WELCOME_4,^2Guide : ^7Ouvrir ces portes vous donne plus d'espace et plus d'armes à acheter.
+ZOMBIE_TUTORIAL_NEW_WELCOME_5,^2Guide : ^7Suivez maintenant le marqueur et ouvrez la porte devant vous.
+ZOMBIE_TUTORIAL_NEW_ZAPPER_KILL,"^2Instructeur : ^7La suite risque d'être désagréable... Nous allons... vous laisser découvrir ce que ça fait d'être à terre. La guerre est cruelle, vous savez."
+ZOMBIE_TUTORIAL_ONE_MORE_DEBRIS,^2Guide : ^7Explorons davantage le niveau. Suivez le marqueur d'objectif et ouvrez une autre porte.
+ZOMBIE_TUTORIAL_ONE_MORE_DOOR,^2Guide : ^7Ouvrons une autre porte et voyons ce qu'il y a.
+ZOMBIE_TUTORIAL_OPEN_DOOR,^2Guide : ^7Suivez le marqueur d'objectif jusqu'à une nouvelle salle à l'étage.
+ZOMBIE_TUTORIAL_OPEN_DOOR_HINT,Placez-vous près de la porte et appuyez sur ^3[{+activate}]^7 pour l'ouvrir
+ZOMBIE_TUTORIAL_POWERUP_1,Les zombies peuvent lâcher des bonus à tout moment.\nUn bonus vous donne une capacité supplémentaire pendant un court instant
+ZOMBIE_TUTORIAL_POWER_1_1,^2Guide : ^7On dirait que le distributeur ne vous donne rien. C'est parce que vous n'avez pas
+ZOMBIE_TUTORIAL_POWER_1_2,allumé son courant.
+ZOMBIE_TUTORIAL_POWER_2_1,"^2Guide : ^7Presque tous les niveaux Zombies ont un interrupteur. Une fois le courant allumé,"
+ZOMBIE_TUTORIAL_POWER_2_2,"vous pouvez acheter des boissons qui améliorent vos capacités, et même activer des pièges."
+ZOMBIE_TUTORIAL_POWER_3,"^2Guide : ^7Suivez maintenant le marqueur, trouvez l'interrupteur et allumez le courant."
+ZOMBIE_TUTORIAL_PYTHON_ZM,Le Python tue d'un seul tir jusqu'aux manches intermédiaires
+ZOMBIE_TUTORIAL_RAY_GUN_ZM,Quelle chance ! Une arme spéciale. C'est peut-être la meilleure de la boîte
+ZOMBIE_TUTORIAL_REFILL_WEAPON,"^2Guide : ^7Quand il vous faut des balles, retournez là où vous avez acheté l'arme et refaites le plein."
+ZOMBIE_TUTORIAL_RELOAD_DRINK_USAGE,^2Guide : ^7Voici le Passe-passe cola. Il vous fait recharger plus vite.
+ZOMBIE_TUTORIAL_REWARD_1,^2Guide : ^7Réparer les fenêtres cassées vous rapporte des points.
+ZOMBIE_TUTORIAL_REWARD_2,Ces points ont de nombreux usages. Vous en aurez besoin plus tard.
+ZOMBIE_TUTORIAL_ROUND_1_END,^2Guide : ^7Bien joué ! Vous avez survécu à la manche un.
+ZOMBIE_TUTORIAL_ROUND_2_START,^2Guide : ^7Préparez-vous pour la manche deux. Tuez tous les ennemis avec votre M14.
+ZOMBIE_TUTORIAL_ROUND_3_START,^2Guide : ^7Utilisez maintenant votre nouvelle arme pour survivre à la manche trois.
+ZOMBIE_TUTORIAL_RPK_ZM,Les mitrailleuses passent pour les meilleures armes de la boîte.
+ZOMBIE_TUTORIAL_START,^2Guide : ^7Préparez-vous ! La manche un commence. Repoussez la première vague de zombies.
+ZOMBIE_TUTORIAL_SWITCH_WEAPON,"^2Guide : ^7Comme en multijoueur, vous pouvez porter deux armes dans ce mode."
+ZOMBIE_TUTORIAL_SWITCH_WEAPON_BACK,^2Guide : ^7Reprenez maintenant votre arme précédente.
+ZOMBIE_TUTORIAL_TOKEN_HINT,Maintenez ^3[{+activate}]^7 pour utiliser un jeton de réanimation et vous réanimer
+ZOMBIE_TUTORIAL_TUTORIAL_DONE,"^2Guide : ^7Félicitations, vous avez terminé le tutoriel. Suivez maintenant le marqueur dehors et prenez l'air !"
+ZOMBIE_TUTORIAL_VENDING_FIND,^2Guide : ^7Suivez maintenant les marqueurs d'objectif et trouvez les 2 distributeurs d'Atout-Cola.
+ZOMBIE_TUTORIAL_VENDING_MACHINES_1,^2Guide : ^7Vous avez peut-être trouvé les distributeurs d'Atout-Cola de ce niveau. Chaque boisson peut
+ZOMBIE_TUTORIAL_VENDING_MACHINES_2,vous donner une capacité supplémentaire.
+ZOMBIE_TUTORIAL_WELCOME_1,^2Guide : ^7Bienvenue dans le tutoriel Zombies. Vous y apprendrez
+ZOMBIE_TUTORIAL_WELCOME_2,les bases de ce mode.
+ZOMBIE_TUTORIAL_WELCOME_3,^2Guide : ^7Allez maintenant à la porte et ouvrez-la.
+ZOMBIE_TUTORIAL_WELCOME_4,"^2Guide : ^7OK, ouvrez maintenant une autre porte. D'abord, il vous faut acheter une arme."
+ZOMBIE_TUTORIAL_WHITE_CHALK_1,^2Guide : ^7Remarquez les dessins à la craie en forme d'armes sur les murs.\n
+ZOMBIE_TUTORIAL_WHITE_CHALK_2,Vous pouvez y acheter ces armes.
+ZOMBIE_TUTORIAL_WINDOW_1,^2Guide : ^7Les zombies entrent par les fenêtres. Il est important de les garder
+ZOMBIE_TUTORIAL_WINDOW_2,pour les empêcher d'entrer.
+ZOMBIE_TUTORIAL_ZOMBIE_COMEIN,"^2Guide : ^7Le plus souvent, les zombies entrent par les fenêtres : il est très important de les garder."
+ZOMBIE_USE_ADRENALINE,Appuyez sur [{+smoke}] pour utiliser la dose d'adrénaline
+ZOMBIE_USE_AUTO_TURRET,Maintenez ^3&&1^7 pour activer la tourelle de la fontaine [Coût : 750]
+ZOMBIE_USE_TELEPORTER,Maintenez ^3[{+activate}]^7 pour utiliser le téléporteur [Coût : &&1]
+ZOMBIE_WAITING_FOR_PLAYER,En attente des autres joueurs
+ZOMBIE_WAITING_FOR_PLAYERS,En attente des autres joueurs
+ZOMBIE_WARNING_DOG_ARRIVED,Attention : chiens mechas en approche
+ZOMBIE_WARNING_JUGGERNAUT_ARRIVED,Attention : zombie mecha Juggernaut en approche
+ZOMBIE_WARNING_POWER_ON,"Quand le courant s'allume, un vague pressentiment vous envahit..."
+ZOMBIE_WEAPONCOSTAMMO,"Maintenez ^3[{+activate}]^7 Arme [&&1], munitions [&&2]"
+ZOMBIE_WEAPONCOSTAMMO_UPGRADE,"Maintenez ^3[{+activate}]^7 Arme [&&1], munitions [&&2],   \n             munitions améliorées [4500]"
+ZOMBIE_WEAPON_AA12,Maintenez ^3[{+activate}]^7 pour acheter AA-12 [Coût : &&1]
+ZOMBIE_WEAPON_AK47,Maintenez ^3[{+activate}]^7 pour acheter AK-47 [Coût : &&1]
+ZOMBIE_WEAPON_AK47_MK,Maintenez ^3[{+activate}]^7 pour acheter AK-47 avec GP30 [Coût : &&1]
+ZOMBIE_WEAPON_AK74U,Maintenez ^3[{+activate}]^7 pour acheter AK-74u [Coût : &&1]
+ZOMBIE_WEAPON_AT4,Maintenez ^3[{+activate}]^7 pour acheter AT4 [Coût : &&1]
+ZOMBIE_WEAPON_AUG,Maintenez ^3[{+activate}]^7 pour acheter Aug [Coût : &&1]
+ZOMBIE_WEAPON_BERETTA,Maintenez ^3[{+activate}]^7 pour acheter M9 [Coût : &&1]
+ZOMBIE_WEAPON_BERETTA_DW,Maintenez ^3[{+activate}]^7 pour acheter M9 Akimbo [Coût : &&1]
+ZOMBIE_WEAPON_BOWIE_BUY,Maintenez ^3[{+activate}]^7 pour acheter Couteau Bowie [Coût : &&1]
+ZOMBIE_WEAPON_CHEYTAC,Maintenez ^3[{+activate}]^7 pour acheter Intervention [Coût : &&1]
+ZOMBIE_WEAPON_CHINA_LAKE,Maintenez ^3[{+activate}]^7 pour acheter China Lake [Coût : &&1]
+ZOMBIE_WEAPON_CLAYMORE,Maintenez ^3[{+activate}]^7 pour acheter Claymore [Coût : &&1]
+ZOMBIE_WEAPON_COLTANACONDA,Maintenez ^3[{+activate}]^7 pour acheter .44 Magnum [Coût : &&1]
+ZOMBIE_WEAPON_COMMANDO,Maintenez ^3[{+activate}]^7 pour acheter COMMANDO [Coût : &&1]
+ZOMBIE_WEAPON_CROSSBOW_EXPLOSIVE,Maintenez ^3[{+activate}]^7 pour acheter Arbalète explosive [Coût : &&1]
+ZOMBIE_WEAPON_CZ75DW,Maintenez ^3[{+activate}]^7 pour acheter CZ75 double [Coût : &&1]
+ZOMBIE_WEAPON_DRAGUNOV,Maintenez ^3[{+activate}]^7 pour acheter Dragunov [Coût : &&1]
+ZOMBIE_WEAPON_ENFIELD,Maintenez ^3[{+activate}]^7 pour acheter ENFIELD [Coût : &&1]
+ZOMBIE_WEAPON_FAL,Maintenez ^3[{+activate}]^7 pour acheter FAL [Coût : &&1]
+ZOMBIE_WEAPON_FAMAS,Maintenez ^3[{+activate}]^7 pour acheter FAMAS [Coût : &&1]
+ZOMBIE_WEAPON_FNFAL,Maintenez ^3[{+activate}]^7 pour acheter FN FAL [Coût : &&1]
+ZOMBIE_WEAPON_FRAG_GRENADE,Maintenez ^3[{+activate}]^7 pour acheter Grenades à fragmentation [Coût : &&1]
+ZOMBIE_WEAPON_G11,Maintenez ^3[{+activate}]^7 pour acheter G11 [Coût : &&1]
+ZOMBIE_WEAPON_GALIL,Maintenez ^3[{+activate}]^7 pour acheter GALIL [Coût : &&1]
+ZOMBIE_WEAPON_HK21,Maintenez ^3[{+activate}]^7 pour acheter HK21 [Coût : &&1]
+ZOMBIE_WEAPON_HS10,Maintenez ^3[{+activate}]^7 pour acheter HS10 [Coût : &&1]
+ZOMBIE_WEAPON_ITHACA,Maintenez ^3[{+activate}]^7 pour acheter Stakeout [Coût : &&1]
+ZOMBIE_WEAPON_KIPARIS,Maintenez ^3[{+activate}]^7 pour acheter Kiparis double [Coût : &&1]
+ZOMBIE_WEAPON_KRISS,Maintenez ^3[{+activate}]^7 pour acheter Vector [Coût : &&1]
+ZOMBIE_WEAPON_L96A1,Maintenez ^3[{+activate}]^7 pour acheter L96A1 [Coût : &&1]
+ZOMBIE_WEAPON_M14,Maintenez ^3[{+activate}]^7 pour acheter M14 [Coût : &&1]
+ZOMBIE_WEAPON_M16,Maintenez ^3[{+activate}]^7 pour acheter M16 [Coût : &&1]
+ZOMBIE_WEAPON_M16_GL,Maintenez ^3[{+activate}]^7 pour acheter M16 avec M203 [Coût : &&1]
+ZOMBIE_WEAPON_M1911,Maintenez ^3[{+activate}]^7 pour acheter M1911 [Coût : &&1]
+ZOMBIE_WEAPON_M202_FLASH,Maintenez ^3[{+activate}]^7 pour acheter M202 Flash [Coût : &&1]
+ZOMBIE_WEAPON_M240,Maintenez ^3[{+activate}]^7 pour acheter M240 [Coût : &&1]
+ZOMBIE_WEAPON_M60,Maintenez ^3[{+activate}]^7 pour acheter M60 [Coût : &&1]
+ZOMBIE_WEAPON_M72_LAW,Maintenez ^3[{+activate}]^7 pour acheter M72 LAW [Coût : &&1]
+ZOMBIE_WEAPON_M79,Maintenez ^3[{+activate}]^7 pour acheter Thumper [Coût : &&1]
+ZOMBIE_WEAPON_MAC11,Maintenez ^3[{+activate}]^7 pour acheter MAC-11 [Coût : &&1]
+ZOMBIE_WEAPON_MASADA,Maintenez ^3[{+activate}]^7 pour acheter ACR [Coût : &&1]
+ZOMBIE_WEAPON_MG4,Maintenez ^3[{+activate}]^7 pour acheter MG4 [Coût : &&1]
+ZOMBIE_WEAPON_MICROWAVEGUN,Fusil à ondes
+ZOMBIE_WEAPON_MICROWAVEGUNDW,Pistolets Zap doubles
+ZOMBIE_WEAPON_MICROWAVEGUNDW_UPGRADED,Pistolets Zap X2 doubles de Porter
+ZOMBIE_WEAPON_MICROWAVEGUN_UPGRADED,Fusil à ondes max
+ZOMBIE_WEAPON_MINIGUN,Maintenez ^3[{+activate}]^7 pour acheter Minigun [Coût : &&1]
+ZOMBIE_WEAPON_MODEL11887,Maintenez ^3[{+activate}]^7 pour acheter Modèle 1887 [Coût : &&1]
+ZOMBIE_WEAPON_MP40,Maintenez ^3[{+activate}]^7 pour acheter MP40 [Coût : &&1]
+ZOMBIE_WEAPON_MP5K,Maintenez ^3[{+activate}]^7 pour acheter MP5K [Coût : &&1]
+ZOMBIE_WEAPON_MPL,Maintenez ^3[{+activate}]^7 pour acheter MPL [Coût : &&1]
+ZOMBIE_WEAPON_P90,Maintenez ^3[{+activate}]^7 pour acheter Ancien P90 [Coût : &&1]
+ZOMBIE_WEAPON_PM63,Maintenez ^3[{+activate}]^7 pour acheter PM63 [Coût : &&1]
+ZOMBIE_WEAPON_PP2000,Maintenez ^3[{+activate}]^7 pour acheter PP2000 [Coût : &&1]
+ZOMBIE_WEAPON_PYTHON,Maintenez ^3[{+activate}]^7 pour acheter Python [Coût : &&1]
+ZOMBIE_WEAPON_RANGER,Maintenez ^3[{+activate}]^7 pour acheter Ranger [Coût : &&1]
+ZOMBIE_WEAPON_RAYGUN,Maintenez ^3[{+activate}]^7 pour acheter Pistolet laser [Coût : &&1]
+ZOMBIE_WEAPON_ROTTWEIL72,Maintenez ^3[{+activate}]^7 pour acheter Olympia [Coût : &&1]
+ZOMBIE_WEAPON_RPD,Maintenez ^3[{+activate}]^7 pour acheter RPD [Coût : &&1]
+ZOMBIE_WEAPON_RPK,Maintenez ^3[{+activate}]^7 pour acheter RPK [Coût : &&1]
+ZOMBIE_WEAPON_SABERTOOTH,Maintenez ^3[{+activate}]^7 pour acheter Sabertooth [Coût : &&1]
+ZOMBIE_WEAPON_SATCHEL_2000,Maintenez ^3[{+activate}]^7 pour acheter Charge explosive [Coût : &&1]
+ZOMBIE_WEAPON_SCAR,Maintenez ^3[{+activate}]^7 pour acheter SCAR-H [Coût : &&1]
+ZOMBIE_WEAPON_SEMTEX,Maintenez ^3[{+activate}]^7 pour acheter Semtex [Coût : &&1]
+ZOMBIE_WEAPON_SKORPION,Maintenez ^3[{+activate}]^7 pour acheter Skorpion [Coût : &&1]
+ZOMBIE_WEAPON_SPAS,Maintenez ^3[{+activate}]^7 pour acheter SPAS [Coût : &&1]
+ZOMBIE_WEAPON_SPAS12,Maintenez ^3[{+activate}]^7 pour acheter SPAS-12 [Coût : &&1]
+ZOMBIE_WEAPON_SPECTRE,Maintenez ^3[{+activate}]^7 pour acheter SPECTRE [Coût : &&1]
+ZOMBIE_WEAPON_STICKY,Maintenez ^3[{+activate}]^7 pour acheter Grenade collante [Coût : 10]
+ZOMBIE_WEAPON_STIELHANDGRANATE_250,Maintenez ^3[{+activate}]^7 pour acheter Stielhandgranate [Coût : &&1]
+ZOMBIE_WEAPON_STONER63,Maintenez ^3[{+activate}]^7 pour acheter Mitrailleuse Stoner 63 [Coût : &&1]
+ZOMBIE_WEAPON_STRIKER,Maintenez ^3[{+activate}]^7 pour acheter Striker [Coût : &&1]
+ZOMBIE_WEAPON_TESLA,Maintenez ^3[{+activate}]^7 pour acheter Fusil Tesla [Coût : &&1]
+ZOMBIE_WEAPON_THUNDERGUN,Maintenez ^3[{+activate}]^7 pour acheter Fusil tonnerre [Coût : &&1]
+ZOMBIE_WEAPON_TMP,Maintenez ^3[{+activate}]^7 pour acheter TMP [Coût : &&1]
+ZOMBIE_WEAPON_UMP45,Maintenez ^3[{+activate}]^7 pour acheter UMP45 [Coût : &&1]
+ZOMBIE_WEAPON_USP,Maintenez ^3[{+activate}]^7 pour acheter UP-T45 [Coût : &&1]
+ZOMBIE_WEAPON_UZI,Maintenez ^3[{+activate}]^7 pour acheter Uzi [Coût : &&1]
+ZOMBIE_WEAPON_WA2000,Maintenez ^3[{+activate}]^7 pour acheter WA-2000 [Coût : &&1]
+ZOMBIE_WINDOWBLOCKER,Bloqueur de fenêtre
+ZOMBIE_ZIPLINE_ACTIVATE,Maintenez ^3&&1^7 pour mettre en marche la tyrolienne
+ZOMBIE_ZIPLINE_ACTIVATE1,Maintenez ^3&&1^7 pour mettre en marche la tyrolienne
+ZOMBIE_ZIPLINE_DEACTIVATED,Il faut activer la tyrolienne avant usage
+ZOMBIE_ZIPLINE_USE,Maintenez ^3&&1^7 pour activer la tyrolienne [Coût : 1500]
+ZOMBIE_ZTOKEN_BUY,Maintenez ^3[{+activate}]^7 pour acheter
+ZOMBIE_ZTOKEN_CONSUME_FAIL,Échec de l'utilisation du jeton de réanimation !
+ZOMBIE_ZTOKEN_HEADER,Maintenez [{+activate}] pour utiliser un jeton de réanimation
+ZOMBIE_ZTOKEN_PURCHASE_FAIL,Échec de l'achat du jeton de réanimation !
+ZOMBIE_ZTOKEN_PURCHASING,Achat du jeton de réanimation...
+ZOMBIE_ZTOKEN_REMAINING,&&1 restants
+ZOMBIE_ZTOKEN_SPEND,Maintenez ^3[{+activate}]^7 pour utiliser
+ZOMBIE_ZTOKEN_TITLE,Jeton de réapparition
+ZOMBIE_ZTOKEN_USE_ALLY,Maintenez ^3[{+activate}]^7 pour utiliser un jeton de réanimation sur un coéquipier

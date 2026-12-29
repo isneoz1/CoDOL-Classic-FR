@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Poser une question
+    url: https://github.com/isneoz1/CoDOL-Classic-FR/discussions
+    about: Pour discuter ou demander de l'aide, sans ouvrir de ticket.
+  - name: Problème avec le jeu lui-même
+    url: https://codol.kewkew.org/bugs
+    about: Les problèmes du jeu ou du serveur se signalent à l'équipe de CoDOL Classic.
