@@ -144,7 +144,7 @@ Non. Ce dépôt contient seulement la traduction. Le jeu se télécharge gratuit
 
 Vous avez vu une faute, un texte coupé ou une phrase maladroite ? [Signalez-la en une minute](https://github.com/isneoz1/CoDOL-Classic-FR/issues/new/choose), avec une capture si possible. Masquez d'abord votre nom de compte.
 
-Tous les textes sont lisibles dans le dossier [`textes`](textes) : vous pouvez aussi les corriger directement. Le guide [Participer](CONTRIBUTING.md) explique comment faire.
+Tous les textes sont lisibles dans le dossier [`textes`](textes) : vous pouvez aussi les corriger directement. Le guide [Participer](.github/CONTRIBUTING.md) explique comment faire.
 
 Si cette traduction vous sert, une étoile aide les autres joueurs francophones à la trouver.
 

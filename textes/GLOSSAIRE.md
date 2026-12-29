@@ -1,6 +1,6 @@
 # Glossaire
 
-[Les textes](README.md) · [Participer](../CONTRIBUTING.md)
+[Les textes](README.md) · [Participer](../.github/CONTRIBUTING.md)
 
 Les mots du jeu, tels qu'ils sont traduits partout. Une correction doit garder le même vocabulaire.
 

@@ -4,7 +4,7 @@ La traduction ne contient aucun programme à lancer. Elle ne se connecte à rien
 
 ## Se protéger
 
-Téléchargez-la seulement depuis [cette page](https://github.com/isneoz1/CoDOL-Classic-FR/releases/latest) et comparez son [empreinte SHA-256](docs/INSTALLATION.md#vérifier-le-téléchargement). Une copie trouvée ailleurs peut avoir été modifiée. Ce projet ne vous demandera jamais votre mot de passe.
+Téléchargez-la seulement depuis [cette page](https://github.com/isneoz1/CoDOL-Classic-FR/releases/latest) et comparez son [empreinte SHA-256](../docs/INSTALLATION.md#vérifier-le-téléchargement). Une copie trouvée ailleurs peut avoir été modifiée. Ce projet ne vous demandera jamais votre mot de passe.
 
 ## Signaler un problème
 

@@ -1,6 +1,6 @@
 # Les textes de la traduction
 
-[Retour à l'accueil](../README.md) · [Participer](../CONTRIBUTING.md) · [Glossaire](GLOSSAIRE.md)
+[Retour à l'accueil](../README.md) · [Participer](../.github/CONTRIBUTING.md) · [Glossaire](GLOSSAIRE.md)
 
 Ces tableaux contiennent tous les textes français. GitHub les affiche avec un champ de recherche : ouvrez un fichier, puis tapez un mot.
 
