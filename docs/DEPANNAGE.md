@@ -2,7 +2,27 @@
 
 [Retour à l'accueil](../README.md) · [Installation](INSTALLATION.md)
 
-## Rien n'a changé
+## Windows a protégé votre ordinateur
+
+Ce message apparaît pour les programmes peu connus et sans signature payante. Cliquez sur **Informations complémentaires**, puis sur **Exécuter quand même**.
+
+Sur certains PC neufs, le « Contrôle intelligent des applications » de Windows bloque ces programmes sans proposer de les ouvrir. Dans ce cas, [installez la traduction à la main](INSTALLATION.md#installer-à-la-main) : le zip ne contient aucun programme.
+
+## Mon navigateur bloque le téléchargement
+
+Edge peut dire que le fichier n'est pas souvent téléchargé. Passez la souris sur le fichier dans la liste des téléchargements, cliquez sur **…**, puis sur **Conserver**, **Afficher plus** et **Conserver quand même**.
+
+## Le programme ne trouve pas mon jeu
+
+Cliquez sur **Je l'ai déjà : choisir son dossier** et sélectionnez le dossier qui contient `CODOLLauncher.exe`. Si le jeu est sur un disque externe, branchez-le d'abord.
+
+## Le programme attend toujours le lanceur officiel
+
+- Le téléchargement doit être terminé, et le fichier rester un `.zip`.
+- S'il n'est ni dans **Téléchargements** ni sur le **Bureau**, cliquez sur **Le fichier est rangé ailleurs : le choisir**.
+- Un ancien lanceur n'est pas accepté : téléchargez-le à nouveau sur le [site officiel](https://codol.kewkew.org/download).
+
+## Rien n'a changé après une installation à la main
 
 Les fichiers ne sont pas au bon endroit. À partir du dossier qui contient `CODOLLauncher.exe`, ces deux fichiers doivent exister :
 
@@ -11,7 +31,7 @@ TCLS\ui\CODClient_fr.swf
 client_shipRetail\patch\codol_english_fr.ff
 ```
 
-S'ils sont dans un sous-dossier comme `CoDOL-Classic-FR\TCLS`, déplacez `TCLS` et `client_shipRetail` d'un niveau vers le haut.
+S'ils sont dans un sous-dossier comme `CoDOL-Classic-FR\TCLS`, déplacez `TCLS`, `client_shipRetail` et `main` d'un niveau vers le haut. Le plus simple reste d'ouvrir [CoDOL-Classic-FR.exe](https://github.com/isneoz1/CoDOL-Classic-FR/releases/latest/download/CoDOL-Classic-FR.exe) : il répare l'installation.
 
 ## Le lanceur est toujours en anglais
 
@@ -40,7 +60,11 @@ Vérifiez d'abord qu'une [version plus récente de la traduction](https://github
 
 ## Le jeu s'arrête en revenant au menu après une partie
 
-Vous avez la version 1.0.0 de la traduction : elle dépassait une limite du jeu, avec le message `Exceeded limit of 7100 'image' assets`. Installez [la dernière version](https://github.com/isneoz1/CoDOL-Classic-FR/releases/latest) par-dessus : le problème est corrigé depuis la 1.0.1.
+Vous avez une ancienne version de la traduction : 1.0.0, ou 1.0.1 avec le jeu r50 ou plus récent. Le jeu s'arrête avec le message `Exceeded limit of 7100 'image' assets`. Installez [la dernière version](https://github.com/isneoz1/CoDOL-Classic-FR/releases/latest) : le problème est corrigé depuis la 1.1.0.
+
+## Que fait le bouton CHECK FILES du lanceur ?
+
+Il veut dire « Vérifier les fichiers ». Le lanceur compare les fichiers officiels du jeu et télécharge à nouveau ceux qui sont abîmés. Si le jeu est en anglais ensuite, ouvrez-le avec le raccourci **Call of Duty Online FR** : la traduction est remise en place.
 
 ## Le jeu ne démarre plus
 
@@ -53,7 +77,7 @@ Si le jeu redémarre sans la traduction, [ouvrez un ticket](https://github.com/i
 
 ## Mon antivirus affiche une alerte
 
-Le zip ne contient aucun programme. Vérifiez que vous l'avez téléchargé depuis [la page officielle de ce projet](https://github.com/isneoz1/CoDOL-Classic-FR/releases/latest), puis comparez son [empreinte](INSTALLATION.md#vérifier-le-téléchargement).
+Vérifiez que le fichier vient de [la page officielle de ce projet](https://github.com/isneoz1/CoDOL-Classic-FR/releases/latest), puis comparez son [empreinte](INSTALLATION.md#vérifier-le-téléchargement). Le [code du programme](../programme) est public. Si votre antivirus le refuse toujours, [installez la traduction à la main](INSTALLATION.md#installer-à-la-main) avec le zip, qui ne contient aucun programme.
 
 ## Demander de l'aide
 

@@ -17,7 +17,8 @@ body:
     id: version
     attributes:
       label: Version de la traduction
-      placeholder: "1.0.1"
+      description: Elle est affichée en bas à gauche du programme.
+      placeholder: "1.1.0"
     validations:
       required: true
   - type: input
@@ -25,7 +26,7 @@ body:
     attributes:
       label: Version du jeu
       description: Elle est affichée en haut du lanceur.
-      placeholder: "1.1.1.13-r49"
+      placeholder: "1.1.1.13-r51"
   - type: dropdown
     id: sans
     attributes:

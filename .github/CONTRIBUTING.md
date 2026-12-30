@@ -21,7 +21,7 @@ Avant d'envoyer :
 
 ## Ce que ce dépôt n'accepte pas
 
-- Les fichiers du jeu, les programmes et les scripts.
+- Les fichiers du jeu et les programmes compilés.
 - Les outils de triche et tout ce qui contourne une protection.
 - Les textes copiés d'une autre traduction.
 

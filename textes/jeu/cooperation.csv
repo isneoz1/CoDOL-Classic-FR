@@ -403,9 +403,9 @@ FO_ACT_UAVSHOOT,Abattez un drone
 FO_ACT_UAVUSE,Utilisez un drone
 FO_ACT_WALLREFILL,Refaites &&1 plein de munitions à une arme murale
 FO_CH_BOOTCAMP,"Oui, chef"
-FO_CH_BOOTCAMP_DESC,Terminez &&1 ordres de mission en multijoueur
+FO_CH_BOOTCAMP_DESC,Terminez &&1 ordre(s) de mission en multijoueur
 FO_CH_ZM,Preuve de survie\n
-FO_CH_ZM_DESC,Terminez &&1 ordres de mission en Siège de zombies
+FO_CH_ZM_DESC,Terminez &&1 ordre(s) de mission en Siège de zombies
 FO_COMPLETE,Ordre de mission terminé
 FO_CR,&&1 pts
 FO_HINT_ADS,"Pour viser, appuyez sur ^3[{+toggleads_throw}]"
@@ -434,15 +434,15 @@ FO_HINT_UAVSHOOT,Regardez en l'air et tirez sur le drone avec n'importe quelle a
 FO_HINT_UAVUSE,"Pour appeler un drone, appuyez sur ^3[{+actionslot 2}]"
 FO_HINT_WALLBUY,"Placez-vous près d'un point d'achat. Pour acheter, appuyez sur ^3[{+activate}]"
 FO_HINT_WALLREFILL,"Retournez au point d'achat de l'arme. Pour refaire le plein, appuyez sur ^3[{+activate}]"
-FO_KILL_ADS,Faites &&1 éliminations en visant
-FO_KILL_CRO,Faites &&1 éliminations en étant accroupi
-FO_KILL_LET,Faites &&1 éliminations avec l'équipement mortel
-FO_KILL_MEL,Faites &&1 éliminations au corps à corps
-FO_KILL_PRI,Faites &&1 éliminations avec une arme principale
-FO_KILL_PRO,Faites &&1 éliminations à plat ventre
-FO_KILL_SEC,Faites &&1 éliminations avec une arme secondaire
-FO_KILL_SPE,Faites &&1 éliminations avec l'équipement spécial
-FO_KILL_TAC,Faites &&1 éliminations avec des grenades tactiques
+FO_KILL_ADS,Faites &&1 élimination(s) en visant
+FO_KILL_CRO,Faites &&1 élimination(s) en étant accroupi
+FO_KILL_LET,Faites &&1 élimination(s) avec l'équipement mortel
+FO_KILL_MEL,Faites &&1 élimination(s) au corps à corps
+FO_KILL_PRI,Faites &&1 élimination(s) avec une arme principale
+FO_KILL_PRO,Faites &&1 élimination(s) à plat ventre
+FO_KILL_SEC,Faites &&1 élimination(s) avec une arme secondaire
+FO_KILL_SPE,Faites &&1 élimination(s) avec l'équipement spécial
+FO_KILL_TAC,Faites &&1 élimination(s) avec des grenades tactiques
 FO_RECEIVED,Ordre de mission reçu
 FO_THROW_LET,Utilisez l'équipement mortel : &&1
 FO_THROW_SPE,Utilisez l'équipement spécial : &&1
@@ -978,7 +978,7 @@ SPECIAL_OPS_SO_DEFUSE_FAVELA_ESCAPE_DESC,"Foncez à travers le marché de la fav
 SPECIAL_OPS_SO_DELTA_DESC,"Blizzards, aéroports, domaines et ponts. 5 missions difficiles."
 SPECIAL_OPS_SO_DELTA_UNLOCK_DESC,20 étoiles requises pour débloquer
 SPECIAL_OPS_SO_DELTA_UNLOCK_NOTICE,Missions Delta débloquées !
-SPECIAL_OPS_SO_DEMO_SO_BRIDGE,Épaves
+SPECIAL_OPS_SO_DEMO_SO_BRIDGE,Démolition en chaîne
 SPECIAL_OPS_SO_DEMO_SO_BRIDGE_DESC,"Utilisez C4, lance-grenades, RPG, mitrailleuses automatiques, Semtex et plus pour détruire tous les véhicules du pont."
 SPECIAL_OPS_SO_DOWNLOAD_ARCADIA,Piratage mobile
 SPECIAL_OPS_SO_DOWNLOAD_ARCADIA_DESC,Désignez les cibles au laser pour le Stryker. Combattez maison par maison dans la banlieue.

@@ -1,17 +1,21 @@
-﻿CoDOL Classic en français, version 1.0.1
+﻿CoDOL Classic en français, version 1.1.0
 Traduction du lanceur et du jeu, créée par NeoZ
 https://github.com/isneoz1/CoDOL-Classic-FR
 
-INSTALLER
+LE PLUS SIMPLE
+Téléchargez CoDOL-Classic-FR.exe sur la page du projet : il fait tout
+ce qui suit à votre place.
+
+INSTALLER À LA MAIN
 1. Fermez le jeu et le lanceur.
-2. Copiez les dossiers TCLS et client_shipRetail dans le dossier du jeu,
-   celui qui contient CODOLLauncher.exe.
+2. Copiez les dossiers TCLS, client_shipRetail et main dans le dossier
+   du jeu, celui qui contient CODOLLauncher.exe.
    Acceptez de remplacer launcher.ini.
 3. Ouvrez CODOLLauncher.exe. En haut à droite, la case « Français »
    doit être cochée.
 
 RETIRER
-1. Supprimez ces sept fichiers :
+1. Supprimez ces fichiers :
    TCLS\ui\CODClient_fr.swf
    TCLS\config\lang_en.ini
    TCLS\config\prompt_en.ini
@@ -19,10 +23,11 @@ RETIRER
    client_shipRetail\patch\codol_000_fr_ui.ff
    client_shipRetail\patch\codol_000_fr_postgfx_mp.ff
    client_shipRetail\patch\codol_000_fr_ui_mp.ff
+   main\downloaded_video\FR_Tutorial_... (sept vignettes)
 2. Dans TCLS\launcher.ini, gardez seulement ces deux lignes :
    [server]
    url=https://codol.kewkew.org
 
 Traduction de fan, gratuite et non officielle. Elle n'est liée ni à
 Activision, ni à Tencent, ni à l'équipe de CoDOL Classic.
-Testée avec le jeu 1.1.1.13-r49 et le lanceur 2.0.0.
+Testée avec le jeu 1.1.1.13-r51 et le lanceur 2.0.0.

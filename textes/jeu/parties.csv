@@ -542,7 +542,7 @@ MP_NOTIFY_TEXT_MESSAGE_AND,Message et infos de notification.
 MP_NOTIFY_TEXT_MESSAGE_AND1,Message et infos de notification.
 MP_NOTIFY_TITLE_MESSAGE,Titre de notification
 MP_NOVICE_HUD_KS_PLURAL,Encore &&1 éliminations
-MP_NOVICE_HUD_KS_SINGULAR,Encore &&1 éliminations
+MP_NOVICE_HUD_KS_SINGULAR,Encore &&1 élimination
 MP_NOVOTEINPROGRESS,Aucun vote en cours.
 MP_NO_ATTACK_PLAYS_FOUND,Aucune tactique offensive trouvée
 MP_NO_DEFEND_PLAYS_FOUND,Aucune tactique défensive trouvée

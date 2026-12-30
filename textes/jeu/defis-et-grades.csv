@@ -139,7 +139,7 @@ CHALLENGE_DESC_FINISH_CRASH,"Terminez la mission ""Crash"""
 CHALLENGE_DESC_FINISH_ESTATE,"Terminez la mission ""Domaine"""
 CHALLENGE_DESC_FINISH_EVASION,"Terminez la mission ""Infiltration"""
 CHALLENGE_DESC_FINISH_FAV,"Terminez la mission ""Le contact"""
-CHALLENGE_DESC_FINISH_PACKAGE,"Terminez la mission ""Le dernier survivant"""
+CHALLENGE_DESC_FINISH_PACKAGE,"Terminez la mission ""Dernier survivant"""
 CHALLENGE_DESC_FINISH_SNIPERFI,"Terminez la mission ""Tireur d'élite"""
 CHALLENGE_DESC_FINISH_STORM,"Terminez la mission ""Brume toxique"""
 CHALLENGE_DESC_FINISH_SUSPENSION,"Terminez la mission ""Un pont trop loin"""
@@ -203,10 +203,10 @@ CHALLENGE_DESC_SPEC1_SUBURBS_DIFFICULTY1,"Terminez la mission de défi ""Grand f
 CHALLENGE_DESC_SPEC1_SUBURBS_DIFFICULTY2,"Terminez la mission de défi ""Grand frère"" en Difficile"
 CHALLENGE_DESC_SPEC2_CON_DIFFICULTY1,"Terminez la mission de défi ""Tireur d'élite"" en Normal"
 CHALLENGE_DESC_SPEC2_CON_DIFFICULTY2,"Terminez la mission de défi ""Tireur d'élite"" en Difficile"
-CHALLENGE_DESC_SPEC2_SUBURBS_DIFFICULTY1,"Terminez la mission de défi ""Le dernier survivant"" en Normal"
-CHALLENGE_DESC_SPEC2_SUBURBS_DIFFICULTY2,"Terminez la mission de défi ""Le dernier survivant"" en Difficile"
-CHALLENGE_DESC_SPEC3_BRIDGE_DIFFICULTY1,"Terminez la mission de défi ""Épaves"" en Normal"
-CHALLENGE_DESC_SPEC3_BRIDGE_DIFFICULTY2,"Terminez la mission de défi ""Épaves"" en Difficile"
+CHALLENGE_DESC_SPEC2_SUBURBS_DIFFICULTY1,"Terminez la mission de défi ""Dernier survivant"" en Normal"
+CHALLENGE_DESC_SPEC2_SUBURBS_DIFFICULTY2,"Terminez la mission de défi ""Dernier survivant"" en Difficile"
+CHALLENGE_DESC_SPEC3_BRIDGE_DIFFICULTY1,"Terminez la mission de défi ""Démolition en chaîne"" en Normal"
+CHALLENGE_DESC_SPEC3_BRIDGE_DIFFICULTY2,"Terminez la mission de défi ""Démolition en chaîne"" en Difficile"
 CHALLENGE_DESC_SPECTRE,Faites &&1 éliminations avec un AC-130.
 CHALLENGE_DESC_SPEC_BLOC_DIFFICULTY1,"Terminez la mission de défi ""Démineurs"" en Normal"
 CHALLENGE_DESC_SPEC_BLOC_DIFFICULTY2,"Terminez la mission de défi ""Démineurs"" en Difficile"
@@ -352,7 +352,7 @@ CHALLENGE_GET_N_KILLS_WHILE_ADS_2,Tuez &&1 ennemis en visant avec l'atout Dégai
 CHALLENGE_GET_N_KS_EXPLOSIVE_KILLS,Faites &&1 éliminations à l'explosif avec Danger imminent.
 CHALLENGE_GET_N_LASTSTAND_KILLS,Faites &&1 éliminations en Baroud d'honneur.
 CHALLENGE_GET_N_MELEE_KILLS,Faites &&1 éliminations au corps à corps avec Commando.
-CHALLENGE_GET_N_MM_KILLS,Tuez &&1 ennemis avec l'atout Tireur de précision.
+CHALLENGE_GET_N_MM_KILLS,Tuez &&1 ennemis avec l'atout Tireur émérite.
 CHALLENGE_GET_N_MULTIKILLS,Faites &&1 éliminations multiples avec cette arme.
 CHALLENGE_GET_N_QUICK_ADS_KILLS,"Avec Dégaine rapide, tuez &&1 ennemis dans les secondes qui suivent la visée"
 CHALLENGE_GET_N_SOH_KILLS,Faites &&1 éliminations avec Passe-passe.
@@ -496,7 +496,7 @@ CHALLENGE_MACHINEPISTOL,Pistolet automatique
 CHALLENGE_MACHINEPISTOL_CHALLENGES,Défis de pistolet automatique
 CHALLENGE_MARATHON_PRO,Marathon Pro
 CHALLENGE_MARKSMAN, : Tireur I
-CHALLENGE_MARKSMANPRO,Tireur de précision Pro
+CHALLENGE_MARKSMANPRO,Tireur émérite Pro
 CHALLENGE_MARKSMAN_1, : Tireur I
 CHALLENGE_MARKSMAN_10, : Tireur X
 CHALLENGE_MARKSMAN_2, : Tireur II
@@ -507,7 +507,7 @@ CHALLENGE_MARKSMAN_6, : Tireur VI
 CHALLENGE_MARKSMAN_7, : Tireur VII
 CHALLENGE_MARKSMAN_8, : Tireur VIII
 CHALLENGE_MARKSMAN_9, : Tireur IX
-CHALLENGE_MARKSMAN_PRO,Tireur de précision Pro
+CHALLENGE_MARKSMAN_PRO,Tireur émérite Pro
 CHALLENGE_MARTYR,Martyr
 CHALLENGE_MARTYRDOM_VETERAN,Vétéran du Martyr
 CHALLENGE_MASADA_MASTERY,ACR : Maîtrise
@@ -541,7 +541,7 @@ CHALLENGE_OVERDRAFT,À découvert
 CHALLENGE_OWNED,Possédé
 CHALLENGE_P90_MASTERY,P90 : Maîtrise
 CHALLENGE_PAINT_N_ENEMIES,Marquez &&1 ennemis avec l'atout Reconnaissance
-CHALLENGE_PAINT_N_ENEMIES_WITH_BULLETS,Marquez &&1 ennemis par balle avec Reconnaissance Pro
+CHALLENGE_PAINT_N_ENEMIES_WITH_BULLETS,Marquez &&1 ennemis par balle avec Éclaireur Pro
 CHALLENGE_PAINT_PRO,Expert en reconnaissance
 CHALLENGE_PERKS,Atouts
 CHALLENGE_PERKS_CAPS,ATOUTS

@@ -8,7 +8,7 @@ Ces tableaux contiennent tous les textes français. GitHub les affiche avec un c
 
 | Fichier | Textes | Contenu |
 |---|---:|---|
-| [interface.csv](jeu/interface.csv) | 5 056 | Menus, réglages, inventaire et boutique |
+| [interface.csv](jeu/interface.csv) | 5 114 | Menus, réglages, inventaire et boutique |
 | [parties.csv](jeu/parties.csv) | 1 317 | Messages pendant une partie, modes de jeu et séries d'éliminations |
 | [armes-et-atouts.csv](jeu/armes-et-atouts.csv) | 1 087 | Armes, accessoires et atouts |
 | [defis-et-grades.csv](jeu/defis-et-grades.csv) | 1 057 | Défis, grades et cartes de joueur |

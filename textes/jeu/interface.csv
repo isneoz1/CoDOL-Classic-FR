@@ -512,7 +512,7 @@ K33UI_CODO_3258,SSAO
 K33UI_CODO_3259,Général
 K33UI_CODO_326,Inscription
 K33UI_CODO_3261,Luminosité
-K33UI_CODO_3262,Fréquence
+K33UI_CODO_3262,Fréq.
 K33UI_CODO_3265,Affichage
 K33UI_CODO_3266,Lissage
 K33UI_CODO_3269,Réglages
@@ -719,9 +719,37 @@ K33UI_PAD_FEEL_RESPONSIVE,Réactif
 K33UI_PAD_FEEL_SMOOTH,Fluide
 K33UI_PAD_HOLD,Maintenir #A#
 K33UI_PAD_LAYOUT,Config. manette
+K33UI_PAD_LAYOUT_BEAST,Bête
+K33UI_PAD_LAYOUT_BJ,Bumper Jumper
+K33UI_PAD_LAYOUT_BJT,Bumper Jumper tactique
 K33UI_PAD_LAYOUT_BJTF,Bumper Jumper tactique inversé
+K33UI_PAD_LAYOUT_BRAWLER,Bagarreur
+K33UI_PAD_LAYOUT_CHARLIE,N0M4D Charlie
+K33UI_PAD_LAYOUT_CHARLIE_LEFTY,N0M4D Charlie gaucher
+K33UI_PAD_LAYOUT_CHARLIE_TACTICAL,N0M4D Charlie tactique
 K33UI_PAD_LAYOUT_CUSTOM,Personnalisé
 K33UI_PAD_LAYOUT_DEFAULT,Par défaut
+K33UI_PAD_LAYOUT_FLIPPED,Inversé
+K33UI_PAD_LAYOUT_GUNSLINGER,Pistolero à une main
+K33UI_PAD_LAYOUT_LEFTY,Gaucher
+K33UI_PAD_LAYOUT_STICKMOVE,Stick et mouvement
+K33UI_PAD_LAYOUT_TACTICAL,Tactique
+K33UI_PAD_NAV_BACK,Retour
+K33UI_PAD_NAV_BUTTONS,Boutons
+K33UI_PAD_NAV_CANCEL,Annuler
+K33UI_PAD_NAV_DELETE,Effacer
+K33UI_PAD_NAV_DONE,Terminé
+K33UI_PAD_NAV_FRIENDS,Amis
+K33UI_PAD_NAV_JOIN,Rejoindre
+K33UI_PAD_NAV_MORE,Menu du joueur
+K33UI_PAD_NAV_OPTIONS,Options
+K33UI_PAD_NAV_POINTER,Pointeur
+K33UI_PAD_NAV_PRESSNEW,Appuyez sur le nouveau bouton
+K33UI_PAD_NAV_REMOVE,Retirer
+K33UI_PAD_NAV_SELECT,Sélectionner
+K33UI_PAD_NAV_SPACE,Espace
+K33UI_PAD_NAV_START,Démarrer / Prêt
+K33UI_PAD_NAV_TABS,Onglets
 K33UI_PAD_NONE,Aucune manette connectée
 K33UI_PAD_PRESS,Appuyez sur un bouton...
 K33UI_PAD_SET_AIMASSIST,Aide à la visée
@@ -730,12 +758,42 @@ K33UI_PAD_SET_DIVE,Plongeon en sprint
 K33UI_PAD_SET_INVERT,Inverser l'axe Y
 K33UI_PAD_SET_LAYOUT,Disposition des boutons
 K33UI_PAD_SET_LOOKFEEL,Type de visée
+K33UI_PAD_SET_NAV,Contrôle des menus
 K33UI_PAD_SET_SENS,Sensibilité de visée
 K33UI_PAD_SET_SNAP,Curseur aimanté (menus)
-K33UI_PAD_SET_SNAPSTR,Force de l'aimantation
+K33UI_PAD_SET_SNAPSTR,Force d'aimantation (menus)
+K33UI_PAD_SET_STICKS,Sticks
 K33UI_PAD_SET_SWAPSTICKS,Inverser sticks (gaucher)
 K33UI_PAD_SET_SWAPTRIGGERS,Inverser les gâchettes
+K33UI_PAD_STICKS_DEFAULT,Par défaut
+K33UI_PAD_STICKS_LEGACY,Classique
+K33UI_PAD_STICKS_LEGACY_SOUTHPAW,Classique gaucher
+K33UI_PAD_STICKS_SOUTHPAW,Gaucher
 K33UI_PAD_TAB,Manette
+K33UI_PAD_TUNE,Sensibilité et zones mortes
+K33UI_PAD_TUNE_ADS_HIGH,Multiplicateur en visée (zoom fort)
+K33UI_PAD_TUNE_ADS_LOW,Multiplicateur en visée (zoom faible)
+K33UI_PAD_TUNE_ADS_TIMING,Transition de sensibilité en visée
+K33UI_PAD_TUNE_AFTER,Après le zoom
+K33UI_PAD_TUNE_BACK,Retour
+K33UI_PAD_TUNE_CURVE,Courbe de réponse de visée
+K33UI_PAD_TUNE_DEADZONES,Zones mortes
+K33UI_PAD_TUNE_DYNAMIC,Dynamique
+K33UI_PAD_TUNE_DZ_LMAX,Stick gauche max.
+K33UI_PAD_TUNE_DZ_LMIN,Stick gauche min.
+K33UI_PAD_TUNE_DZ_LT,Gâchette gauche
+K33UI_PAD_TUNE_DZ_RMAX,Stick droit max.
+K33UI_PAD_TUNE_DZ_RMIN,Stick droit min.
+K33UI_PAD_TUNE_DZ_RT,Gâchette droite
+K33UI_PAD_TUNE_GRADUAL,Progressive
+K33UI_PAD_TUNE_INSTANT,Instantanée
+K33UI_PAD_TUNE_INVERT_H,Inverser la visée horizontale
+K33UI_PAD_TUNE_INVERT_V,Inverser la visée verticale
+K33UI_PAD_TUNE_LINEAR,Linéaire
+K33UI_PAD_TUNE_LOOK,Visée
+K33UI_PAD_TUNE_SENS_H,Sensibilité horizontale du stick
+K33UI_PAD_TUNE_SENS_V,Sensibilité verticale du stick
+K33UI_PAD_TUNE_STANDARD,Standard
 K33UI_PAD_UNBOUND,Non attribué
 K33UI_PLAYING_ON,Partie sur #A#
 K33UI_PREVIOUS,Précédent
@@ -1849,121 +1907,121 @@ PLATFORM_DESC_FIND_GAME_LOCKED,Seul l'hôte du groupe peut chercher des parties.
 PLATFORM_DETONATE,Appuyez sur [{+activate}] pour faire exploser
 PLATFORM_DISCONNECTED_FROM_SERVER,Déconnecté du serveur
 PLATFORM_DOWNLOADDISCONNECTED,Client déconnecté pour télécharger des fichiers.
-PLATFORM_DYK_COOP_MSG1,Lisez le message du jour de Treyarch pour les informations importantes sur Call of Duty: Black Ops.
+PLATFORM_DYK_COOP_MSG1,Lisez le message du jour de Treyarch pour les informations\nimportantes sur Call of Duty: Black Ops.
 PLATFORM_DYK_COOP_MSG10,"Mort instantanée active ? Poignardez, ne tirez pas !"
 PLATFORM_DYK_COOP_MSG11,"Parfois, mieux vaut fuir que réanimer."
-PLATFORM_DYK_COOP_MSG12,"Vos explosifs ne blessent pas les autres joueurs, mais ils peuvent vous blesser !"
-PLATFORM_DYK_COOP_MSG13,Le singe aux cymbales s'amorce plus lentement que les grenades.
-PLATFORM_DYK_COOP_MSG14,Quelqu'un à terre ? Lancez un singe aux cymbales pour gagner du temps !
-PLATFORM_DYK_COOP_MSG15,Réanimer un coéquipier prend plus de temps en Zombies qu'en multijoueur. Ne vous laissez pas encercler.
-PLATFORM_DYK_COOP_MSG16,Les bonus ne durent qu'un temps limité. Prenez-les tant qu'ils sont chauds !
+PLATFORM_DYK_COOP_MSG12,"Vos explosifs ne blessent pas les autres joueurs, mais ils\npeuvent vous blesser !"
+PLATFORM_DYK_COOP_MSG13,Le singe aux cymbales s'amorce plus lentement que les\ngrenades.
+PLATFORM_DYK_COOP_MSG14,Quelqu'un à terre ? Lancez un singe aux cymbales pour gagner\ndu temps !
+PLATFORM_DYK_COOP_MSG15,Réanimer un coéquipier prend plus de temps en Zombies qu'en\nmultijoueur. Ne vous laissez pas encercler.
+PLATFORM_DYK_COOP_MSG16,Les bonus ne durent qu'un temps limité. Prenez-les tant qu'ils\nsont chauds !
 PLATFORM_DYK_COOP_MSG17,Manhattan À TERRE !!!!
-PLATFORM_DYK_COOP_MSG18,"N'écrivez pas de SMS avec une grenade dégoupillée, vous le regretteriez..."
-PLATFORM_DYK_COOP_MSG19,Trop dur en solo ? Réunissez des amis et tentez le niveau en coopération.
+PLATFORM_DYK_COOP_MSG18,"N'écrivez pas de SMS avec une grenade dégoupillée, vous le\nregretteriez..."
+PLATFORM_DYK_COOP_MSG19,Trop dur en solo ? Réunissez des amis et tentez le niveau en\ncoopération.
 PLATFORM_DYK_COOP_MSG2,Inutile de regarder une fenêtre pour la barricader.
-PLATFORM_DYK_COOP_MSG20,Un Hurlement d'hiver peut vous donner le temps de réanimer un coéquipier à terre.
-PLATFORM_DYK_COOP_MSG3,"Si un réticule rouge signifie ennemi et un vert signifie allié, que peut bien vouloir dire un réticule bleu... ?"
-PLATFORM_DYK_COOP_MSG4,Réanimation rapide fonctionne un peu différemment en solo et en coopération.
-PLATFORM_DYK_COOP_MSG5,"Tout le monde dedans ! Les téléporteurs servent à toute l'équipe, pas à un seul joueur."
-PLATFORM_DYK_COOP_MSG6,La Liquidation fait apparaître toutes les boîtes mystère et casse tous les prix !
-PLATFORM_DYK_COOP_MSG7,"Au début d'une nouvelle manche, les joueurs reçoivent deux grenades."
-PLATFORM_DYK_COOP_MSG8,Utilisez tous les moyens à votre disposition. Certaines attaques rapportent plus de points que les tirs !
-PLATFORM_DYK_COOP_MSG9,"Après le Pack-a-Punch, même l'arme la plus faible devient exceptionnelle."
-PLATFORM_DYK_IW4_MSG1,Terminez les défis d'atout pour débloquer des atouts améliorés.
-PLATFORM_DYK_IW4_MSG10,Modifiez votre indicatif pour afficher les titres et emblèmes gagnés.
-PLATFORM_DYK_IW4_MSG11,Faites défiler le résumé de la partie à gauche et à droite pour plus de détails.
-PLATFORM_DYK_IW4_MSG12,Les titres et emblèmes gagnés ne sont pas perdus en passant en mode Prestige.
-PLATFORM_DYK_IW4_MSG13,Quitter en cours de partie vous fait perdre votre bonus de match.
-PLATFORM_DYK_IW4_MSG14,Le Colis stratégique est un largage qui offre une série d'éliminations aléatoire ou des munitions.
-PLATFORM_DYK_IW4_MSG15,L'Insertion tactique est une fusée qui marque votre prochain point de réapparition.
-PLATFORM_DYK_IW4_MSG16,Détruisez les fusées rouges pour empêcher une insertion tactique ennemie.
+PLATFORM_DYK_COOP_MSG20,Un Hurlement d'hiver peut vous donner le temps de réanimer un\ncoéquipier à terre.
+PLATFORM_DYK_COOP_MSG3,"Si un réticule rouge signifie ennemi et un vert signifie\nallié, que peut bien vouloir dire un réticule bleu... ?"
+PLATFORM_DYK_COOP_MSG4,Réanimation rapide fonctionne un peu différemment en solo et\nen coopération.
+PLATFORM_DYK_COOP_MSG5,"Tout le monde dedans ! Les téléporteurs servent à toute\nl'équipe, pas à un seul joueur."
+PLATFORM_DYK_COOP_MSG6,La Liquidation fait apparaître toutes les boîtes mystère et\ncasse tous les prix !
+PLATFORM_DYK_COOP_MSG7,"Au début d'une nouvelle manche, les joueurs reçoivent deux\ngrenades."
+PLATFORM_DYK_COOP_MSG8,Utilisez tous les moyens à votre disposition. Certaines\nattaques rapportent plus de points que les tirs !
+PLATFORM_DYK_COOP_MSG9,"Après le Pack-a-Punch, même l'arme la plus faible devient\nexceptionnelle."
+PLATFORM_DYK_IW4_MSG1,Terminez les défis d'atout pour débloquer des atouts\naméliorés.
+PLATFORM_DYK_IW4_MSG10,Modifiez votre indicatif pour afficher les titres et emblèmes\ngagnés.
+PLATFORM_DYK_IW4_MSG11,Faites défiler le résumé de la partie à gauche et à droite\npour plus de détails.
+PLATFORM_DYK_IW4_MSG12,Les titres et emblèmes gagnés ne sont pas perdus en passant en\nmode Prestige.
+PLATFORM_DYK_IW4_MSG13,Quitter en cours de partie vous fait perdre votre bonus de\nmatch.
+PLATFORM_DYK_IW4_MSG14,Le Colis stratégique est un largage qui offre une série\nd'éliminations aléatoire ou des munitions.
+PLATFORM_DYK_IW4_MSG15,L'Insertion tactique est une fusée qui marque votre prochain\npoint de réapparition.
+PLATFORM_DYK_IW4_MSG16,Détruisez les fusées rouges pour empêcher une insertion\ntactique ennemie.
 PLATFORM_DYK_IW4_MSG17,La Semtex colle à votre ennemi.
-PLATFORM_DYK_IW4_MSG18,"Le Bouclier anti-souffle augmente votre résistance aux explosions, mais limite votre vue."
-PLATFORM_DYK_IW4_MSG19,"Même dans votre dos, le Bouclier anti-émeute arrête les balles."
-PLATFORM_DYK_IW4_MSG2,Gagnez des récompenses de série en enchaînant les éliminations sans mourir.
+PLATFORM_DYK_IW4_MSG18,"Le Bouclier anti-souffle augmente votre résistance aux\nexplosions, mais limite votre vue."
+PLATFORM_DYK_IW4_MSG19,"Même dans votre dos, le Bouclier anti-émeute arrête les\nballes."
+PLATFORM_DYK_IW4_MSG2,Gagnez des récompenses de série en enchaînant les éliminations\nsans mourir.
 PLATFORM_DYK_IW4_MSG20,L'accessoire Détecteur cardiaque repère les ennemis proches.
-PLATFORM_DYK_IW4_MSG21,"L'atout Sang-froid vous rend invisible à la vision thermique, aux drones et au soutien aérien ennemi."
-PLATFORM_DYK_IW4_MSG22,Intransigeant réduit de 1 le nombre d'éliminations requis pour les récompenses de série.
-PLATFORM_DYK_IW4_MSG24,Accroupissez-vous avec le Bouclier anti-émeute pour protéger vos pieds.
-PLATFORM_DYK_IW4_MSG25,La série de morts Analgésique vous donne une protection supplémentaire à la réapparition.
-PLATFORM_DYK_IW4_MSG26,Pointez votre Bouclier anti-émeute droit vers le tireur pour une efficacité maximale.
-PLATFORM_DYK_IW4_MSG27,Les Mitrailleuses automatiques peuvent être neutralisées un moment par des grenades flash ou paralysantes.
-PLATFORM_DYK_IW4_MSG28,Le Missile Predator vous permet de guider un missile tiré du ciel.
-PLATFORM_DYK_IW4_MSG29,Accroupissez-vous avec le Bouclier anti-émeute pour couvrir vos pieds et être protégé au maximum.
-PLATFORM_DYK_IW4_MSG3,Utilisez les accessoires d'arme pour débloquer des accessoires spéciaux.
-PLATFORM_DYK_IW4_MSG30,Les récompenses de série se débloquent dans l'ordre que vous choisissez.
-PLATFORM_DYK_IW4_MSG31,Les modes à la 3e personne offrent une expérience tactique vue par-dessus l'épaule.
-PLATFORM_DYK_IW4_MSG32,"Les classes par défaut contiennent des objets débloqués à des niveaux supérieurs, pour un avant-goût de la suite."
-PLATFORM_DYK_IW4_MSG33,L'atout Pillard permet de se réapprovisionner sur les ennemis tombés.
-PLATFORM_DYK_IW4_MSG34,Volez l'équipement de votre tueur pendant la caméra de mort avec la série de morts Imitateur.
-PLATFORM_DYK_IW4_MSG35,L'accessoire Couteau tactique des armes de poing accélère votre corps à corps.
-PLATFORM_DYK_IW4_MSG36,L'atout Bling-bling permet 2 accessoires sur votre arme principale.
-PLATFORM_DYK_IW4_MSG37,Survivez à l'hémorragie d'un Dernier combat et vous vous relevez.
-PLATFORM_DYK_IW4_MSG38,Les récompenses issues des caisses larguées ne comptent pas dans votre série d'éliminations.
-PLATFORM_DYK_IW4_MSG39,"Les armes Akimbo offrent plus de puissance de feu, mais vous empêchent de viser."
-PLATFORM_DYK_IW4_MSG4,"Certaines récompenses de série se pilotent, mais vous laissent vulnérable au sol."
-PLATFORM_DYK_IW4_MSG40,Vos matchs sont enregistrés automatiquement. Vous pouvez les revoir dans le menu Cinéma.
-PLATFORM_DYK_IW4_MSG41,Pas envie de monter en niveau ? Essayez le déblocage des stats dans le menu Caserne.
-PLATFORM_DYK_IW4_MSG42,Les atouts Pro gardent aussi les capacités de l'atout standard.
+PLATFORM_DYK_IW4_MSG21,"L'atout Sang-froid vous rend invisible à la vision thermique,\naux drones et au soutien aérien ennemi."
+PLATFORM_DYK_IW4_MSG22,Intransigeant réduit de 1 le nombre d'éliminations requis pour\nles récompenses de série.
+PLATFORM_DYK_IW4_MSG24,Accroupissez-vous avec le Bouclier anti-émeute pour protéger\nvos pieds.
+PLATFORM_DYK_IW4_MSG25,La série de morts Analgésique vous donne une protection\nsupplémentaire à la réapparition.
+PLATFORM_DYK_IW4_MSG26,Pointez votre Bouclier anti-émeute droit vers le tireur pour\nune efficacité maximale.
+PLATFORM_DYK_IW4_MSG27,Les Mitrailleuses automatiques peuvent être neutralisées un\nmoment par des grenades flash ou paralysantes.
+PLATFORM_DYK_IW4_MSG28,Le Missile Predator vous permet de guider un missile tiré du\nciel.
+PLATFORM_DYK_IW4_MSG29,Accroupissez-vous avec le Bouclier anti-émeute pour couvrir\nvos pieds et être protégé au maximum.
+PLATFORM_DYK_IW4_MSG3,Utilisez les accessoires d'arme pour débloquer des accessoires\nspéciaux.
+PLATFORM_DYK_IW4_MSG30,Les récompenses de série se débloquent dans l'ordre que vous\nchoisissez.
+PLATFORM_DYK_IW4_MSG31,Les modes à la 3e personne offrent une expérience tactique vue\npar-dessus l'épaule.
+PLATFORM_DYK_IW4_MSG32,"Les classes par défaut contiennent des objets débloqués à des\nniveaux supérieurs, pour un avant-goût de la suite."
+PLATFORM_DYK_IW4_MSG33,L'atout Pillard permet de se réapprovisionner sur les ennemis\ntombés.
+PLATFORM_DYK_IW4_MSG34,Volez l'équipement de votre tueur pendant la caméra de mort\navec la série de morts Imitateur.
+PLATFORM_DYK_IW4_MSG35,L'accessoire Couteau tactique des armes de poing accélère\nvotre corps à corps.
+PLATFORM_DYK_IW4_MSG36,L'atout Bling-bling permet 2 accessoires sur votre arme\nprincipale.
+PLATFORM_DYK_IW4_MSG37,Survivez à l'hémorragie d'un Dernier combat et vous vous\nrelevez.
+PLATFORM_DYK_IW4_MSG38,Les récompenses issues des caisses larguées ne comptent pas\ndans votre série d'éliminations.
+PLATFORM_DYK_IW4_MSG39,"Les armes Akimbo offrent plus de puissance de feu, mais vous\nempêchent de viser."
+PLATFORM_DYK_IW4_MSG4,"Certaines récompenses de série se pilotent, mais vous laissent\nvulnérable au sol."
+PLATFORM_DYK_IW4_MSG40,Vos matchs sont enregistrés automatiquement. Vous pouvez les\nrevoir dans le menu Cinéma.
+PLATFORM_DYK_IW4_MSG41,Pas envie de monter en niveau ? Essayez le déblocage des stats\ndans le menu Caserne.
+PLATFORM_DYK_IW4_MSG42,Les atouts Pro gardent aussi les capacités de l'atout\nstandard.
 PLATFORM_DYK_IW4_MSG5,Consultez toutes vos distinctions dans la Caserne.
-PLATFORM_DYK_IW4_MSG6,Les matchs privés permettent de jouer entre amis en LAN ou en ligne.
-PLATFORM_DYK_IW4_MSG7,"Échangez les grenades à fragmentation contre l'Insertion tactique, le Bouclier anti-souffle et d'autres équipements."
-PLATFORM_DYK_IW4_MSG8,Les séries de morts vous donnent un coup de pouce quand tout va mal.
-PLATFORM_DYK_IW4_MSG9,Les balles peuvent ricocher sur les Boucliers anti-émeute et tuer !
-PLATFORM_DYK_MSG1,"Gagnez de l'XP ! Vous obtenez des points d'expérience (XP) en tuant, en terminant des défis et en finissant des matchs sur les serveurs classés."
-PLATFORM_DYK_MSG10,Tendez l'oreille... L'atout Espionnage vous fait entendre les discussions vocales de l'équipe ennemie.
-PLATFORM_DYK_MSG11,Restez vigilant... L'atout Démineurs vous fait repérer les explosifs ennemis comme les Claymores et le C4.
-PLATFORM_DYK_MSG13,Combinez vos soutiens aériens ! Appelez une frappe aérienne en même temps qu'un drone pour un bombardement d'une précision redoutable.
-PLATFORM_DYK_MSG14,"Hélico à abattre ! N'hésitez pas à tirer sur les hélicoptères ennemis avec votre arme principale. C'est moins efficace qu'une roquette, mais ça fait mal."
-PLATFORM_DYK_MSG15,Trouvez l'ennemi ! Appeler un drone affiche les ennemis en points rouges sur votre radar. Connaître leur position est un gros avantage.
-PLATFORM_DYK_MSG17,"Défendez vos drapeaux ! En Domination, tenir les objectifs marqués rapporte des points à votre équipe. Plus vous en tenez, plus vous marquez."
-PLATFORM_DYK_MSG18,Surveillez les coins ! Soyez prudent en Recherche et destruction : on ne réapparaît pas après la mort.
-PLATFORM_DYK_MSG19,Escortez la bombe ! Protégez le porteur de la bombe en Sabotage. Atteindre l'objectif ennemi demande un travail d'équipe.
-PLATFORM_DYK_MSG2,"Montez en niveau ! En gagnant de l'XP, vous obtenez des promotions, des éléments à débloquer et de nouveaux défis."
-PLATFORM_DYK_MSG20,Appelez le radar ! Gagnez un radar pour vous et votre équipe en tuant 3 ennemis de suite sans mourir.
-PLATFORM_DYK_MSG21,Appelez une frappe aérienne ! Tuez 5 ennemis de suite sans mourir et appelez une frappe à l'endroit de votre choix.
-PLATFORM_DYK_MSG22,Appelez un hélico ! Gagnez le soutien d'un hélicoptère en tuant 7 ennemis de suite sans mourir.
-PLATFORM_DYK_MSG23,Retour aux sources... Les modes À l'ancienne n'ont pas de classes. Tout le monde commence avec les mêmes armes et doit ramasser armes et atouts dans le niveau.
-PLATFORM_DYK_MSG24,Choisissez vos tirs ! Tirer SANS silencieux vous affiche en point rouge sur la boussole des ennemis.
-PLATFORM_DYK_MSG25,"Restez discret... Avec un silencieux, vos tirs n'apparaissent pas en rouge sur la boussole ennemie, mais la portée de votre arme est réduite."
-PLATFORM_DYK_MSG26,Technologie furtive. L'atout Brouilleur de drone vous évite d'apparaître en point rouge sur la boussole ennemie.
-PLATFORM_DYK_MSG27,"Les grenades tirées au lance-grenades doivent parcourir une distance avant de s'armer. Elles blessent à l'impact, mais n'explosent que de loin."
-PLATFORM_DYK_MSG28,Créez votre propre mode de jeu ! Lancez votre serveur et réglez les modes de jeu comme vous le voulez.
-PLATFORM_DYK_MSG29,Dominez en équipe ! Les drapeaux de Domination se capturent plus vite à plusieurs.
-PLATFORM_DYK_MSG3,Personnalisez votre arme ! Ajoutez un camouflage ou un accessoire à vos armes dans Créer une classe.
-PLATFORM_DYK_MSG30,Utilisez votre couteau ! Poignardez l'ennemi pour une élimination rapide et humiliante.
-PLATFORM_DYK_MSG31,"Courez plus vite ! La touche de sprint vous fait courir plus vite un court instant, mais vous ne pouvez pas utiliser votre arme."
-PLATFORM_DYK_MSG32,Retenez votre souffle ! Retenez votre souffle avec une arme à lunette pour plus de précision.
-PLATFORM_DYK_MSG33,Relancez les grenades ! Guettez l'icône de relance quand une grenade est proche. Vous pouvez renvoyer les grenades ennemies.
-PLATFORM_DYK_MSG34,"Tirez à travers les murs ! Les armes traversent de nombreuses surfaces, avec des dégâts réduits."
-PLATFORM_DYK_MSG35,"Utilisez votre inventaire ! Les lance-grenades, RPG, Claymores et C4 se trouvent dans votre inventaire."
-PLATFORM_DYK_MSG36,Raccourci explosif ! Appuyez deux fois sur la touche d'utilisation pour faire exploser le C4 lancé avec une autre arme en main.
-PLATFORM_DYK_MSG4,"Concevez votre propre classe ! Créer une classe vous laisse choisir vos armes et atouts, puis nommer la classe à votre goût."
-PLATFORM_DYK_MSG5,"Jouez en équipe ! Si vous blessez un ennemi et qu'un autre le tue, vous gagnez des points d'aide."
-PLATFORM_DYK_MSG6,Passez en Hardcore. Les modes Hardcore retirent l'affichage et rendent les armes encore plus mortelles.
-PLATFORM_DYK_MSG7,Parties perso. ! Les parties non classées acceptent tous les modes avec des règles personnalisées.
-PLATFORM_DYK_MSG8,Les défis rapportent. Les défis d'arme débloquent des accessoires et des camouflages à utiliser dans Créer une classe.
-PLATFORM_DYK_MSG9,"Gagnez plus d'XP ! Terminez des défis, dans Grade et défis, pour des bonus d'XP."
-PLATFORM_DYK_ZM_MSG1,"En Zombies, les tirs à la tête rapportent plus de points que les tirs au corps."
-PLATFORM_DYK_ZM_MSG10,Le dernier chien d'une manche de cerbères lâche toujours un bonus Munitions max.
-PLATFORM_DYK_ZM_MSG11,"Avec le couteau Bowie, vos attaques au couteau sont bien plus rapides."
-PLATFORM_DYK_ZM_MSG12,"À la fin de chaque manche, laissez quelques zombies rampants en vie pour profiter tranquillement de la boîte mystère."
-PLATFORM_DYK_ZM_MSG13,"Si c'est trop difficile, essayez le tutoriel ou choisissez la difficulté Facile."
-PLATFORM_DYK_ZM_MSG14,Certains tas de débris qui bloquent le passage peuvent être dégagés.
-PLATFORM_DYK_ZM_MSG15,Chaque niveau Zombies compte de nombreuses salles. Explorez chaque recoin de la carte : des surprises vous attendent.
-PLATFORM_DYK_ZM_MSG16,Il existe de nombreux distributeurs d'Atout-Cola. Chaque boisson vous donne une capacité supplémentaire.
+PLATFORM_DYK_IW4_MSG6,Les matchs privés permettent de jouer entre amis en LAN ou en\nligne.
+PLATFORM_DYK_IW4_MSG7,"Échangez les grenades à fragmentation contre l'Insertion\ntactique, le Bouclier anti-souffle et d'autres équipements."
+PLATFORM_DYK_IW4_MSG8,Les séries de morts vous donnent un coup de pouce quand tout\nva mal.
+PLATFORM_DYK_IW4_MSG9,Les balles peuvent ricocher sur les Boucliers anti-émeute et\ntuer !
+PLATFORM_DYK_MSG1,"Gagnez de l'XP ! Vous obtenez des points d'expérience (XP) en\ntuant, en terminant des défis et en finissant des matchs sur\nles serveurs classés."
+PLATFORM_DYK_MSG10,Tendez l'oreille... L'atout Espionnage vous fait entendre les\ndiscussions vocales de l'équipe ennemie.
+PLATFORM_DYK_MSG11,Restez vigilant... L'atout Démineurs vous fait repérer les\nexplosifs ennemis comme les Claymores et le C4.
+PLATFORM_DYK_MSG13,Combinez vos soutiens aériens ! Appelez une frappe aérienne en\nmême temps qu'un drone pour un bombardement d'une précision\nredoutable.
+PLATFORM_DYK_MSG14,"Hélico à abattre ! N'hésitez pas à tirer sur les hélicoptères\nennemis avec votre arme principale. C'est moins efficace\nqu'une roquette, mais ça fait mal."
+PLATFORM_DYK_MSG15,Trouvez l'ennemi ! Appeler un drone affiche les ennemis en\npoints rouges sur votre radar. Connaître leur position est un\ngros avantage.
+PLATFORM_DYK_MSG17,"Défendez vos drapeaux ! En Domination, tenir les objectifs\nmarqués rapporte des points à votre équipe. Plus vous en\ntenez, plus vous marquez."
+PLATFORM_DYK_MSG18,Surveillez les coins ! Soyez prudent en Recherche et\ndestruction : on ne réapparaît pas après la mort.
+PLATFORM_DYK_MSG19,Escortez la bombe ! Protégez le porteur de la bombe en\nSabotage. Atteindre l'objectif ennemi demande un travail\nd'équipe.
+PLATFORM_DYK_MSG2,"Montez en niveau ! En gagnant de l'XP, vous obtenez des\npromotions, des éléments à débloquer et de nouveaux défis."
+PLATFORM_DYK_MSG20,Appelez le radar ! Gagnez un radar pour vous et votre équipe\nen tuant 3 ennemis de suite sans mourir.
+PLATFORM_DYK_MSG21,Appelez une frappe aérienne ! Tuez 5 ennemis de suite sans\nmourir et appelez une frappe à l'endroit de votre choix.
+PLATFORM_DYK_MSG22,Appelez un hélico ! Gagnez le soutien d'un hélicoptère en\ntuant 7 ennemis de suite sans mourir.
+PLATFORM_DYK_MSG23,Retour aux sources... Les modes À l'ancienne n'ont pas de\nclasses. Tout le monde commence avec les mêmes armes et doit\nramasser armes et atouts dans le niveau.
+PLATFORM_DYK_MSG24,Choisissez vos tirs ! Tirer SANS silencieux vous affiche en\npoint rouge sur la boussole des ennemis.
+PLATFORM_DYK_MSG25,"Restez discret... Avec un silencieux, vos tirs n'apparaissent\npas en rouge sur la boussole ennemie, mais la portée de votre\narme est réduite."
+PLATFORM_DYK_MSG26,Technologie furtive. L'atout Brouilleur de drone vous évite\nd'apparaître en point rouge sur la boussole ennemie.
+PLATFORM_DYK_MSG27,"Les grenades tirées au lance-grenades doivent parcourir une\ndistance avant de s'armer. Elles blessent à l'impact, mais\nn'explosent que de loin."
+PLATFORM_DYK_MSG28,Créez votre propre mode de jeu ! Lancez votre serveur et\nréglez les modes de jeu comme vous le voulez.
+PLATFORM_DYK_MSG29,Dominez en équipe ! Les drapeaux de Domination se capturent\nplus vite à plusieurs.
+PLATFORM_DYK_MSG3,Personnalisez votre arme ! Ajoutez un camouflage ou un\naccessoire à vos armes dans Créer une classe.
+PLATFORM_DYK_MSG30,Utilisez votre couteau ! Poignardez l'ennemi pour une\nélimination rapide et humiliante.
+PLATFORM_DYK_MSG31,"Courez plus vite ! La touche de sprint vous fait courir plus\nvite un court instant, mais vous ne pouvez pas utiliser votre\narme."
+PLATFORM_DYK_MSG32,Retenez votre souffle ! Retenez votre souffle avec une arme à\nlunette pour plus de précision.
+PLATFORM_DYK_MSG33,Relancez les grenades ! Guettez l'icône de relance quand une\ngrenade est proche. Vous pouvez renvoyer les grenades\nennemies.
+PLATFORM_DYK_MSG34,"Tirez à travers les murs ! Les armes traversent de nombreuses\nsurfaces, avec des dégâts réduits."
+PLATFORM_DYK_MSG35,"Utilisez votre inventaire ! Les lance-grenades, RPG, Claymores\net C4 se trouvent dans votre inventaire."
+PLATFORM_DYK_MSG36,Raccourci explosif ! Appuyez deux fois sur la touche\nd'utilisation pour faire exploser le C4 lancé avec une autre\narme en main.
+PLATFORM_DYK_MSG4,"Concevez votre propre classe ! Créer une classe vous laisse\nchoisir vos armes et atouts, puis nommer la classe à votre\ngoût."
+PLATFORM_DYK_MSG5,"Jouez en équipe ! Si vous blessez un ennemi et qu'un autre le\ntue, vous gagnez des points d'aide."
+PLATFORM_DYK_MSG6,Passez en Hardcore. Les modes Hardcore retirent l'affichage et\nrendent les armes encore plus mortelles.
+PLATFORM_DYK_MSG7,Parties perso. ! Les parties non classées acceptent tous les\nmodes avec des règles personnalisées.
+PLATFORM_DYK_MSG8,Les défis rapportent. Les défis d'arme débloquent des\naccessoires et des camouflages à utiliser dans Créer une\nclasse.
+PLATFORM_DYK_MSG9,"Gagnez plus d'XP ! Terminez des défis, dans Grade et défis,\npour des bonus d'XP."
+PLATFORM_DYK_ZM_MSG1,"En Zombies, les tirs à la tête rapportent plus de points que\nles tirs au corps."
+PLATFORM_DYK_ZM_MSG10,Le dernier chien d'une manche de cerbères lâche toujours un\nbonus Munitions max.
+PLATFORM_DYK_ZM_MSG11,"Avec le couteau Bowie, vos attaques au couteau sont bien plus\nrapides."
+PLATFORM_DYK_ZM_MSG12,"À la fin de chaque manche, laissez quelques zombies rampants\nen vie pour profiter tranquillement de la boîte mystère."
+PLATFORM_DYK_ZM_MSG13,"Si c'est trop difficile, essayez le tutoriel ou choisissez la\ndifficulté Facile."
+PLATFORM_DYK_ZM_MSG14,Certains tas de débris qui bloquent le passage peuvent être\ndégagés.
+PLATFORM_DYK_ZM_MSG15,Chaque niveau Zombies compte de nombreuses salles. Explorez\nchaque recoin de la carte : des surprises vous attendent.
+PLATFORM_DYK_ZM_MSG16,Il existe de nombreux distributeurs d'Atout-Cola. Chaque\nboisson vous donne une capacité supplémentaire.
 PLATFORM_DYK_ZM_MSG17,Essayez de tirer en mouvement plutôt qu'à l'arrêt.
-PLATFORM_DYK_ZM_MSG18,Les zombies blindés ont plus de santé que les zombies ordinaires.
-PLATFORM_DYK_ZM_MSG19,Les armes explosives et les fusils de précision infligent plus de dégâts aux zombies blindés.
-PLATFORM_DYK_ZM_MSG2,Les éliminations au corps à corps rapportent le plus de points.
-PLATFORM_DYK_ZM_MSG20,"Les armes explosives peuvent arracher les jambes des zombies, qui rampent alors lentement au sol."
-PLATFORM_DYK_ZM_MSG21,Vous pouvez utiliser des jetons de réanimation pour vous réanimer vous-même.
-PLATFORM_DYK_ZM_MSG3,"Pour un maximum de points, tirez quelques fois avec une arme faible, puis achevez-les au couteau."
-PLATFORM_DYK_ZM_MSG4,Ne gaspillez pas vos balles pendant la Mort instantanée. Utilisez votre couteau pour un maximum de points !
+PLATFORM_DYK_ZM_MSG18,Les zombies blindés ont plus de santé que les zombies\nordinaires.
+PLATFORM_DYK_ZM_MSG19,Les armes explosives et les fusils de précision infligent plus\nde dégâts aux zombies blindés.
+PLATFORM_DYK_ZM_MSG2,Les éliminations au corps à corps rapportent le plus de\npoints.
+PLATFORM_DYK_ZM_MSG20,"Les armes explosives peuvent arracher les jambes des zombies,\nqui rampent alors lentement au sol."
+PLATFORM_DYK_ZM_MSG21,Vous pouvez utiliser des jetons de réanimation pour vous\nréanimer vous-même.
+PLATFORM_DYK_ZM_MSG3,"Pour un maximum de points, tirez quelques fois avec une arme\nfaible, puis achevez-les au couteau."
+PLATFORM_DYK_ZM_MSG4,Ne gaspillez pas vos balles pendant la Mort instantanée.\nUtilisez votre couteau pour un maximum de points !
 PLATFORM_DYK_ZM_MSG5,La boîte mystère ne donne pas toujours quelque chose de bon !
-PLATFORM_DYK_ZM_MSG6,"Si la boîte ne vous donne que de mauvaises armes, celles des murs sont aussi une bonne option."
-PLATFORM_DYK_ZM_MSG7,"Le Pistolet laser est excellent contre les zombies, mais il tue facilement son utilisateur."
-PLATFORM_DYK_ZM_MSG8,Utilisez au maximum le pistolet de départ et le couteau dans les premières manches pour gagner le plus de points.
+PLATFORM_DYK_ZM_MSG6,"Si la boîte ne vous donne que de mauvaises armes, celles des\nmurs sont aussi une bonne option."
+PLATFORM_DYK_ZM_MSG7,"Le Pistolet laser est excellent contre les zombies, mais il\ntue facilement son utilisateur."
+PLATFORM_DYK_ZM_MSG8,Utilisez au maximum le pistolet de départ et le couteau dans\nles premières manches pour gagner le plus de points.
 PLATFORM_DYK_ZM_MSG9,Vous pouvez réparer les fenêtres en leur tournant le dos !
 PLATFORM_EOG_PRESS_ESC,Appuyez sur^3 ÉCHAP ^7pour^2 Créer une classe ^7et plus
 PLATFORM_FIND_GAME,Trouver une partie
@@ -2125,7 +2183,7 @@ PRESENCE_SO_CHOPPER_INVASION,Grand frère
 PRESENCE_SO_CROSSING_SO_BRIDGE,Un pont trop loin
 PRESENCE_SO_DEFENSE_INVASION,Sécurité intérieure
 PRESENCE_SO_DEFUSE_FAVELA_ESCAPE,Démineur
-PRESENCE_SO_DEMO_SO_BRIDGE,Épaves
+PRESENCE_SO_DEMO_SO_BRIDGE,Démolition en chaîne
 PRESENCE_SO_DOWNLOAD_ARCADIA,Piratage mobile
 PRESENCE_SO_ESCAPE_AIRPORT,Terminal
 PRESENCE_SO_FOREST_CONTINGENCY,Esquive
@@ -4150,7 +4208,7 @@ SF_UI_SCOREBOARD_LEVEL_NUM,Nv #A#
 SF_UI_SCOREBOARD_RANK,Grade
 SF_UI_SCOUTSNIPER,Tireur éclaireur
 SF_UI_SCOUTSNIPER_DESC,Spécialiste des cibles à moyenne et longue distance
-SF_UI_SCREEN_REFRESH_RATE,Fréquence
+SF_UI_SCREEN_REFRESH_RATE,Fréq.
 SF_UI_SEARCH,Rechercher
 SF_UI_SEARCH_ITEM_TITLE,Rechercher
 SF_UI_SECOND,s

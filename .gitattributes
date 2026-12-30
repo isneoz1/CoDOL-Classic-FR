@@ -3,6 +3,9 @@
 *.ff binary
 *.png binary
 *.jpg binary
+*.tga binary
+*.ico binary
+*.bat text eol=crlf
 A-COPIER-DANS-LE-JEU/** -text
 *.csv text eol=lf
 SHA256SUMS.txt text eol=lf

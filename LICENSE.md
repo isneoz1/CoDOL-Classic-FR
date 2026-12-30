@@ -6,6 +6,10 @@
 
 Vous pouvez les partager et les adapter, à deux conditions : citer NeoZ avec un lien vers ce projet, et ne pas en faire un usage commercial.
 
+## Le programme
+
+Le code du dossier [`programme`](programme) est partagé sous [licence MIT](https://opensource.org/license/mit), © 2026 NeoZ. Il est fourni sans garantie.
+
 ## Les lettres ajoutées au lanceur
 
 Elles viennent des polices Noto, © The Noto Project Authors, sous licence [SIL Open Font 1.1](https://openfontlicense.org).
