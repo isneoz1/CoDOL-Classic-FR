@@ -79,7 +79,7 @@ Les images du mode Zombies et la vidéo de démarrage sont les prochaines étape
 ## Sécurité
 
 - **Aucun programme.** Le zip contient des textes, des images et des pages d'interface. Il n'y a ni `.exe`, ni `.dll`, ni script à lancer.
-- **Aucun fichier officiel modifié**, sauf `launcher.ini`, un petit fichier de texte. Les six autres fichiers sont ajoutés à côté des originaux.
+- **Aucun fichier officiel modifié**, sauf `launcher.ini`, un petit fichier de texte. Les sept autres fichiers sont ajoutés à côté des originaux.
 - **Rien n'est envoyé ni enregistré.** La traduction ne se connecte à rien.
 - **Téléchargement vérifiable.** Chaque version est accompagnée de ses [empreintes SHA-256](SHA256SUMS.txt).
 
@@ -93,7 +93,7 @@ Pour être prévenu, cliquez sur **Watch**, puis **Custom** et **Releases** en h
 
 ## Désinstaller
 
-Supprimez les six fichiers ajoutés, puis gardez seulement ces deux lignes dans `TCLS\launcher.ini` :
+Supprimez les sept fichiers ajoutés, puis gardez seulement ces deux lignes dans `TCLS\launcher.ini` :
 
 ```ini
 [server]

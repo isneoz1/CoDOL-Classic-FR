@@ -1,4 +1,4 @@
-﻿CoDOL Classic en français, version 1.0.0
+﻿CoDOL Classic en français, version 1.0.1
 Traduction du lanceur et du jeu, créée par NeoZ
 https://github.com/isneoz1/CoDOL-Classic-FR
 
@@ -11,13 +11,14 @@ INSTALLER
    doit être cochée.
 
 RETIRER
-1. Supprimez ces six fichiers :
+1. Supprimez ces sept fichiers :
    TCLS\ui\CODClient_fr.swf
    TCLS\config\lang_en.ini
    TCLS\config\prompt_en.ini
    client_shipRetail\patch\codol_english_fr.ff
    client_shipRetail\patch\codol_000_fr_ui.ff
    client_shipRetail\patch\codol_000_fr_postgfx_mp.ff
+   client_shipRetail\patch\codol_000_fr_ui_mp.ff
 2. Dans TCLS\launcher.ini, gardez seulement ces deux lignes :
    [server]
    url=https://codol.kewkew.org

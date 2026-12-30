@@ -12,4 +12,4 @@ Si vous pensez avoir trouvé un problème de sécurité, utilisez le [signalemen
 
 | Version | Suivie |
 |---|---|
-| 1.0.0 | Oui |
+| 1.0.1 | Oui |

@@ -38,6 +38,10 @@ C'est normal pour les fenêtres citées dans [Ce qui reste à traduire](../READM
 
 Vérifiez d'abord qu'une [version plus récente de la traduction](https://github.com/isneoz1/CoDOL-Classic-FR/releases/latest) n'est pas disponible. En attendant, vous pouvez garder le jeu en français et remettre le lanceur en anglais : dans `TCLS\launcher.ini`, supprimez la partie `[launcher]` et les deux lignes qui la suivent.
 
+## Le jeu s'arrête en revenant au menu après une partie
+
+Vous avez la version 1.0.0 de la traduction : elle dépassait une limite du jeu, avec le message `Exceeded limit of 7100 'image' assets`. Installez [la dernière version](https://github.com/isneoz1/CoDOL-Classic-FR/releases/latest) par-dessus : le problème est corrigé depuis la 1.0.1.
+
 ## Le jeu ne démarre plus
 
 1. Fermez tout, puis [retirez la traduction](INSTALLATION.md#désinstaller).

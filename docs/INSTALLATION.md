@@ -33,7 +33,7 @@ Recommencez les mêmes étapes avec le nouveau zip. Il n'est pas nécessaire de 
 ## Désinstaller
 
 1. Fermez le jeu et le lanceur.
-2. Supprimez ces six fichiers dans le dossier du jeu :
+2. Supprimez ces sept fichiers dans le dossier du jeu :
 
 ```text
 TCLS\ui\CODClient_fr.swf
@@ -42,6 +42,7 @@ TCLS\config\prompt_en.ini
 client_shipRetail\patch\codol_english_fr.ff
 client_shipRetail\patch\codol_000_fr_ui.ff
 client_shipRetail\patch\codol_000_fr_postgfx_mp.ff
+client_shipRetail\patch\codol_000_fr_ui_mp.ff
 ```
 
 3. Ouvrez `TCLS\launcher.ini` avec le Bloc-notes et gardez seulement ces deux lignes :

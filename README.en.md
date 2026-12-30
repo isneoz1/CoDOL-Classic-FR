@@ -50,11 +50,11 @@ Still not in French: character voices (Chinese), a few windows added by CoDOL Cl
 
 ## Is it safe?
 
-The zip contains texts, images and interface pages. There is no `.exe`, no `.dll` and no script to run. No official file is modified except `launcher.ini`, a small text file. Six files are added next to the originals. Checksums are in [SHA256SUMS.txt](SHA256SUMS.txt).
+The zip contains texts, images and interface pages. There is no `.exe`, no `.dll` and no script to run. No official file is modified except `launcher.ini`, a small text file. Seven files are added next to the originals. Checksums are in [SHA256SUMS.txt](SHA256SUMS.txt).
 
 ## Remove
 
-Delete the six added files listed in the [guide](docs/INSTALLATION.md#désinstaller), then keep only these two lines in `TCLS\launcher.ini`:
+Delete the seven added files listed in the [guide](docs/INSTALLATION.md#désinstaller), then keep only these two lines in `TCLS\launcher.ini`:
 
 ```ini
 [server]
